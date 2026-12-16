@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
-import { Building2, CalendarDays, Check, ChevronLeft, Flag, Play, Plus, Rocket, Trash2, X } from "lucide-react";
+import { Building2, CalendarDays, Check, Sparkles, ChevronLeft, Flag, Play, Plus, Rocket, Trash2, X } from "lucide-react";
 import { useCatalog } from "@/hooks/useCatalog";
 import { useAppStore } from "@/store";
 import { defaultFlagshipProgress } from "@/store/defaults";
@@ -95,6 +95,7 @@ export default function AdvancedProjectDetailPage() {
                   <p className="mb-2 text-xs font-medium text-muted-foreground">Engineering requirements (key features)</p>
                   <ul className="space-y-2">
                     {f.features.map((x) => <li key={x} className="flex gap-2"><Check className="mt-0.5 size-4 shrink-0 text-primary" />{x}</li>)}
+                    {(f.newFeatures ?? []).map((x) => <li key={x} className="flex gap-2"><Sparkles className="mt-0.5 size-4 shrink-0 text-primary" /><span><span className="font-medium text-primary">New:</span> {x}</span></li>)}
                   </ul>
                 </div>
               </CardContent>
@@ -110,6 +111,7 @@ export default function AdvancedProjectDetailPage() {
                   <div className="flex justify-between gap-4"><span className="text-muted-foreground">Main backend</span><span className="text-right">{f.mainBackend}</span></div>
                   <div className="flex justify-between gap-4"><span className="text-muted-foreground">Frontend</span><span className="text-right">{f.frontend}</span></div>
                   <div className="flex justify-between gap-4"><span className="text-muted-foreground">Market</span><span className="text-right">{f.market}</span></div>
+                  {f.productionBar && <div className="flex justify-between gap-4"><span className="text-muted-foreground">Production bar</span><span className="text-right">{f.productionBar}</span></div>}
                   <div className="flex justify-between gap-4"><span className="text-muted-foreground">Technologies</span><span className="tabular">{techIds.length} linked</span></div>
                 </CardContent>
               </Card>

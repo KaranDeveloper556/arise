@@ -5,8 +5,8 @@ import { makeMilestones, makeTasks } from "@/store/projectStore";
 
 /**
  * Default implementation checklist for a ladder project, derived from its stack domains and the
- * ladder's own rule: "A level counts when the project is deployed, has a README and has at least
- * a few tests (from level 11 on)." Fully editable per project.
+ * ladder's own rule: "A level counts when the project is deployed, has a README with a demo GIF, has
+ * tests (from level 8 on) and ships its standout feature." Fully editable per project.
  */
 export function defaultProjectTasks(p: Project, catalog: Catalog): string[] {
   const domains = new Set<string>();
@@ -23,11 +23,12 @@ export function defaultProjectTasks(p: Project, catalog: Catalog): string[] {
   if (domains.has("backend")) tasks.push("Implement API / backend services");
   if (domains.has("database")) tasks.push("Model and configure the database");
   if (domains.has("ai")) tasks.push("Integrate AI / ML components");
-  if (p.level >= 11 || domains.has("testing")) tasks.push("Write tests");
+  if (p.level >= 8 || domains.has("testing")) tasks.push("Write tests");
   if (hasSub("devops--containers")) tasks.push("Containerize the application");
   if (domains.has("infrastructure") || hasSub("devops--ci-cd") || hasSub("devops--observability")) tasks.push("Set up infrastructure, CI/CD and monitoring");
+  if (p.standout) tasks.push(`Build the standout feature: ${p.standout}`);
   tasks.push("Deploy application");
-  tasks.push("Write README and project documentation");
+  tasks.push("Write README with a demo GIF");
   tasks.push("Write one paragraph on a trade-off you made");
   return tasks;
 }
@@ -37,7 +38,7 @@ export function defaultFlagshipTasks(f: FlagshipProject): string[] {
 }
 
 export function defaultFlagshipMilestones(f: FlagshipProject): string[] {
-  return f.features;
+  return [...f.features, ...(f.newFeatures ?? [])];
 }
 
 export function tasksOf(progress: ProjectProgress | FlagshipProgress | undefined, defaults: string[]): ChecklistItem[] {

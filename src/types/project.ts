@@ -13,6 +13,8 @@ export interface Project {
   name: string;
   /** "What you build" column from the source ladder. */
   description: string;
+  /** "Standout feature" column (v2 ladder): the one thing that makes the project worth demoing. */
+  standout?: string;
   bandId: string;
   difficulty: Difficulty;
   stack: StackItem[];
@@ -45,6 +47,10 @@ export interface FlagshipProject {
   frontend: string;
   market: string;
   features: string[];
+  /** Signature features added in the v2 ladder. */
+  newFeatures?: string[];
+  /** The flagship's production bar, e.g. "99.9% uptime, audit trail on every entry". */
+  productionBar?: string;
   whyCompany: string;
   difficulty: Difficulty;
   fields: FlagshipField[];

@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Rocket } from "lucide-react";
+import { Check, Rocket, Sparkles } from "lucide-react";
 import { useCatalog } from "@/hooks/useCatalog";
 import { useAppStore } from "@/store";
 import { PageHeader } from "@/components/shared/common";
@@ -23,7 +23,7 @@ export default function AdvancedProjectsPage() {
         description="Seven year-long, production-grade builds. Each covers frontend, backend, database, AI, testing, DevOps and infrastructure on a different main stack, targets a real market, and could become a company. Progress here is independent of the 100-level ladder."
       />
       <div className="mb-6 rounded-lg border border-border bg-muted/30 px-4 py-3 text-xs text-muted-foreground">
-        {SOURCE_GUIDANCE.ladderRules[5]} {lvl.highest < 60 ? `You've completed up to level ${lvl.highest || 0} so far.` : "You're past level 60 — a good time to start one."}
+        {SOURCE_GUIDANCE.ladderRules[SOURCE_GUIDANCE.ladderRules.length - 1]} {lvl.highest < 60 ? `You've completed up to level ${lvl.highest || 0} so far.` : "You're past level 60 — a good time to start one."}
       </div>
       <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
         {catalog.flagships.map((f, i) => {
@@ -45,7 +45,19 @@ export default function AdvancedProjectsPage() {
                 <div><dt className="text-muted-foreground">Backend</dt><dd>{f.mainBackend}</dd></div>
                 <div><dt className="text-muted-foreground">Frontend</dt><dd>{f.frontend}</dd></div>
                 <div className="col-span-2"><dt className="text-muted-foreground">Market</dt><dd>{f.market}</dd></div>
+                {f.productionBar && <div className="col-span-2"><dt className="text-muted-foreground">Production bar</dt><dd>{f.productionBar}</dd></div>}
               </dl>
+              <div className="relative mt-4">
+                <p className="mb-1.5 text-[10.5px] font-medium uppercase tracking-wide text-muted-foreground">Key features</p>
+                <ul className="space-y-1 text-xs">
+                  {f.features.map((x) => (
+                    <li key={x} className="flex gap-1.5"><Check className="mt-0.5 size-3 shrink-0" style={{ color: accent }} /><span>{x}</span></li>
+                  ))}
+                  {(f.newFeatures ?? []).map((x) => (
+                    <li key={x} className="flex gap-1.5"><Sparkles className="mt-0.5 size-3 shrink-0" style={{ color: accent }} /><span><span className="font-medium" style={{ color: accent }}>New:</span> {x}</span></li>
+                  ))}
+                </ul>
+              </div>
               <div className="relative mt-4 flex flex-wrap gap-1">
                 {f.fields.map((x) => <span key={x.label} className="rounded bg-muted px-1.5 py-0.5 text-[10.5px] text-muted-foreground">{x.label}</span>)}
               </div>

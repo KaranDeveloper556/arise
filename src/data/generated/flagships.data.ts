@@ -16,13 +16,18 @@ export const FLAGSHIPS: FlagshipProject[] = [
    "90-day cash-flow forecast with \"what if\" sliders",
    "Ask-anything chat over your own books, with cited entries"
   ],
+  "newFeatures": [
+   "Voice queries in Hindi and English (\"how much did I spend on stock this week?\")",
+   "Fraud and duplicate-bill alerts, plus a one-click CA share link with read-only access"
+  ],
+  "productionBar": "99.9% uptime, audit trail on every entry",
   "whyCompany": "millions of small businesses still keep paper ledgers; charge a monthly subscription per business",
   "difficulty": "expert",
   "fields": [
    {
     "field": "frontend",
     "label": "Frontend",
-    "raw": "Angular, TypeScript, Angular Material, RxJS, D3.js, PWA",
+    "raw": "Angular, TypeScript, Angular Material, RxJS, Signals, D3.js, PWA",
     "items": [
      {
       "label": "Angular",
@@ -49,6 +54,12 @@ export const FLAGSHIPS: FlagshipProject[] = [
       ]
      },
      {
+      "label": "Signals",
+      "techIds": [
+       "angular-signals"
+      ]
+     },
+     {
       "label": "D3.js",
       "techIds": [
        "d3js"
@@ -65,7 +76,7 @@ export const FLAGSHIPS: FlagshipProject[] = [
    {
     "field": "backend",
     "label": "Backend",
-    "raw": "Java 21, Spring Boot, Spring Security, Spring Data JPA, Virtual threads, Temporal, Kafka",
+    "raw": "Java 21, Spring Boot, Spring Security, Spring Data JPA, Virtual threads, Temporal, Kafka, Account Aggregator APIs",
     "items": [
      {
       "label": "Java 21",
@@ -108,6 +119,10 @@ export const FLAGSHIPS: FlagshipProject[] = [
       "techIds": [
        "apache-kafka"
       ]
+     },
+     {
+      "label": "Account Aggregator APIs",
+      "techIds": []
      }
     ]
    },
@@ -151,7 +166,7 @@ export const FLAGSHIPS: FlagshipProject[] = [
    {
     "field": "ai",
     "label": "AI",
-    "raw": "Spring AI, Claude API, invoice OCR with vision models, XGBoost cash-flow forecasting, RAG over GST rules",
+    "raw": "Spring AI, Claude API, invoice OCR with vision models, XGBoost cash-flow forecasting, RAG over GST rules, anomaly detection on spending",
     "items": [
      {
       "label": "Spring AI",
@@ -183,13 +198,19 @@ export const FLAGSHIPS: FlagshipProject[] = [
        "embeddings",
        "vector-databases"
       ]
+     },
+     {
+      "label": "anomaly detection on spending",
+      "techIds": [
+       "regression-classification-clustering"
+      ]
      }
     ]
    },
    {
     "field": "testing",
     "label": "Testing",
-    "raw": "JUnit 5, Mockito, Testcontainers, Pact, Gatling, Playwright",
+    "raw": "JUnit 5, Mockito, Testcontainers, Pact, Gatling, Playwright, golden-file tests for GST returns",
     "items": [
      {
       "label": "JUnit 5",
@@ -226,6 +247,10 @@ export const FLAGSHIPS: FlagshipProject[] = [
       "techIds": [
        "playwright"
       ]
+     },
+     {
+      "label": "golden-file tests for GST returns",
+      "techIds": []
      }
     ]
    },
@@ -275,7 +300,7 @@ export const FLAGSHIPS: FlagshipProject[] = [
    {
     "field": "infrastructure",
     "label": "Infrastructure",
-    "raw": "AWS EKS, RDS, S3, Terraform, Vault, CloudFront, multi-AZ",
+    "raw": "AWS EKS, RDS, S3, Terraform, Vault, CloudFront, multi-AZ, encrypted backups with point-in-time restore",
     "items": [
      {
       "label": "AWS EKS",
@@ -318,6 +343,13 @@ export const FLAGSHIPS: FlagshipProject[] = [
       "techIds": [
        "multi-az-deployments"
       ]
+     },
+     {
+      "label": "encrypted backups with point-in-time restore",
+      "techIds": [
+       "backups-and-point-in-time-recovery",
+       "encryption-at-rest-and-in-transit"
+      ]
      }
     ]
    }
@@ -338,6 +370,11 @@ export const FLAGSHIPS: FlagshipProject[] = [
    "Postmortem draft written automatically after resolution",
    "Slack bot that answers \"what changed in checkout in the last hour?\""
   ],
+  "newFeatures": [
+   "Runbook autopilot that runs safe diagnostic steps (with approval) while engineers wake up",
+   "Incident replay mode to train new on-call engineers on real past incidents"
+  ],
+  "productionBar": "Root cause in under 2 minutes from alert",
   "whyCompany": "every software team has on-call pain; price per seat or per GB ingested",
   "difficulty": "expert",
   "fields": [
@@ -467,7 +504,7 @@ export const FLAGSHIPS: FlagshipProject[] = [
    {
     "field": "ai",
     "label": "AI",
-    "raw": "LangGraph agents, Claude API, MCP servers for Grafana and GitHub, RAG over past postmortems, Langfuse",
+    "raw": "LangGraph agents, Claude API, MCP servers for Grafana, Kubernetes and GitHub, RAG over past postmortems, Langfuse",
     "items": [
      {
       "label": "LangGraph agents",
@@ -483,9 +520,17 @@ export const FLAGSHIPS: FlagshipProject[] = [
       ]
      },
      {
-      "label": "MCP servers for Grafana and GitHub",
+      "label": "MCP servers for Grafana",
       "techIds": [
-       "model-context-protocol-mcp"
+       "model-context-protocol-mcp",
+       "grafana"
+      ]
+     },
+     {
+      "label": "Kubernetes and GitHub",
+      "techIds": [
+       "kubernetes",
+       "github"
       ]
      },
      {
@@ -506,7 +551,7 @@ export const FLAGSHIPS: FlagshipProject[] = [
    {
     "field": "testing",
     "label": "Testing",
-    "raw": "Vitest, Playwright, k6, Promptfoo evals on replayed incidents",
+    "raw": "Vitest, Playwright, k6, Promptfoo evals on replayed incidents, chaos-injected test environments",
     "items": [
      {
       "label": "Vitest",
@@ -531,6 +576,12 @@ export const FLAGSHIPS: FlagshipProject[] = [
       "techIds": [
        "promptfoo",
        "eval-datasets"
+      ]
+     },
+     {
+      "label": "chaos-injected test environments",
+      "techIds": [
+       "chaos-engineering"
       ]
      }
     ]
@@ -626,13 +677,18 @@ export const FLAGSHIPS: FlagshipProject[] = [
    "Auto-generated practice quizzes and weak-topic reports per student",
    "Parent dashboard with attendance and progress"
   ],
+  "newFeatures": [
+   "Photo a handwritten maths problem and get a step-by-step solution with hints, not just the answer",
+   "Low-bandwidth mode that switches to audio plus whiteboard strokes on slow networks"
+  ],
+  "productionBar": "10,000 students in one live class",
   "whyCompany": "India has tens of thousands of coaching institutes; sell a white-label app per institute",
   "difficulty": "advanced",
   "fields": [
    {
     "field": "frontend",
     "label": "Frontend",
-    "raw": "Nuxt (Vue), TypeScript, Tailwind CSS, WebRTC, Canvas whiteboard, PWA",
+    "raw": "Nuxt (Vue), TypeScript, Tailwind CSS, WebRTC (SFU via mediasoup), Canvas whiteboard, PWA",
     "items": [
      {
       "label": "Nuxt (Vue)",
@@ -653,7 +709,7 @@ export const FLAGSHIPS: FlagshipProject[] = [
       ]
      },
      {
-      "label": "WebRTC",
+      "label": "WebRTC (SFU via mediasoup)",
       "techIds": [
        "webrtc"
       ]
@@ -755,7 +811,7 @@ export const FLAGSHIPS: FlagshipProject[] = [
    {
     "field": "ai",
     "label": "AI",
-    "raw": "Whisper transcription, Gemini API, RAG over lecture transcripts, auto quiz generation, doubt-solving with image input",
+    "raw": "Whisper transcription, Gemini API, RAG over lecture transcripts, auto quiz generation, doubt-solving with image input, handwriting OCR",
     "items": [
      {
       "label": "Whisper transcription",
@@ -782,6 +838,12 @@ export const FLAGSHIPS: FlagshipProject[] = [
      },
      {
       "label": "doubt-solving with image input",
+      "techIds": [
+       "vision-models"
+      ]
+     },
+     {
+      "label": "handwriting OCR",
       "techIds": [
        "vision-models"
       ]
@@ -922,13 +984,18 @@ export const FLAGSHIPS: FlagshipProject[] = [
    "Ranked shortlist with explainable scores per rubric item",
    "Campus mode: screen 5,000 students for one drive in a day"
   ],
+  "newFeatures": [
+   "Personalized feedback report for every candidate, including those not selected",
+   "Interview highlight reel: the 3 strongest answer clips per shortlisted candidate"
+  ],
+  "productionBar": "5,000 interviews a day, bias audit per role",
   "whyCompany": "hiring is slow and costly everywhere; charge per hire or per job post",
   "difficulty": "expert",
   "fields": [
    {
     "field": "frontend",
     "label": "Frontend",
-    "raw": "React Router 7, TypeScript, Tailwind CSS, Radix UI, Monaco-style code editor; Expo mobile app for candidates",
+    "raw": "React Router 7, TypeScript, Tailwind CSS, Radix UI, Monaco code editor; Expo mobile app for candidates",
     "items": [
      {
       "label": "React Router 7",
@@ -955,7 +1022,7 @@ export const FLAGSHIPS: FlagshipProject[] = [
       ]
      },
      {
-      "label": "Monaco-style code editor",
+      "label": "Monaco code editor",
       "techIds": []
      },
      {
@@ -1057,7 +1124,7 @@ export const FLAGSHIPS: FlagshipProject[] = [
    {
     "field": "ai",
     "label": "AI",
-    "raw": "OpenAI and Claude APIs, Whisper, text-to-speech voice interviewer, resume parsing with structured outputs, bias checks",
+    "raw": "OpenAI and Claude APIs, Whisper, text-to-speech voice interviewer, resume parsing with structured outputs, bias checks, skill-graph matching",
     "items": [
      {
       "label": "OpenAI and Claude APIs",
@@ -1087,13 +1154,19 @@ export const FLAGSHIPS: FlagshipProject[] = [
      {
       "label": "bias checks",
       "techIds": []
+     },
+     {
+      "label": "skill-graph matching",
+      "techIds": [
+       "embeddings"
+      ]
      }
     ]
    },
    {
     "field": "testing",
     "label": "Testing",
-    "raw": "Jest, Supertest, Pact, Playwright, Maestro (mobile), Promptfoo",
+    "raw": "Jest, Supertest, Pact, Playwright, Maestro (mobile), Promptfoo, fairness test sets",
     "items": [
      {
       "label": "Jest",
@@ -1129,6 +1202,12 @@ export const FLAGSHIPS: FlagshipProject[] = [
       "label": "Promptfoo",
       "techIds": [
        "promptfoo"
+      ]
+     },
+     {
+      "label": "fairness test sets",
+      "techIds": [
+       "eval-datasets"
       ]
      }
     ]
@@ -1173,7 +1252,7 @@ export const FLAGSHIPS: FlagshipProject[] = [
    {
     "field": "infrastructure",
     "label": "Infrastructure",
-    "raw": "Azure AKS, Azure Blob Storage, Terraform, sandboxed code runners on Kubernetes",
+    "raw": "Azure AKS, Azure Blob Storage, Terraform, sandboxed code runners (gVisor) on Kubernetes",
     "items": [
      {
       "label": "Azure AKS",
@@ -1195,7 +1274,7 @@ export const FLAGSHIPS: FlagshipProject[] = [
       ]
      },
      {
-      "label": "sandboxed code runners on Kubernetes",
+      "label": "sandboxed code runners (gVisor) on Kubernetes",
       "techIds": [
        "sandboxed-tool-execution",
        "kubernetes"
@@ -1220,6 +1299,11 @@ export const FLAGSHIPS: FlagshipProject[] = [
    "Chat assistant that recommends products and applies discounts",
    "WhatsApp and Instagram order sync"
   ],
+  "newFeatures": [
+   "Visual search: shoppers upload a photo and find similar products in the store",
+   "AI pricing coach that suggests discounts from stock levels and competitor prices, with A/B tested store themes"
+  ],
+  "productionBar": "p95 page load under 1 second worldwide",
   "whyCompany": "millions of small sellers want their own store; charge a monthly plan plus a small transaction fee",
   "difficulty": "advanced",
   "fields": [
@@ -1263,7 +1347,7 @@ export const FLAGSHIPS: FlagshipProject[] = [
    {
     "field": "backend",
     "label": "Backend",
-    "raw": "Hono, TypeScript, Hono RPC, Cloudflare Workers, Durable Objects (carts and inventory), Razorpay",
+    "raw": "Hono, TypeScript, Hono RPC, Cloudflare Workers, Durable Objects (carts and inventory), Queues, Razorpay",
     "items": [
      {
       "label": "Hono",
@@ -1293,6 +1377,12 @@ export const FLAGSHIPS: FlagshipProject[] = [
       "label": "Durable Objects (carts and inventory)",
       "techIds": [
        "durable-objects"
+      ]
+     },
+     {
+      "label": "Queues",
+      "techIds": [
+       "message-queues"
       ]
      },
      {
@@ -1500,13 +1590,18 @@ export const FLAGSHIPS: FlagshipProject[] = [
    "Mandi price forecasts: when and where to sell",
    "Expert escalation when the model is unsure"
   ],
+  "newFeatures": [
+   "On-device diagnosis with no internet at all, syncing results when a signal returns",
+   "Field health map from satellite images that warns of stress before it is visible"
+  ],
+  "productionBar": "Works offline and on 2G, 10+ languages",
   "whyCompany": "over 100 million farming households; revenue from input-seller partnerships and premium advice",
   "difficulty": "expert",
   "fields": [
    {
     "field": "frontend",
     "label": "Frontend",
-    "raw": "React Native, Expo, NativeWind, offline-first sync; SvelteKit dashboard for agri-experts",
+    "raw": "React Native, Expo, NativeWind, offline-first sync, on-device model; SvelteKit dashboard for agri-experts",
     "items": [
      {
       "label": "React Native",
@@ -1533,6 +1628,12 @@ export const FLAGSHIPS: FlagshipProject[] = [
       ]
      },
      {
+      "label": "on-device model",
+      "techIds": [
+       "model-serving"
+      ]
+     },
+     {
       "label": "SvelteKit dashboard for agri-experts",
       "techIds": [
        "svelte-and-sveltekit"
@@ -1543,7 +1644,7 @@ export const FLAGSHIPS: FlagshipProject[] = [
    {
     "field": "backend",
     "label": "Backend",
-    "raw": "Go (API gateway and core services), Python FastAPI (ML services), gRPC between them, NATS",
+    "raw": "Go (API gateway and core services), Python FastAPI (ML services), gRPC between them, NATS, IVR/SMS fallback",
     "items": [
      {
       "label": "Go (API gateway and core services)",
@@ -1568,18 +1669,23 @@ export const FLAGSHIPS: FlagshipProject[] = [
       "techIds": [
        "nats"
       ]
+     },
+     {
+      "label": "IVR/SMS fallback",
+      "techIds": []
      }
     ]
    },
    {
     "field": "database",
     "label": "Database",
-    "raw": "PostgreSQL, TimescaleDB (prices and weather), Redis, MinIO / S3 for images",
+    "raw": "PostgreSQL + PostGIS, TimescaleDB (prices and weather), Redis, MinIO / S3 for images",
     "items": [
      {
-      "label": "PostgreSQL",
+      "label": "PostgreSQL + PostGIS",
       "techIds": [
-       "postgresql"
+       "postgresql",
+       "postgis"
       ]
      },
      {
@@ -1605,18 +1711,14 @@ export const FLAGSHIPS: FlagshipProject[] = [
    {
     "field": "ai",
     "label": "AI",
-    "raw": "PyTorch crop disease model, fine-tuned with LoRA, Whisper for Hindi and regional speech, price forecasting with LightGBM, MLflow",
+    "raw": "PyTorch crop disease model fine-tuned with LoRA and exported to TFLite, Whisper for Hindi and regional speech, LightGBM price forecasting, satellite NDVI crop-health maps, MLflow",
     "items": [
      {
-      "label": "PyTorch crop disease model",
+      "label": "PyTorch crop disease model fine-tuned with LoRA and exported to TFLite",
       "techIds": [
-       "pytorch"
-      ]
-     },
-     {
-      "label": "fine-tuned with LoRA",
-      "techIds": [
-       "lora-and-qlora"
+       "pytorch",
+       "lora-and-qlora",
+       "tensorflow-and-keras"
       ]
      },
      {
@@ -1626,9 +1728,15 @@ export const FLAGSHIPS: FlagshipProject[] = [
       ]
      },
      {
-      "label": "price forecasting with LightGBM",
+      "label": "LightGBM price forecasting",
       "techIds": [
        "lightgbm"
+      ]
+     },
+     {
+      "label": "satellite NDVI crop-health maps",
+      "techIds": [
+       "vision-models"
       ]
      },
      {
@@ -1642,7 +1750,7 @@ export const FLAGSHIPS: FlagshipProject[] = [
    {
     "field": "testing",
     "label": "Testing",
-    "raw": "Go testing, property-based tests, Maestro, Locust, model evaluation sets",
+    "raw": "Go testing, property-based tests, Maestro, Locust, model evaluation sets per region",
     "items": [
      {
       "label": "Go testing",
@@ -1669,7 +1777,7 @@ export const FLAGSHIPS: FlagshipProject[] = [
       ]
      },
      {
-      "label": "model evaluation sets",
+      "label": "model evaluation sets per region",
       "techIds": [
        "eval-datasets"
       ]
@@ -1764,7 +1872,12 @@ export const FLAGSHIPS: FlagshipProject[] = [
    "Protects LLM endpoints from prompt injection and abuse",
    "Plain-English explanation of every blocked attack"
   ],
-  "whyCompany": "API attacks are the top breach cause; sell open-core with a paid cloud and enterprise tier",
+  "newFeatures": [
+   "Shadow-API discovery that finds undocumented endpoints and generates their OpenAPI spec",
+   "Attack replay sandbox: re-run any blocked attack against staging to verify the fix"
+  ],
+  "productionBar": "Under 1 ms added latency at 100,000 rps",
+  "whyCompany": "API attacks are a leading breach cause; sell open-core with a paid cloud and enterprise tier",
   "difficulty": "expert",
   "fields": [
    {
@@ -1807,7 +1920,7 @@ export const FLAGSHIPS: FlagshipProject[] = [
    {
     "field": "backend",
     "label": "Backend",
-    "raw": "Rust (Axum, Tokio), Kafka, gRPC control plane, OpenAPI schema enforcement, WebAssembly plugins",
+    "raw": "Rust (Axum, Tokio), Kafka, gRPC control plane, OpenAPI schema enforcement, WebAssembly plugins, eBPF traffic capture",
     "items": [
      {
       "label": "Rust (Axum, Tokio)",
@@ -1837,6 +1950,12 @@ export const FLAGSHIPS: FlagshipProject[] = [
       "label": "WebAssembly plugins",
       "techIds": [
        "webassembly-basics"
+      ]
+     },
+     {
+      "label": "eBPF traffic capture",
+      "techIds": [
+       "ebpf"
       ]
      }
     ]

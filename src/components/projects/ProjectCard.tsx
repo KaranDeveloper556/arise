@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { Sparkles } from "lucide-react";
 import type { Project } from "@/types/project";
 import { useAppStore } from "@/store";
 import { DifficultyBadge, StatusBadge } from "@/components/shared/badges";
@@ -26,6 +27,14 @@ export function ProjectCard({ p }: { p: Project }) {
       </div>
       <h3 className="mt-2 text-sm font-semibold leading-snug group-hover:text-primary">{p.name}</h3>
       <p className="mt-1 line-clamp-2 text-xs text-muted-foreground">{p.description}</p>
+      {p.standout && (
+        <div className="mt-2.5 rounded-md border border-primary/20 bg-primary/5 px-2.5 py-2">
+          <p className="flex items-center gap-1 text-[10.5px] font-medium uppercase tracking-wide text-primary">
+            <Sparkles className="size-3" />Standout feature
+          </p>
+          <p className="mt-0.5 line-clamp-3 text-xs leading-snug text-foreground/90">{p.standout}</p>
+        </div>
+      )}
       <div className="mt-3 flex flex-wrap items-center gap-1.5">
         <DifficultyBadge d={p.difficulty} />
         {[...cats, ...extra.slice(0, 1)].map((c) => (

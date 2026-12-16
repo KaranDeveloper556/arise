@@ -5,7 +5,8 @@ export const PROJECTS: Project[] = [
   "id": "level-001",
   "level": 1,
   "name": "Personal portfolio",
-  "description": "A responsive one-page site about you",
+  "description": "A responsive, accessible one-page site about you with a contact form",
+  "standout": "Dark/light theme that follows the OS and remembers your choice, plus a \"view as recruiter\" one-page mode",
   "bandId": "foundations",
   "difficulty": "beginner",
   "stack": [
@@ -40,15 +41,15 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Git",
+    "label": "Netlify Forms",
     "techIds": [
-     "git"
+     "netlify"
     ]
    },
    {
-    "label": "GitHub",
+    "label": "Git",
     "techIds": [
-     "github"
+     "git"
     ]
    },
    {
@@ -66,7 +67,8 @@ export const PROJECTS: Project[] = [
   "id": "level-002",
   "level": 2,
   "name": "Landing page clone",
-  "description": "A pixel-accurate copy of a real product landing page",
+  "description": "A pixel-accurate copy of a real product landing page scoring 95+ on Lighthouse",
+  "standout": "Scroll-triggered reveal animations that switch off under prefers-reduced-motion",
   "bandId": "foundations",
   "difficulty": "beginner",
   "stack": [
@@ -95,15 +97,15 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Lighthouse",
+    "label": "Intersection Observer",
     "techIds": [
-     "lighthouse"
+     "intersection-and-resize-observers"
     ]
    },
    {
-    "label": "Git",
+    "label": "Lighthouse",
     "techIds": [
-     "git"
+     "lighthouse"
     ]
    },
    {
@@ -127,7 +129,8 @@ export const PROJECTS: Project[] = [
   "id": "level-003",
   "level": 3,
   "name": "To-do app",
-  "description": "Add, edit, filter and persist tasks",
+  "description": "Add, edit, filter, drag to reorder and persist tasks",
+  "standout": "Natural-language dates: type \"call mom tomorrow 6pm\" and it sets the due time",
   "bandId": "foundations",
   "difficulty": "beginner",
   "stack": [
@@ -156,6 +159,12 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
+    "label": "Drag and Drop API",
+    "techIds": [
+     "drag-and-drop-api"
+    ]
+   },
+   {
     "label": "localStorage",
     "techIds": [
      "localstorage-and-sessionstorage"
@@ -165,12 +174,6 @@ export const PROJECTS: Project[] = [
     "label": "Vite",
     "techIds": [
      "vite"
-    ]
-   },
-   {
-    "label": "Git",
-    "techIds": [
-     "git"
     ]
    },
    {
@@ -188,7 +191,8 @@ export const PROJECTS: Project[] = [
   "id": "level-004",
   "level": 4,
   "name": "Weather app",
-  "description": "City search with forecast from a public API",
+  "description": "City search with hourly and 7-day forecast and geolocation",
+  "standout": "Background and animated icon that change with live conditions and local time of day",
   "bandId": "foundations",
   "difficulty": "beginner",
   "stack": [
@@ -205,6 +209,12 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
+    "label": "Geolocation API",
+    "techIds": [
+     "geolocation-api"
+    ]
+   },
+   {
     "label": "Tailwind CSS",
     "techIds": [
      "tailwind-css"
@@ -217,15 +227,9 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Responsive design",
+    "label": "Chart.js",
     "techIds": [
-     "responsive-design"
-    ]
-   },
-   {
-    "label": "Git",
-    "techIds": [
-     "git"
+     "chartjs"
     ]
    },
    {
@@ -249,7 +253,8 @@ export const PROJECTS: Project[] = [
   "id": "level-005",
   "level": 5,
   "name": "Quiz app",
-  "description": "Timed quiz with scores and results screen",
+  "description": "Timed quiz with categories, difficulty, scores and a results review",
+  "standout": "Adaptive difficulty: questions get harder after each streak of correct answers",
   "bandId": "foundations",
   "difficulty": "beginner",
   "stack": [
@@ -290,9 +295,9 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Git",
+    "label": "Testing Library",
     "techIds": [
-     "git"
+     "testing-library-react"
     ]
    },
    {
@@ -311,7 +316,8 @@ export const PROJECTS: Project[] = [
   "id": "level-006",
   "level": 6,
   "name": "Expense tracker",
-  "description": "Track spending with categories and charts",
+  "description": "Track spending with categories, budgets, charts and CSV import/export",
+  "standout": "Budget alerts plus a month-end spending forecast from your current pace",
   "bandId": "foundations",
   "difficulty": "beginner",
   "stack": [
@@ -346,15 +352,15 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Tailwind CSS",
+    "label": "Recharts",
     "techIds": [
-     "tailwind-css"
+     "recharts"
     ]
    },
    {
-    "label": "Vite",
+    "label": "Tailwind CSS",
     "techIds": [
-     "vite"
+     "tailwind-css"
     ]
    },
    {
@@ -372,7 +378,8 @@ export const PROJECTS: Project[] = [
   "id": "level-007",
   "level": 7,
   "name": "Offline notes app",
-  "description": "Markdown notes that work without internet",
+  "description": "Markdown notes with tags and full-text search that work without internet",
+  "standout": "Installable PWA with background sync and a conflict banner when two tabs edit one note",
   "bandId": "foundations",
   "difficulty": "beginner",
   "stack": [
@@ -389,13 +396,13 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "IndexedDB",
+    "label": "IndexedDB (Dexie)",
     "techIds": [
      "indexeddb"
     ]
    },
    {
-    "label": "Service Workers (PWA)",
+    "label": "Service Workers (Workbox)",
     "techIds": [
      "service-workers-and-pwa"
     ]
@@ -434,7 +441,8 @@ export const PROJECTS: Project[] = [
   "id": "level-008",
   "level": 8,
   "name": "GitHub profile finder",
-  "description": "Search users and show repos with caching",
+  "description": "Search users, show repos, languages and contribution stats with caching",
+  "standout": "Side-by-side \"compare two developers\" view with a language breakdown chart",
   "bandId": "foundations",
   "difficulty": "beginner",
   "stack": [
@@ -457,9 +465,10 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Tailwind CSS",
+    "label": "GitHub GraphQL API",
     "techIds": [
-     "tailwind-css"
+     "github",
+     "graphql"
     ]
    },
    {
@@ -469,9 +478,9 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Vite",
+    "label": "Recharts",
     "techIds": [
-     "vite"
+     "recharts"
     ]
    },
    {
@@ -488,7 +497,9 @@ export const PROJECTS: Project[] = [
    }
   ],
   "categories": [
+   "Full-Stack Development",
    "Frontend Development",
+   "Backend Development",
    "Testing"
   ]
  },
@@ -496,7 +507,8 @@ export const PROJECTS: Project[] = [
   "id": "level-009",
   "level": 9,
   "name": "Animated agency website",
-  "description": "Scroll-driven animated marketing site",
+  "description": "Scroll-driven animated marketing site with a case-study CMS feed",
+  "standout": "Page transitions between case studies using the View Transitions API, at 60 fps on mobile",
   "bandId": "foundations",
   "difficulty": "beginner",
   "stack": [
@@ -513,7 +525,7 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "GSAP",
+    "label": "GSAP ScrollTrigger",
     "techIds": [
      "gsap"
     ]
@@ -557,7 +569,8 @@ export const PROJECTS: Project[] = [
   "id": "level-010",
   "level": 10,
   "name": "Movie search app",
-  "description": "Search, details pages and favorites with SSR",
+  "description": "Search, details pages, watchlists and trailers with SSR and ISR",
+  "standout": "\"Where to watch\" by country, plus dynamic Open Graph share images per movie",
   "bandId": "foundations",
   "difficulty": "beginner",
   "stack": [
@@ -592,15 +605,15 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "SEO",
+    "label": "@vercel/og",
     "techIds": [
-     "seo"
+     "vercel-og"
     ]
    },
    {
-    "label": "Vitest",
+    "label": "Playwright",
     "techIds": [
-     "vitest"
+     "playwright"
     ]
    },
    {
@@ -619,7 +632,8 @@ export const PROJECTS: Project[] = [
   "id": "level-011",
   "level": 11,
   "name": "Books REST API",
-  "description": "CRUD API with validation and pagination",
+  "description": "CRUD API with validation, cursor pagination, filtering and API keys",
+  "standout": "Auto-generated OpenAPI docs with a \"try it\" playground and per-key rate limits",
   "bandId": "foundations",
   "difficulty": "beginner",
   "stack": [
@@ -660,9 +674,15 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Postman",
+    "label": "Swagger UI",
     "techIds": [
-     "postman"
+     "swagger-openapi"
+    ]
+   },
+   {
+    "label": "Jest",
+    "techIds": [
+     "jest"
     ]
    },
    {
@@ -681,8 +701,9 @@ export const PROJECTS: Project[] = [
  {
   "id": "level-012",
   "level": 12,
-  "name": "Basic URL shortener",
-  "description": "Short links with click counts",
+  "name": "URL shortener",
+  "description": "Short links with custom aliases, expiry, QR codes and click analytics",
+  "standout": "Per-link analytics by country, device and referrer, with a QR code you can download",
   "bandId": "foundations",
   "difficulty": "beginner",
   "stack": [
@@ -747,7 +768,8 @@ export const PROJECTS: Project[] = [
   "id": "level-013",
   "level": 13,
   "name": "Java bank account CLI",
-  "description": "Accounts, transfers and statements in the terminal",
+  "description": "Accounts, transfers, interest and statements in the terminal, saved to file",
+  "standout": "Undo for the last transaction and monthly statements exported to PDF",
   "bandId": "foundations",
   "difficulty": "beginner",
   "stack": [
@@ -782,6 +804,12 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
+    "label": "sealed interfaces",
+    "techIds": [
+     "records-sealed-classes-pattern-matching"
+    ]
+   },
+   {
     "label": "JUnit 5",
     "techIds": [
      "junit-5"
@@ -810,7 +838,8 @@ export const PROJECTS: Project[] = [
   "id": "level-014",
   "level": 14,
   "name": "Student management API",
-  "description": "Spring REST API with documented endpoints",
+  "description": "Spring REST API with documented endpoints, validation and grade reports",
+  "standout": "Bulk CSV upload of students with a per-row error report",
   "bandId": "foundations",
   "difficulty": "beginner",
   "stack": [
@@ -857,9 +886,9 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Postman",
+    "label": "Testcontainers",
     "techIds": [
-     "postman"
+     "testcontainers"
     ]
    }
   ],
@@ -873,7 +902,8 @@ export const PROJECTS: Project[] = [
   "id": "level-015",
   "level": 15,
   "name": "Developer blog",
-  "description": "Markdown blog with RSS, SEO and dark mode",
+  "description": "Markdown/MDX blog with RSS, SEO, dark mode and tags",
+  "standout": "Live code playgrounds inside posts plus a reading-time and table-of-contents sidebar",
   "bandId": "foundations",
   "difficulty": "beginner",
   "stack": [
@@ -890,15 +920,16 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Tailwind CSS",
+    "label": "MDX",
     "techIds": [
-     "tailwind-css"
+     "markdown",
+     "mdx"
     ]
    },
    {
-    "label": "Markdown",
+    "label": "Tailwind CSS",
     "techIds": [
-     "markdown"
+     "tailwind-css"
     ]
    },
    {
@@ -908,9 +939,9 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "SEO",
+    "label": "Pagefind search",
     "techIds": [
-     "seo"
+     "pagefind"
     ]
    },
    {
@@ -934,7 +965,8 @@ export const PROJECTS: Project[] = [
   "id": "level-016",
   "level": 16,
   "name": "Auth system from scratch",
-  "description": "Signup, login, refresh tokens and password reset",
+  "description": "Signup, login, refresh-token rotation, email verification and password reset",
+  "standout": "Active-sessions page with \"log out other devices\" and TOTP two-factor auth",
   "bandId": "full-stack-basics",
   "difficulty": "intermediate",
   "stack": [
@@ -963,15 +995,15 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "bcrypt",
+    "label": "Argon2",
     "techIds": [
      "password-hashing-bcrypt-argon2"
     ]
    },
    {
-    "label": "class-validator",
+    "label": "otplib",
     "techIds": [
-     "dtos-and-class-validator"
+     "otplib"
     ]
    },
    {
@@ -998,7 +1030,8 @@ export const PROJECTS: Project[] = [
   "id": "level-017",
   "level": 17,
   "name": "Full stack notes app",
-  "description": "Notes with tags and search on a typed API",
+  "description": "Notes with tags, search and sharing on an end-to-end typed API",
+  "standout": "Share a note by public link with view or edit permission",
   "bandId": "full-stack-basics",
   "difficulty": "intermediate",
   "stack": [
@@ -1009,9 +1042,9 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Hono",
+    "label": "Hono RPC",
     "techIds": [
-     "hono"
+     "hono-rpc-client"
     ]
    },
    {
@@ -1064,7 +1097,8 @@ export const PROJECTS: Project[] = [
   "id": "level-018",
   "level": 18,
   "name": "Job board",
-  "description": "Post, search and apply to jobs with roles",
+  "description": "Post, search and apply to jobs with recruiter and candidate roles",
+  "standout": "Saved-search email alerts when a new job matches your filters",
   "bandId": "full-stack-basics",
   "difficulty": "intermediate",
   "stack": [
@@ -1105,9 +1139,9 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "shadcn/ui",
+    "label": "Spring Mail",
     "techIds": [
-     "shadcn-ui"
+     "spring-mail"
     ]
    },
    {
@@ -1129,7 +1163,8 @@ export const PROJECTS: Project[] = [
   "id": "level-019",
   "level": 19,
   "name": "Product catalog",
-  "description": "Products, filters, cart and image uploads",
+  "description": "Products, faceted filters, cart and image uploads with thumbnails",
+  "standout": "Compare up to 4 products side by side, with a shareable comparison URL",
   "bandId": "full-stack-basics",
   "difficulty": "intermediate",
   "stack": [
@@ -1140,7 +1175,7 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Redux Toolkit",
+    "label": "Redux Toolkit (RTK Query)",
     "techIds": [
      "redux-toolkit"
     ]
@@ -1158,15 +1193,15 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Mongoose",
-    "techIds": [
-     "mongoose"
-    ]
-   },
-   {
     "label": "AWS S3",
     "techIds": [
      "s3"
+    ]
+   },
+   {
+    "label": "Sharp",
+    "techIds": [
+     "image-processing-sharp"
     ]
    },
    {
@@ -1195,7 +1230,8 @@ export const PROJECTS: Project[] = [
   "id": "level-020",
   "level": 20,
   "name": "Recipe finder",
-  "description": "Instant typo-tolerant recipe search",
+  "description": "Instant typo-tolerant recipe search with filters and ingredients",
+  "standout": "\"What's in my fridge\": list ingredients you have and get recipes ranked by fewest missing",
   "bandId": "full-stack-basics",
   "difficulty": "intermediate",
   "stack": [
@@ -1261,7 +1297,8 @@ export const PROJECTS: Project[] = [
   "id": "level-021",
   "level": 21,
   "name": "Habit tracker PWA",
-  "description": "Daily streaks that sync across devices",
+  "description": "Daily streaks that sync across devices and work offline",
+  "standout": "GitHub-style yearly heatmap plus push reminders at the time you usually check in",
   "bandId": "full-stack-basics",
   "difficulty": "intermediate",
   "stack": [
@@ -1296,9 +1333,9 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Tailwind CSS",
+    "label": "Web Push",
     "techIds": [
-     "tailwind-css"
+     "web-push"
     ]
    },
    {
@@ -1324,7 +1361,8 @@ export const PROJECTS: Project[] = [
   "id": "level-022",
   "level": 22,
   "name": "Real-time chat",
-  "description": "Rooms, typing indicators and message history",
+  "description": "Rooms, DMs, typing indicators, read receipts and message history",
+  "standout": "Online presence and file/image sharing with link previews",
   "bandId": "full-stack-basics",
   "difficulty": "intermediate",
   "stack": [
@@ -1341,9 +1379,10 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Socket.io",
+    "label": "Socket.io (Redis adapter)",
     "techIds": [
-     "websockets-and-socket-io"
+     "websockets-and-socket-io",
+     "redis"
     ]
    },
    {
@@ -1389,7 +1428,8 @@ export const PROJECTS: Project[] = [
   "id": "level-023",
   "level": 23,
   "name": "Live polling app",
-  "description": "Votes update for everyone instantly",
+  "description": "Votes update for everyone instantly, with one vote per person",
+  "standout": "Presenter mode with a live animated bar race and a QR code to join",
   "bandId": "full-stack-basics",
   "difficulty": "intermediate",
   "stack": [
@@ -1454,7 +1494,8 @@ export const PROJECTS: Project[] = [
   "id": "level-024",
   "level": 24,
   "name": "File sharing app",
-  "description": "Upload, share links that expire, virus-scan queue",
+  "description": "Resumable uploads, expiring share links and a virus-scan queue",
+  "standout": "Password-protected links that self-destruct after N downloads",
   "bandId": "full-stack-basics",
   "difficulty": "intermediate",
   "stack": [
@@ -1471,9 +1512,10 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "S3 presigned URLs",
+    "label": "S3 multipart presigned URLs",
     "techIds": [
-     "s3-presigned-urls"
+     "s3-presigned-urls",
+     "s3"
     ]
    },
    {
@@ -1495,9 +1537,9 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Redis",
+    "label": "ClamAV",
     "techIds": [
-     "redis"
+     "clamav"
     ]
    },
    {
@@ -1512,14 +1554,16 @@ export const PROJECTS: Project[] = [
    "Frontend Development",
    "Backend Development",
    "Database Engineering",
-   "DevOps"
+   "DevOps",
+   "Infrastructure"
   ]
  },
  {
   "id": "level-025",
   "level": 25,
   "name": "Mobile notes app",
-  "description": "Cross-platform notes with sign-in and sync",
+  "description": "Cross-platform notes with sign-in, offline edits and sync",
+  "standout": "Home-screen quick capture plus biometric lock for private notes",
   "bandId": "full-stack-basics",
   "difficulty": "intermediate",
   "stack": [
@@ -1554,15 +1598,15 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Zustand",
+    "label": "expo-local-authentication",
     "techIds": [
-     "zustand"
+     "expo"
     ]
    },
    {
-    "label": "Zod",
+    "label": "Zustand",
     "techIds": [
-     "zod"
+     "zustand"
     ]
    },
    {
@@ -1583,7 +1627,8 @@ export const PROJECTS: Project[] = [
   "id": "level-026",
   "level": 26,
   "name": "Admin dashboard",
-  "description": "Users, orders and charts with server-side tables",
+  "description": "Users, orders and charts with server-side tables and exports",
+  "standout": "Saved views and a global command palette (Ctrl+K) to jump anywhere",
   "bandId": "full-stack-basics",
   "difficulty": "intermediate",
   "stack": [
@@ -1603,6 +1648,12 @@ export const PROJECTS: Project[] = [
     "label": "TanStack Query",
     "techIds": [
      "tanstack-query"
+    ]
+   },
+   {
+    "label": "TanStack Table",
+    "techIds": [
+     "tanstack-table"
     ]
    },
    {
@@ -1628,12 +1679,6 @@ export const PROJECTS: Project[] = [
     "techIds": [
      "postgresql"
     ]
-   },
-   {
-    "label": "Vercel",
-    "techIds": [
-     "vercel"
-    ]
    }
   ],
   "categories": [
@@ -1647,7 +1692,8 @@ export const PROJECTS: Project[] = [
   "id": "level-027",
   "level": 27,
   "name": "Event booking app",
-  "description": "Book seats and pay online",
+  "description": "Pick seats on a seat map, hold them for 10 minutes and pay online",
+  "standout": "Seat holds that release automatically, plus a QR ticket checked in by phone camera",
   "bandId": "full-stack-basics",
   "difficulty": "intermediate",
   "stack": [
@@ -1676,6 +1722,13 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
+    "label": "Redis TTL",
+    "techIds": [
+     "redis",
+     "ttl-strategy"
+    ]
+   },
+   {
     "label": "Razorpay",
     "techIds": [
      "razorpay"
@@ -1685,12 +1738,6 @@ export const PROJECTS: Project[] = [
     "label": "Webhooks",
     "techIds": [
      "webhooks"
-    ]
-   },
-   {
-    "label": "React Hook Form",
-    "techIds": [
-     "react-hook-form"
     ]
    },
    {
@@ -1711,7 +1758,8 @@ export const PROJECTS: Project[] = [
   "id": "level-028",
   "level": 28,
   "name": "E-library with roles",
-  "description": "Admin, librarian and member roles with borrowing",
+  "description": "Admin, librarian and member roles with borrowing, holds and fines",
+  "standout": "Reservation waitlist that notifies the next member when a book is returned",
   "bandId": "full-stack-basics",
   "difficulty": "intermediate",
   "stack": [
@@ -1778,7 +1826,8 @@ export const PROJECTS: Project[] = [
   "id": "level-029",
   "level": 29,
   "name": "Weather dashboard with cache",
-  "description": "Multi-city dashboard served from the edge",
+  "description": "Multi-city dashboard served from the edge with stale-while-revalidate",
+  "standout": "Severe-weather alerts and a map layer showing rain radar",
   "bandId": "full-stack-basics",
   "difficulty": "intermediate",
   "stack": [
@@ -1807,9 +1856,9 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Tailwind CSS",
+    "label": "Leaflet",
     "techIds": [
-     "tailwind-css"
+     "leaflet"
     ]
    },
    {
@@ -1844,7 +1893,8 @@ export const PROJECTS: Project[] = [
   "id": "level-030",
   "level": 30,
   "name": "Portfolio CMS",
-  "description": "Edit your portfolio from an admin panel",
+  "description": "Edit your portfolio from an admin panel with drafts and publish",
+  "standout": "Live preview while editing plus a visitor analytics panel",
   "bandId": "full-stack-basics",
   "difficulty": "intermediate",
   "stack": [
@@ -1909,7 +1959,8 @@ export const PROJECTS: Project[] = [
   "id": "level-031",
   "level": 31,
   "name": "SaaS starter kit",
-  "description": "Auth, teams, billing and a dashboard to reuse later",
+  "description": "Auth, teams, invites, billing, usage limits and a dashboard to reuse later",
+  "standout": "Usage-based billing meter with plan limits enforced in middleware",
   "bandId": "real-product-features",
   "difficulty": "advanced",
   "stack": [
@@ -1946,6 +1997,12 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
+    "label": "Resend",
+    "techIds": [
+     "resend"
+    ]
+   },
+   {
     "label": "shadcn/ui",
     "techIds": [
      "shadcn-ui"
@@ -1955,12 +2012,6 @@ export const PROJECTS: Project[] = [
     "label": "Playwright",
     "techIds": [
      "playwright"
-    ]
-   },
-   {
-    "label": "Vercel",
-    "techIds": [
-     "vercel"
     ]
    }
   ],
@@ -1976,7 +2027,8 @@ export const PROJECTS: Project[] = [
   "id": "level-032",
   "level": 32,
   "name": "Multi-tenant project manager",
-  "description": "Workspaces with isolated data per team",
+  "description": "Workspaces with isolated data per team and custom roles",
+  "standout": "Audit log of every change, filterable by user and exportable",
   "bandId": "real-product-features",
   "difficulty": "advanced",
   "stack": [
@@ -2011,7 +2063,7 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "RBAC",
+    "label": "CASL (RBAC)",
     "techIds": [
      "rbac-and-abac"
     ]
@@ -2042,7 +2094,8 @@ export const PROJECTS: Project[] = [
   "id": "level-033",
   "level": 33,
   "name": "Kanban board",
-  "description": "Drag-and-drop board with optimistic updates",
+  "description": "Drag-and-drop board with optimistic updates and real-time sync",
+  "standout": "Multiplayer cursors plus undo/redo history across sessions",
   "bandId": "real-product-features",
   "difficulty": "advanced",
   "stack": [
@@ -2050,6 +2103,12 @@ export const PROJECTS: Project[] = [
     "label": "React",
     "techIds": [
      "react"
+    ]
+   },
+   {
+    "label": "dnd-kit",
+    "techIds": [
+     "dnd-kit"
     ]
    },
    {
@@ -2071,9 +2130,9 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Drizzle",
+    "label": "WebSockets",
     "techIds": [
-     "drizzle"
+     "websockets"
     ]
    },
    {
@@ -2086,12 +2145,6 @@ export const PROJECTS: Project[] = [
     "label": "Playwright",
     "techIds": [
      "playwright"
-    ]
-   },
-   {
-    "label": "Fly.io",
-    "techIds": [
-     "fly-io"
     ]
    }
   ],
@@ -2107,7 +2160,8 @@ export const PROJECTS: Project[] = [
   "id": "level-034",
   "level": 34,
   "name": "Social media app",
-  "description": "Posts, follows, feed, likes and search",
+  "description": "Posts, follows, ranked feed, likes, comments and search",
+  "standout": "Fan-out-on-write feed with a \"trending this hour\" tab",
   "bandId": "real-product-features",
   "difficulty": "advanced",
   "stack": [
@@ -2174,7 +2228,8 @@ export const PROJECTS: Project[] = [
   "id": "level-035",
   "level": 35,
   "name": "URL shortener at scale",
-  "description": "Billions-ready short links with analytics",
+  "description": "Short links handling 10,000 redirects per second with analytics",
+  "standout": "Real-time analytics dashboard fed by a ClickHouse stream, p99 redirect under 10 ms",
   "bandId": "real-product-features",
   "difficulty": "advanced",
   "stack": [
@@ -2240,7 +2295,8 @@ export const PROJECTS: Project[] = [
   "id": "level-036",
   "level": 36,
   "name": "Video streaming site",
-  "description": "Upload, transcode to HLS and stream",
+  "description": "Upload, transcode to multi-bitrate HLS and stream with adaptive quality",
+  "standout": "Auto-generated thumbnail sprites for scrub previews plus resume-where-you-left-off",
   "bandId": "real-product-features",
   "difficulty": "advanced",
   "stack": [
@@ -2275,7 +2331,7 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "CloudFront",
+    "label": "CloudFront signed URLs",
     "techIds": [
      "cloudfront"
     ]
@@ -2306,7 +2362,8 @@ export const PROJECTS: Project[] = [
   "id": "level-037",
   "level": 37,
   "name": "Live collaborative editor",
-  "description": "Google Docs-style multi-cursor editing",
+  "description": "Google Docs-style multi-cursor editing that works offline",
+  "standout": "Version history with a timeline slider to replay the document's edits",
   "bandId": "real-product-features",
   "difficulty": "advanced",
   "stack": [
@@ -2323,15 +2380,16 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "WebSockets",
+    "label": "Yjs (CRDT)",
     "techIds": [
-     "websockets"
+     "yjs",
+     "crdts"
     ]
    },
    {
-    "label": "CRDTs",
+    "label": "TipTap",
     "techIds": [
-     "crdts"
+     "tiptap"
     ]
    },
    {
@@ -2372,7 +2430,8 @@ export const PROJECTS: Project[] = [
   "id": "level-038",
   "level": 38,
   "name": "Food delivery app",
-  "description": "Customer app, live rider tracking and payments",
+  "description": "Customer app, restaurant panel, live rider tracking and payments",
+  "standout": "Live ETA that recalculates from the rider's GPS and traffic, on a moving map",
   "bandId": "real-product-features",
   "difficulty": "advanced",
   "stack": [
@@ -2395,9 +2454,10 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "PostgreSQL",
+    "label": "PostgreSQL + PostGIS",
     "techIds": [
-     "postgresql"
+     "postgresql",
+     "postgis"
     ]
    },
    {
@@ -2438,7 +2498,8 @@ export const PROJECTS: Project[] = [
   "id": "level-039",
   "level": 39,
   "name": "Microservice ordering system",
-  "description": "Orders, inventory and payments as services",
+  "description": "Orders, inventory and payments as services with retries and fallbacks",
+  "standout": "Distributed trace of one order across all services, viewable in Jaeger",
   "bandId": "real-product-features",
   "difficulty": "advanced",
   "stack": [
@@ -2468,8 +2529,9 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Circuit breakers",
+    "label": "Resilience4j",
     "techIds": [
+     "resilience4j",
      "circuit-breakers"
     ]
    },
@@ -2480,9 +2542,9 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Docker Compose",
+    "label": "OpenTelemetry",
     "techIds": [
-     "docker-compose"
+     "opentelemetry"
     ]
    },
    {
@@ -2505,7 +2567,8 @@ export const PROJECTS: Project[] = [
   "id": "level-040",
   "level": 40,
   "name": "GraphQL movie API",
-  "description": "Typed GraphQL API without N+1 queries",
+  "description": "Typed GraphQL API with subscriptions and no N+1 queries",
+  "standout": "Persisted queries and per-field cost limits to stop abusive queries",
   "bandId": "real-product-features",
   "difficulty": "advanced",
   "stack": [
@@ -2571,7 +2634,8 @@ export const PROJECTS: Project[] = [
   "id": "level-041",
   "level": 41,
   "name": "gRPC services demo",
-  "description": "Two services in two languages over gRPC",
+  "description": "Two services in two languages over gRPC with streaming",
+  "standout": "Bidirectional streaming live price ticker plus a gRPC-Web browser client",
   "bandId": "real-product-features",
   "difficulty": "advanced",
   "stack": [
@@ -2600,15 +2664,15 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "PostgreSQL",
+    "label": "Buf",
     "techIds": [
-     "postgresql"
+     "grpc-and-protocol-buffers"
     ]
    },
    {
-    "label": "Nginx",
+    "label": "Envoy",
     "techIds": [
-     "nginx"
+     "envoy"
     ]
    },
    {
@@ -2626,7 +2690,6 @@ export const PROJECTS: Project[] = [
   ],
   "categories": [
    "Backend Development",
-   "Database Engineering",
    "Testing",
    "DevOps",
    "Infrastructure",
@@ -2637,7 +2700,8 @@ export const PROJECTS: Project[] = [
   "id": "level-042",
   "level": 42,
   "name": "Full e-commerce store",
-  "description": "Search, cart, checkout and order emails",
+  "description": "Search, cart, coupons, checkout, order tracking and emails",
+  "standout": "Abandoned-cart recovery emails and stock reserved during checkout",
   "bandId": "real-product-features",
   "difficulty": "advanced",
   "stack": [
@@ -2703,7 +2767,8 @@ export const PROJECTS: Project[] = [
   "id": "level-043",
   "level": 43,
   "name": "Notification service",
-  "description": "Email, push and in-app notifications from one API",
+  "description": "Email, SMS, push and in-app notifications from one API",
+  "standout": "User preferences, quiet hours and digest batching (\"5 new likes\" in one message)",
   "bandId": "real-product-features",
   "difficulty": "advanced",
   "stack": [
@@ -2769,7 +2834,8 @@ export const PROJECTS: Project[] = [
   "id": "level-044",
   "level": 44,
   "name": "Website analytics tool",
-  "description": "Privacy-friendly Google Analytics alternative",
+  "description": "Privacy-friendly Google Analytics alternative with a one-line script",
+  "standout": "Live visitors map plus funnels and goals without cookies",
   "bandId": "real-product-features",
   "difficulty": "advanced",
   "stack": [
@@ -2836,7 +2902,8 @@ export const PROJECTS: Project[] = [
   "id": "level-045",
   "level": 45,
   "name": "Feature flag service",
-  "description": "Flags, percentage rollouts and a TypeScript SDK",
+  "description": "Flags, percentage rollouts, user targeting and a TypeScript SDK",
+  "standout": "Kill switch that flips in under 1 second via streamed updates, plus a flag audit trail",
   "bandId": "real-product-features",
   "difficulty": "advanced",
   "stack": [
@@ -2847,7 +2914,7 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Redis",
+    "label": "Redis pub/sub",
     "techIds": [
      "redis"
     ]
@@ -2862,6 +2929,12 @@ export const PROJECTS: Project[] = [
     "label": "Drizzle",
     "techIds": [
      "drizzle"
+    ]
+   },
+   {
+    "label": "Server-Sent Events",
+    "techIds": [
+     "server-sent-events"
     ]
    },
    {
@@ -2881,19 +2954,12 @@ export const PROJECTS: Project[] = [
     "techIds": [
      "vitest"
     ]
-   },
-   {
-    "label": "Docker",
-    "techIds": [
-     "docker"
-    ]
    }
   ],
   "categories": [
    "Backend Development",
    "Database Engineering",
    "Testing",
-   "DevOps",
    "Developer Tools"
   ]
  },
@@ -2901,7 +2967,8 @@ export const PROJECTS: Project[] = [
   "id": "level-046",
   "level": 46,
   "name": "Fully tested REST API",
-  "description": "An API with unit, integration and contract tests",
+  "description": "An API with unit, integration, contract and mutation tests at 90% coverage",
+  "standout": "Mutation-testing score shown as a badge, with the build failing if it drops",
   "bandId": "testing-and-devops",
   "difficulty": "advanced",
   "stack": [
@@ -2942,15 +3009,15 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "GitHub Actions",
+    "label": "Stryker",
     "techIds": [
-     "github-actions"
+     "mutation-testing-stryker-pit"
     ]
    },
    {
-    "label": "SonarQube",
+    "label": "GitHub Actions",
     "techIds": [
-     "sonarqube"
+     "github-actions"
     ]
    }
   ],
@@ -2965,7 +3032,8 @@ export const PROJECTS: Project[] = [
   "id": "level-047",
   "level": 47,
   "name": "Monorepo CI/CD pipeline",
-  "description": "Web and API in one repo, deployed on every merge",
+  "description": "Web, API and shared packages in one repo, deployed on every merge",
+  "standout": "Preview environment per pull request, torn down automatically on merge",
   "bandId": "testing-and-devops",
   "difficulty": "advanced",
   "stack": [
@@ -3012,9 +3080,10 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Vercel",
+    "label": "Changesets",
     "techIds": [
-     "vercel"
+     "monorepo-strategy",
+     "changelogs"
     ]
    }
   ],
@@ -3030,7 +3099,8 @@ export const PROJECTS: Project[] = [
   "id": "level-048",
   "level": 48,
   "name": "Observable Spring app",
-  "description": "Metrics, logs and traces for a Spring service",
+  "description": "Metrics, logs and traces for a Spring service with SLOs",
+  "standout": "SLO dashboard with error-budget burn alerts sent to Slack",
   "bandId": "testing-and-devops",
   "difficulty": "advanced",
   "stack": [
@@ -3071,22 +3141,22 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Docker Compose",
+    "label": "Tempo",
     "techIds": [
-     "docker-compose"
+     "jaeger-tempo-tracing"
     ]
    },
    {
-    "label": "JUnit 5",
+    "label": "Alertmanager",
     "techIds": [
-     "junit-5"
+     "prometheus",
+     "alerting-without-alert-fatigue"
     ]
    }
   ],
   "categories": [
    "Backend Development",
    "Database Engineering",
-   "Testing",
    "DevOps"
   ]
  },
@@ -3094,7 +3164,8 @@ export const PROJECTS: Project[] = [
   "id": "level-049",
   "level": 49,
   "name": "Ticket booking under load",
-  "description": "No double-booking at 5,000 requests per second",
+  "description": "No double-booking at 10,000 requests per second",
+  "standout": "Virtual waiting room that queues users fairly during a flash sale",
   "bandId": "testing-and-devops",
   "difficulty": "advanced",
   "stack": [
@@ -3162,7 +3233,8 @@ export const PROJECTS: Project[] = [
   "id": "level-050",
   "level": 50,
   "name": "E2E test suite",
-  "description": "Full browser test suite for your level 42 store",
+  "description": "Full browser, visual and accessibility test suite for your level 42 store",
+  "standout": "Tests run in parallel shards in under 5 minutes, with video replays of failures",
   "bandId": "testing-and-devops",
   "difficulty": "advanced",
   "stack": [
@@ -3173,15 +3245,15 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Cypress",
-    "techIds": [
-     "cypress"
-    ]
-   },
-   {
     "label": "MSW",
     "techIds": [
      "msw-api-mocking"
+    ]
+   },
+   {
+    "label": "axe-core",
+    "techIds": [
+     "axe"
     ]
    },
    {
@@ -3216,6 +3288,7 @@ export const PROJECTS: Project[] = [
    }
   ],
   "categories": [
+   "Frontend Development",
    "Testing",
    "DevOps",
    "Developer Tools"
@@ -3225,7 +3298,8 @@ export const PROJECTS: Project[] = [
   "id": "level-051",
   "level": 51,
   "name": "Mini Heroku (self-hosted PaaS)",
-  "description": "Push a repo, get a running app with a URL",
+  "description": "Push a repo, get a running app with a URL, logs and env vars",
+  "standout": "Buildpack auto-detection (Node, Python, Go) plus one-click rollback",
   "bandId": "testing-and-devops",
   "difficulty": "advanced",
   "stack": [
@@ -3260,9 +3334,9 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Bash",
+    "label": "Nixpacks",
     "techIds": [
-     "bash-scripting"
+     "nixpacks"
     ]
    },
    {
@@ -3290,7 +3364,8 @@ export const PROJECTS: Project[] = [
   "id": "level-052",
   "level": 52,
   "name": "Blue-green deploys on a VPS",
-  "description": "Zero-downtime releases with instant rollback",
+  "description": "Zero-downtime releases with health checks and instant rollback",
+  "standout": "Automatic rollback when error rate spikes in the first 5 minutes after a release",
   "bandId": "testing-and-devops",
   "difficulty": "advanced",
   "stack": [
@@ -3313,6 +3388,12 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
+    "label": "Ansible",
+    "techIds": [
+     "ansible"
+    ]
+   },
+   {
     "label": "Node.js",
     "techIds": [
      "nodejs"
@@ -3325,19 +3406,13 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Bash",
+    "label": "Prometheus",
     "techIds": [
-     "bash-scripting"
+     "prometheus"
     ]
    },
    {
-    "label": "Ubuntu",
-    "techIds": [
-     "ubuntu"
-    ]
-   },
-   {
-    "label": "Uptime monitoring",
+    "label": "Uptime Kuma",
     "techIds": [
      "health-checks-and-uptime-monitoring"
     ]
@@ -3354,7 +3429,8 @@ export const PROJECTS: Project[] = [
   "id": "level-053",
   "level": 53,
   "name": "Rate limiter as a service",
-  "description": "Token bucket limits served from the edge",
+  "description": "Token bucket and sliding window limits served from the edge",
+  "standout": "Live dashboard of who is being throttled, with per-customer rule overrides",
   "bandId": "testing-and-devops",
   "difficulty": "advanced",
   "stack": [
@@ -3421,7 +3497,8 @@ export const PROJECTS: Project[] = [
   "id": "level-054",
   "level": 54,
   "name": "OAuth2 / OIDC auth server",
-  "description": "Your own Auth0 with passkeys",
+  "description": "Your own Auth0 with passkeys, consent screens and social login",
+  "standout": "Passwordless passkey login plus a device-code flow for TVs and CLIs",
   "bandId": "testing-and-devops",
   "difficulty": "advanced",
   "stack": [
@@ -3432,9 +3509,10 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Spring Security",
+    "label": "Spring Authorization Server",
     "techIds": [
-     "spring-security"
+     "spring-security",
+     "oauth-2-0"
     ]
    },
    {
@@ -3484,7 +3562,8 @@ export const PROJECTS: Project[] = [
   "id": "level-055",
   "level": 55,
   "name": "Payment webhook processor",
-  "description": "Idempotent, never-lose-a-payment pipeline",
+  "description": "Idempotent, never-lose-a-payment pipeline with reconciliation",
+  "standout": "Daily auto-reconciliation that flags any payment missing between gateway and DB",
   "bandId": "testing-and-devops",
   "difficulty": "advanced",
   "stack": [
@@ -3549,7 +3628,8 @@ export const PROJECTS: Project[] = [
   "id": "level-056",
   "level": 56,
   "name": "Log aggregation platform",
-  "description": "Collect and search logs from many services",
+  "description": "Collect, parse and search logs from many services with alerts",
+  "standout": "Pattern detection that groups millions of log lines into a few templates",
   "bandId": "testing-and-devops",
   "difficulty": "advanced",
   "stack": [
@@ -3572,7 +3652,7 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "OpenTelemetry",
+    "label": "OpenTelemetry Collector",
     "techIds": [
      "opentelemetry"
     ]
@@ -3614,7 +3694,8 @@ export const PROJECTS: Project[] = [
   "id": "level-057",
   "level": 57,
   "name": "Mobile app with full CI",
-  "description": "Tested, crash-monitored app with OTA updates",
+  "description": "Tested, crash-monitored app with OTA updates and store builds",
+  "standout": "Staged OTA rollout to 10% of users with automatic halt on crash spike",
   "bandId": "testing-and-devops",
   "difficulty": "advanced",
   "stack": [
@@ -3625,9 +3706,10 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Expo",
+    "label": "Expo EAS",
     "techIds": [
-     "expo"
+     "expo",
+     "expo-eas"
     ]
    },
    {
@@ -3679,7 +3761,8 @@ export const PROJECTS: Project[] = [
   "id": "level-058",
   "level": 58,
   "name": "Accessible design system",
-  "description": "Component library published to npm",
+  "description": "Themeable component library published to npm with docs",
+  "standout": "Automated WCAG checks on every component plus a live theme builder",
   "bandId": "testing-and-devops",
   "difficulty": "advanced",
   "stack": [
@@ -3742,7 +3825,8 @@ export const PROJECTS: Project[] = [
   "id": "level-059",
   "level": 59,
   "name": "Speed-optimized storefront",
-  "description": "100 Lighthouse score with real-user metrics",
+  "description": "100 Lighthouse score with real-user metrics and a performance budget",
+  "standout": "CI fails any pull request that breaks the performance budget",
   "bandId": "testing-and-devops",
   "difficulty": "advanced",
   "stack": [
@@ -3811,7 +3895,8 @@ export const PROJECTS: Project[] = [
   "id": "level-060",
   "level": 60,
   "name": "Chaos-tested microservices",
-  "description": "Services that survive killed pods and network faults",
+  "description": "Services that survive killed pods, latency and network faults",
+  "standout": "Scheduled weekly chaos game day with an auto-generated resilience report",
   "bandId": "testing-and-devops",
   "difficulty": "advanced",
   "stack": [
@@ -3877,7 +3962,8 @@ export const PROJECTS: Project[] = [
   "id": "level-061",
   "level": 61,
   "name": "Streaming AI chatbot",
-  "description": "ChatGPT-style chat with history and streaming",
+  "description": "ChatGPT-style chat with history, file upload and streaming",
+  "standout": "Branching conversations: edit any message and switch between answer branches",
   "bandId": "ai-engineering",
   "difficulty": "expert",
   "stack": [
@@ -3942,7 +4028,8 @@ export const PROJECTS: Project[] = [
   "id": "level-062",
   "level": 62,
   "name": "Chat with your PDFs (RAG)",
-  "description": "Upload documents and ask questions with citations",
+  "description": "Upload documents and ask questions with page-level citations",
+  "standout": "Click a citation to jump to the highlighted passage in the PDF viewer",
   "bandId": "ai-engineering",
   "difficulty": "expert",
   "stack": [
@@ -3953,9 +4040,9 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "LangChain",
+    "label": "LlamaIndex",
     "techIds": [
-     "langchain"
+     "llamaindex"
     ]
    },
    {
@@ -3983,15 +4070,15 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Ragas",
+    "label": "PDF.js",
     "techIds": [
-     "ragas"
+     "pdfjs"
     ]
    },
    {
-    "label": "Docker",
+    "label": "Ragas",
     "techIds": [
-     "docker"
+     "ragas"
     ]
    }
   ],
@@ -4000,15 +4087,15 @@ export const PROJECTS: Project[] = [
    "Frontend Development",
    "Backend Development",
    "Database Engineering",
-   "AI Engineering",
-   "DevOps"
+   "AI Engineering"
   ]
  },
  {
   "id": "level-063",
   "level": 63,
   "name": "AI resume analyzer",
-  "description": "Score a resume against a job and suggest fixes",
+  "description": "Score a resume against a job, suggest fixes and rewrite bullet points",
+  "standout": "Side-by-side diff of the original and AI-improved resume, exported as PDF",
   "bandId": "ai-engineering",
   "difficulty": "expert",
   "stack": [
@@ -4075,7 +4162,8 @@ export const PROJECTS: Project[] = [
   "id": "level-064",
   "level": 64,
   "name": "Plant disease classifier",
-  "description": "Upload a leaf photo, get a diagnosis",
+  "description": "Upload a leaf photo, get a diagnosis with confidence and treatment",
+  "standout": "Grad-CAM heatmap showing which part of the leaf drove the prediction",
   "bandId": "ai-engineering",
   "difficulty": "expert",
   "stack": [
@@ -4110,15 +4198,15 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Docker",
+    "label": "ONNX",
     "techIds": [
-     "docker"
+     "model-serving"
     ]
    },
    {
-    "label": "GitHub Actions",
+    "label": "Docker",
     "techIds": [
-     "github-actions"
+     "docker"
     ]
    },
    {
@@ -4138,7 +4226,8 @@ export const PROJECTS: Project[] = [
   "id": "level-065",
   "level": 65,
   "name": "Voice notes summarizer",
-  "description": "Record audio, get a summary and to-dos",
+  "description": "Record audio, get a transcript, summary and to-dos synced to your calendar",
+  "standout": "Speaker labels and \"ask your notes\" search across every recording",
   "bandId": "ai-engineering",
   "difficulty": "expert",
   "stack": [
@@ -4173,9 +4262,10 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Supabase",
+    "label": "Supabase pgvector",
     "techIds": [
-     "supabase"
+     "supabase",
+     "pgvector"
     ]
    },
    {
@@ -4205,7 +4295,8 @@ export const PROJECTS: Project[] = [
   "id": "level-066",
   "level": 66,
   "name": "AI code review bot",
-  "description": "Reviews every pull request on GitHub",
+  "description": "Reviews every pull request on GitHub with inline comments",
+  "standout": "Suggested-fix comments that apply with one click, and a learn-from-dismissals filter",
   "bandId": "ai-engineering",
   "difficulty": "expert",
   "stack": [
@@ -4216,10 +4307,10 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "GitHub webhooks",
+    "label": "GitHub App",
     "techIds": [
-     "webhooks",
-     "github"
+     "github",
+     "webhooks"
     ]
    },
    {
@@ -4235,6 +4326,12 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
+    "label": "Tree-sitter",
+    "techIds": [
+     "tree-sitter"
+    ]
+   },
+   {
     "label": "PostgreSQL",
     "techIds": [
      "postgresql"
@@ -4244,12 +4341,6 @@ export const PROJECTS: Project[] = [
     "label": "Vitest",
     "techIds": [
      "vitest"
-    ]
-   },
-   {
-    "label": "Docker",
-    "techIds": [
-     "docker"
     ]
    },
    {
@@ -4264,7 +4355,6 @@ export const PROJECTS: Project[] = [
    "Database Engineering",
    "AI Engineering",
    "Testing",
-   "DevOps",
    "Developer Tools"
   ]
  },
@@ -4272,7 +4362,8 @@ export const PROJECTS: Project[] = [
   "id": "level-067",
   "level": 67,
   "name": "Semantic docs search",
-  "description": "Hybrid keyword and meaning search over company docs",
+  "description": "Hybrid keyword and meaning search over company docs with access control",
+  "standout": "Answers only from documents the user is allowed to see, with a \"why this result\" panel",
   "bandId": "ai-engineering",
   "difficulty": "expert",
   "stack": [
@@ -4301,7 +4392,7 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Rerankers",
+    "label": "Cohere Rerank",
     "techIds": [
      "rerankers"
     ]
@@ -4338,7 +4429,8 @@ export const PROJECTS: Project[] = [
   "id": "level-068",
   "level": 68,
   "name": "Recommendation engine",
-  "description": "\"You may also like\" for the level 42 store",
+  "description": "\"You may also like\" and personalized home feed for the level 42 store",
+  "standout": "A/B test harness comparing models on click-through, with live results",
   "bandId": "ai-engineering",
   "difficulty": "expert",
   "stack": [
@@ -4355,9 +4447,9 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "scikit-learn",
+    "label": "implicit (ALS)",
     "techIds": [
-     "scikit-learn"
+     "implicit-als"
     ]
    },
    {
@@ -4402,7 +4494,8 @@ export const PROJECTS: Project[] = [
   "id": "level-069",
   "level": 69,
   "name": "MCP-powered agent",
-  "description": "Agent that uses your own tools through MCP",
+  "description": "Agent that uses your own tools through MCP with human approval steps",
+  "standout": "Approval prompt before any risky tool call, plus a replayable trace of each run",
   "bandId": "ai-engineering",
   "difficulty": "expert",
   "stack": [
@@ -4466,7 +4559,8 @@ export const PROJECTS: Project[] = [
   "id": "level-070",
   "level": 70,
   "name": "AI product listing writer",
-  "description": "Photo in, title, description and tags out",
+  "description": "Photo in; title, description, tags and background-removed image out",
+  "standout": "Generates listings in 5 Indian languages with marketplace-specific SEO",
   "bandId": "ai-engineering",
   "difficulty": "expert",
   "stack": [
@@ -4490,6 +4584,12 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
+    "label": "rembg",
+    "techIds": [
+     "vision-models"
+    ]
+   },
+   {
     "label": "AWS S3",
     "techIds": [
      "s3"
@@ -4508,12 +4608,6 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "PostgreSQL",
-    "techIds": [
-     "postgresql"
-    ]
-   },
-   {
     "label": "Promptfoo",
     "techIds": [
      "promptfoo"
@@ -4524,7 +4618,6 @@ export const PROJECTS: Project[] = [
    "Full-Stack Development",
    "Frontend Development",
    "Backend Development",
-   "Database Engineering",
    "AI Engineering",
    "Infrastructure"
   ]
@@ -4533,7 +4626,8 @@ export const PROJECTS: Project[] = [
   "id": "level-071",
   "level": 71,
   "name": "Fine-tuned support model",
-  "description": "Small open model tuned on support tickets",
+  "description": "Small open model tuned on support tickets, served behind an API",
+  "standout": "Beats the base model on a held-out eval set, shown in a before/after report",
   "bandId": "ai-engineering",
   "difficulty": "expert",
   "stack": [
@@ -4550,8 +4644,15 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "LoRA",
+    "label": "QLoRA",
     "techIds": [
+     "lora-and-qlora"
+    ]
+   },
+   {
+    "label": "Unsloth",
+    "techIds": [
+     "unsloth",
      "lora-and-qlora"
     ]
    },
@@ -4578,12 +4679,6 @@ export const PROJECTS: Project[] = [
     "techIds": [
      "docker"
     ]
-   },
-   {
-    "label": "GPU basics",
-    "techIds": [
-     "gpu-basics"
-    ]
    }
   ],
   "categories": [
@@ -4596,7 +4691,8 @@ export const PROJECTS: Project[] = [
   "id": "level-072",
   "level": 72,
   "name": "LLM evaluation platform",
-  "description": "Run prompt versions against test sets and compare",
+  "description": "Run prompt versions against test sets, compare and track over time",
+  "standout": "Regression alerts in CI when a new prompt scores worse than the current one",
   "bandId": "ai-engineering",
   "difficulty": "expert",
   "stack": [
@@ -4643,9 +4739,9 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Docker",
+    "label": "GitHub Actions",
     "techIds": [
-     "docker"
+     "github-actions"
     ]
    }
   ],
@@ -4662,7 +4758,8 @@ export const PROJECTS: Project[] = [
   "id": "level-073",
   "level": 73,
   "name": "Real-time fraud detection",
-  "description": "Flag suspicious transactions in milliseconds",
+  "description": "Flag suspicious transactions in under 50 ms with explanations",
+  "standout": "SHAP explanation for every flagged transaction shown to the reviewer",
   "bandId": "ai-engineering",
   "difficulty": "expert",
   "stack": [
@@ -4685,15 +4782,22 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
+    "label": "SHAP",
+    "techIds": [
+     "shap"
+    ]
+   },
+   {
     "label": "Spring Boot",
     "techIds": [
      "spring-boot"
     ]
    },
    {
-    "label": "Redis",
+    "label": "Redis feature store",
     "techIds": [
-     "redis"
+     "redis",
+     "feature-engineering"
     ]
    },
    {
@@ -4707,26 +4811,20 @@ export const PROJECTS: Project[] = [
     "techIds": [
      "mlflow"
     ]
-   },
-   {
-    "label": "Grafana",
-    "techIds": [
-     "grafana"
-    ]
    }
   ],
   "categories": [
    "Backend Development",
    "Database Engineering",
-   "AI Engineering",
-   "DevOps"
+   "AI Engineering"
   ]
  },
  {
   "id": "level-074",
   "level": 74,
   "name": "AI meeting assistant",
-  "description": "Live transcript, summary and action items",
+  "description": "Live transcript, summary, action items and searchable meeting memory",
+  "standout": "Ask \"what did we decide about pricing last month?\" across all meetings",
   "bandId": "ai-engineering",
   "difficulty": "expert",
   "stack": [
@@ -4791,7 +4889,8 @@ export const PROJECTS: Project[] = [
   "id": "level-075",
   "level": 75,
   "name": "Prompt injection firewall",
-  "description": "Proxy that blocks malicious prompts before the LLM",
+  "description": "Proxy that blocks malicious prompts and data leaks around the LLM",
+  "standout": "Red-team leaderboard: attack your own firewall and see block rate per technique",
   "bandId": "ai-engineering",
   "difficulty": "expert",
   "stack": [
@@ -4826,7 +4925,7 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Red teaming",
+    "label": "garak",
     "techIds": [
      "red-teaming"
     ]
@@ -4857,7 +4956,8 @@ export const PROJECTS: Project[] = [
   "id": "level-076",
   "level": 76,
   "name": "Full stack on Kubernetes",
-  "description": "Your level 34 app running on a cluster",
+  "description": "Your level 34 app on a cluster with autoscaling and TLS",
+  "standout": "Horizontal autoscaling on queue depth, demonstrated live with a k6 spike",
   "bandId": "infrastructure-and-distributed-systems",
   "difficulty": "expert",
   "stack": [
@@ -4874,9 +4974,10 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "PostgreSQL",
+    "label": "PostgreSQL (CloudNativePG)",
     "techIds": [
-     "postgresql"
+     "postgresql",
+     "operators-and-crds"
     ]
    },
    {
@@ -4892,13 +4993,14 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Ingress",
+    "label": "KEDA",
     "techIds": [
-     "ingress"
+     "keda",
+     "hpa-autoscaling"
     ]
    },
    {
-    "label": "TLS certificates",
+    "label": "cert-manager",
     "techIds": [
      "tls-certificates"
     ]
@@ -4922,7 +5024,8 @@ export const PROJECTS: Project[] = [
   "id": "level-077",
   "level": 77,
   "name": "AWS 3-tier app as code",
-  "description": "Network, compute, database and CDN from Terraform",
+  "description": "Network, compute, database and CDN from Terraform in two environments",
+  "standout": "One command spins up a full staging copy and destroys it, with cost shown before apply",
   "bandId": "infrastructure-and-distributed-systems",
   "difficulty": "expert",
   "stack": [
@@ -4951,7 +5054,7 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Application Load Balancer",
+    "label": "ALB",
     "techIds": [
      "load-balancers-l4-vs-l7"
     ]
@@ -4963,9 +5066,9 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "S3",
+    "label": "Infracost",
     "techIds": [
-     "s3"
+     "infracost"
     ]
    },
    {
@@ -4984,7 +5087,8 @@ export const PROJECTS: Project[] = [
   "id": "level-078",
   "level": 78,
   "name": "GitOps platform",
-  "description": "Git push changes the cluster, with canary releases",
+  "description": "Git push changes the cluster, with canary releases and auto-promotion",
+  "standout": "Canary that promotes or rolls back automatically based on Prometheus metrics",
   "bandId": "infrastructure-and-distributed-systems",
   "difficulty": "expert",
   "stack": [
@@ -5047,7 +5151,8 @@ export const PROJECTS: Project[] = [
   "id": "level-079",
   "level": 79,
   "name": "Microservices observability",
-  "description": "One dashboard tracing a request across 5 services",
+  "description": "One dashboard tracing a request across 5 services, with alerts",
+  "standout": "Click from a slow trace to the exact log lines and metrics for that request",
   "bandId": "infrastructure-and-distributed-systems",
   "difficulty": "expert",
   "stack": [
@@ -5082,15 +5187,16 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Kubernetes",
+    "label": "Pyroscope",
     "techIds": [
-     "kubernetes"
+     "cpu-and-memory-profiling",
+     "flame-graphs"
     ]
    },
    {
-    "label": "Helm",
+    "label": "Kubernetes",
     "techIds": [
-     "helm"
+     "kubernetes"
     ]
    },
    {
@@ -5104,6 +5210,7 @@ export const PROJECTS: Project[] = [
    "Backend Development",
    "DevOps",
    "Infrastructure",
+   "System Design",
    "Distributed Systems"
   ]
  },
@@ -5111,7 +5218,8 @@ export const PROJECTS: Project[] = [
   "id": "level-080",
   "level": 80,
   "name": "Event-driven orders with sagas",
-  "description": "Distributed transactions that never half-finish",
+  "description": "Distributed transactions that never half-finish, with compensation",
+  "standout": "Visual saga timeline showing each step and compensations for any order",
   "bandId": "infrastructure-and-distributed-systems",
   "difficulty": "expert",
   "stack": [
@@ -5176,7 +5284,8 @@ export const PROJECTS: Project[] = [
   "id": "level-081",
   "level": 81,
   "name": "Distributed cache",
-  "description": "Your own Redis-like cache across nodes",
+  "description": "Your own Redis-compatible cache across nodes with replication",
+  "standout": "Speaks the Redis protocol, so redis-cli and existing clients work against it",
   "bandId": "infrastructure-and-distributed-systems",
   "difficulty": "expert",
   "stack": [
@@ -5187,15 +5296,15 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Consistent hashing",
+    "label": "RESP protocol",
     "techIds": [
-     "consistent-hashing"
+     "resp-protocol"
     ]
    },
    {
-    "label": "gRPC",
+    "label": "Consistent hashing",
     "techIds": [
-     "grpc-and-protocol-buffers"
+     "consistent-hashing"
     ]
    },
    {
@@ -5205,9 +5314,9 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Docker",
+    "label": "gRPC",
     "techIds": [
-     "docker"
+     "grpc-and-protocol-buffers"
     ]
    },
    {
@@ -5242,7 +5351,8 @@ export const PROJECTS: Project[] = [
   "id": "level-082",
   "level": 82,
   "name": "Multi-tenant SaaS on EKS",
-  "description": "Tenants, SSO and autoscaling on AWS",
+  "description": "Tenants, SSO, per-tenant quotas and autoscaling on AWS",
+  "standout": "Per-tenant cost report and a \"dedicated cluster\" tier for enterprise tenants",
   "bandId": "infrastructure-and-distributed-systems",
   "difficulty": "expert",
   "stack": [
@@ -5306,7 +5416,8 @@ export const PROJECTS: Project[] = [
   "id": "level-083",
   "level": 83,
   "name": "Serverless image pipeline",
-  "description": "Resize and optimize millions of images cheaply",
+  "description": "Resize, convert and optimize millions of images cheaply",
+  "standout": "On-the-fly AVIF/WebP transforms by URL parameters, cached at the CDN",
   "bandId": "infrastructure-and-distributed-systems",
   "difficulty": "expert",
   "stack": [
@@ -5370,7 +5481,8 @@ export const PROJECTS: Project[] = [
   "id": "level-084",
   "level": 84,
   "name": "Global edge API",
-  "description": "Low-latency API in every region",
+  "description": "Low-latency API in every region with consistent writes",
+  "standout": "Live latency map showing p95 from 10 world regions",
   "bandId": "infrastructure-and-distributed-systems",
   "difficulty": "expert",
   "stack": [
@@ -5435,7 +5547,8 @@ export const PROJECTS: Project[] = [
   "id": "level-085",
   "level": 85,
   "name": "Internal developer platform",
-  "description": "Self-service \"create a new service\" portal",
+  "description": "Self-service \"create a new service\" portal with golden paths",
+  "standout": "New service with repo, CI, database and dashboard in under 5 minutes from one form",
   "bandId": "infrastructure-and-distributed-systems",
   "difficulty": "expert",
   "stack": [
@@ -5498,7 +5611,8 @@ export const PROJECTS: Project[] = [
   "id": "level-086",
   "level": 86,
   "name": "Zero-downtime migration tool",
-  "description": "Move a live database without stopping traffic",
+  "description": "Move a live database to a new schema or host without stopping traffic",
+  "standout": "Dual-write verifier that compares rows on both sides and reports drift",
   "bandId": "infrastructure-and-distributed-systems",
   "difficulty": "expert",
   "stack": [
@@ -5563,7 +5677,8 @@ export const PROJECTS: Project[] = [
   "id": "level-087",
   "level": 87,
   "name": "Search at scale",
-  "description": "Search 50 million documents in under 100 ms",
+  "description": "Search 50 million documents in under 100 ms with autocomplete",
+  "standout": "Learning-to-rank that improves results from click logs",
   "bandId": "infrastructure-and-distributed-systems",
   "difficulty": "expert",
   "stack": [
@@ -5630,7 +5745,8 @@ export const PROJECTS: Project[] = [
   "id": "level-088",
   "level": 88,
   "name": "Secure supply-chain pipeline",
-  "description": "Signed, scanned, policy-checked releases",
+  "description": "Signed, scanned, policy-checked releases from commit to cluster",
+  "standout": "The cluster refuses any image that is unsigned or has a critical CVE",
   "bandId": "infrastructure-and-distributed-systems",
   "difficulty": "expert",
   "stack": [
@@ -5653,7 +5769,7 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "SBOMs",
+    "label": "SBOMs (Syft)",
     "techIds": [
      "sboms"
     ]
@@ -5671,9 +5787,8 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "OPA policy as code",
+    "label": "Kyverno",
     "techIds": [
-     "policy-engines-opa-cedar",
      "policy-as-code"
     ]
    },
@@ -5685,7 +5800,6 @@ export const PROJECTS: Project[] = [
    }
   ],
   "categories": [
-   "Backend Development",
    "Testing",
    "DevOps",
    "Infrastructure",
@@ -5696,7 +5810,8 @@ export const PROJECTS: Project[] = [
   "id": "level-089",
   "level": 89,
   "name": "Multi-region active-active app",
-  "description": "Survives a full AWS region going down",
+  "description": "Survives a full AWS region going down with no data loss",
+  "standout": "Scripted region-failure game day with recovery time measured and published",
   "bandId": "infrastructure-and-distributed-systems",
   "difficulty": "expert",
   "stack": [
@@ -5743,15 +5858,16 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Game days",
+    "label": "AWS FIS",
     "techIds": [
-     "game-days"
+     "chaos-engineering"
     ]
    }
   ],
   "categories": [
    "Backend Development",
    "Database Engineering",
+   "Testing",
    "DevOps",
    "Infrastructure",
    "Distributed Systems",
@@ -5762,7 +5878,8 @@ export const PROJECTS: Project[] = [
   "id": "level-090",
   "level": 90,
   "name": "FinOps cost dashboard",
-  "description": "Shows cloud cost per feature and per user",
+  "description": "Shows cloud cost per feature, team and user with forecasts",
+  "standout": "Anomaly alerts in Slack plus right-sizing suggestions with savings estimates",
   "bandId": "infrastructure-and-distributed-systems",
   "difficulty": "expert",
   "stack": [
@@ -5776,6 +5893,12 @@ export const PROJECTS: Project[] = [
     "label": "AWS Cost Explorer API",
     "techIds": [
      "aws-cost-explorer-api"
+    ]
+   },
+   {
+    "label": "OpenCost",
+    "techIds": [
+     "opencost"
     ]
    },
    {
@@ -5803,15 +5926,9 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Grafana",
+    "label": "Slack API",
     "techIds": [
-     "grafana"
-    ]
-   },
-   {
-    "label": "Slack alerts",
-    "techIds": [
-     "alerting-without-alert-fatigue"
+     "slack-api"
     ]
    }
   ],
@@ -5820,7 +5937,6 @@ export const PROJECTS: Project[] = [
    "Frontend Development",
    "Backend Development",
    "Database Engineering",
-   "DevOps",
    "Infrastructure"
   ]
  },
@@ -5828,7 +5944,8 @@ export const PROJECTS: Project[] = [
   "id": "level-091",
   "level": 91,
   "name": "Your own database",
-  "description": "A persistent key-value store with an LSM tree",
+  "description": "A persistent key-value store with an LSM tree, transactions and a SQL subset",
+  "standout": "Crash-safe: survives kill -9 mid-write, proven by a fuzzing crash harness",
   "bandId": "master-builds",
   "difficulty": "master",
   "stack": [
@@ -5857,6 +5974,18 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
+    "label": "Bloom filters",
+    "techIds": [
+     "bloom-filters"
+    ]
+   },
+   {
+    "label": "MVCC",
+    "techIds": [
+     "mvcc-wal-and-vacuum"
+    ]
+   },
+   {
     "label": "Property-based testing",
     "techIds": [
      "property-based-testing-fast-check-jqwik"
@@ -5867,25 +5996,12 @@ export const PROJECTS: Project[] = [
     "techIds": [
      "fuzzing"
     ]
-   },
-   {
-    "label": "Benchmarks",
-    "techIds": [
-     "benchmarks"
-    ]
-   },
-   {
-    "label": "Docker",
-    "techIds": [
-     "docker"
-    ]
    }
   ],
   "categories": [
    "Backend Development",
    "Database Engineering",
    "Testing",
-   "DevOps",
    "System Design"
   ]
  },
@@ -5893,7 +6009,8 @@ export const PROJECTS: Project[] = [
   "id": "level-092",
   "level": 92,
   "name": "Your own message queue",
-  "description": "A mini Kafka with topics and consumer groups",
+  "description": "A mini Kafka with topics, partitions, consumer groups and replication",
+  "standout": "Exactly-once delivery mode with a benchmark against real Kafka",
   "bandId": "master-builds",
   "difficulty": "master",
   "stack": [
@@ -5960,7 +6077,8 @@ export const PROJECTS: Project[] = [
   "id": "level-093",
   "level": 93,
   "name": "Your own container runtime",
-  "description": "A mini Docker that runs isolated processes",
+  "description": "A mini Docker that pulls OCI images and runs isolated processes",
+  "standout": "Runs real images from Docker Hub with CPU and memory limits enforced",
   "bandId": "master-builds",
   "difficulty": "master",
   "stack": [
@@ -5977,7 +6095,7 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "cgroups",
+    "label": "cgroups v2",
     "techIds": [
      "cgroups-and-namespaces"
     ]
@@ -5989,21 +6107,21 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
+    "label": "OCI image spec",
+    "techIds": [
+     "oci-image-spec"
+    ]
+   },
+   {
+    "label": "seccomp",
+    "techIds": [
+     "cgroups-and-namespaces"
+    ]
+   },
+   {
     "label": "Ubuntu",
     "techIds": [
      "ubuntu"
-    ]
-   },
-   {
-    "label": "Bash",
-    "techIds": [
-     "bash-scripting"
-    ]
-   },
-   {
-    "label": "strace",
-    "techIds": [
-     "performance-tools-top-htop-strace-perf"
     ]
    },
    {
@@ -6024,7 +6142,8 @@ export const PROJECTS: Project[] = [
   "id": "level-094",
   "level": 94,
   "name": "Kubernetes operator",
-  "description": "An operator that runs and backs up databases",
+  "description": "An operator that runs, scales, backs up and restores databases",
+  "standout": "Point-in-time restore from a single YAML change",
   "bandId": "master-builds",
   "difficulty": "master",
   "stack": [
@@ -6089,7 +6208,8 @@ export const PROJECTS: Project[] = [
   "id": "level-095",
   "level": 95,
   "name": "Mini cloud orchestrator",
-  "description": "Schedule containers across machines",
+  "description": "Schedule containers across machines with health checks and failover",
+  "standout": "Bin-packing scheduler with a live web view of containers moving between nodes",
   "bandId": "master-builds",
   "difficulty": "master",
   "stack": [
@@ -6156,7 +6276,8 @@ export const PROJECTS: Project[] = [
   "id": "level-096",
   "level": 96,
   "name": "Multiplayer game backend",
-  "description": "Real-time 3D game with matchmaking",
+  "description": "Real-time 3D game with matchmaking, rankings and anti-cheat",
+  "standout": "Server-authoritative netcode with client prediction and lag compensation",
   "bandId": "master-builds",
   "difficulty": "master",
   "stack": [
@@ -6179,9 +6300,10 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "Kubernetes",
+    "label": "Kubernetes (Agones)",
     "techIds": [
-     "kubernetes"
+     "kubernetes",
+     "agones"
     ]
    },
    {
@@ -6224,7 +6346,8 @@ export const PROJECTS: Project[] = [
   "id": "level-097",
   "level": 97,
   "name": "Double-entry ledger platform",
-  "description": "A bank-grade ledger with reconciliation",
+  "description": "A bank-grade ledger with multi-currency, holds and reconciliation",
+  "standout": "Immutable, hash-chained journal that proves no entry was ever edited",
   "bandId": "master-builds",
   "difficulty": "master",
   "stack": [
@@ -6290,7 +6413,8 @@ export const PROJECTS: Project[] = [
   "id": "level-098",
   "level": 98,
   "name": "LLM inference gateway",
-  "description": "One API over many models with routing, caching and limits",
+  "description": "One API over many models with routing, caching, limits and fallbacks",
+  "standout": "Semantic cache plus cost-aware routing that picks the cheapest model passing your quality bar",
   "bandId": "master-builds",
   "difficulty": "master",
   "stack": [
@@ -6304,6 +6428,12 @@ export const PROJECTS: Project[] = [
     "label": "Redis",
     "techIds": [
      "redis"
+    ]
+   },
+   {
+    "label": "Qdrant",
+    "techIds": [
+     "qdrant"
     ]
    },
    {
@@ -6331,12 +6461,6 @@ export const PROJECTS: Project[] = [
     ]
    },
    {
-    "label": "k6",
-    "techIds": [
-     "k6"
-    ]
-   },
-   {
     "label": "Grafana",
     "techIds": [
      "grafana"
@@ -6347,7 +6471,6 @@ export const PROJECTS: Project[] = [
    "Backend Development",
    "Database Engineering",
    "AI Engineering",
-   "Testing",
    "DevOps",
    "Infrastructure",
    "Developer Tools",
@@ -6358,7 +6481,8 @@ export const PROJECTS: Project[] = [
   "id": "level-099",
   "level": 99,
   "name": "Distributed tracing system",
-  "description": "Your own Jaeger, from collector to UI",
+  "description": "Your own Jaeger, from collector to UI, with tail-based sampling",
+  "standout": "Critical-path view that highlights which span made a request slow",
   "bandId": "master-builds",
   "difficulty": "master",
   "stack": [
@@ -6426,7 +6550,8 @@ export const PROJECTS: Project[] = [
   "id": "level-100",
   "level": 100,
   "name": "Open-source developer tool",
-  "description": "A tool other developers adopt, with docs and releases",
+  "description": "A tool other developers adopt, with docs, releases and a plugin API",
+  "standout": "Plugin system so the community can extend it, with a target of 100 GitHub stars",
   "bandId": "master-builds",
   "difficulty": "master",
   "stack": [

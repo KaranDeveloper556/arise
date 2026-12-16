@@ -34,6 +34,7 @@ export function ProjectTable({ projects }: { projects: Project[] }) {
                 <td className="px-3 py-2">
                   <div className="font-medium">{p.name}</div>
                   <div className="text-xs text-muted-foreground">{p.description}</div>
+                  {p.standout && <div className="mt-0.5 text-xs text-primary/90">★ {p.standout}</div>}
                 </td>
                 <td className="hidden max-w-sm px-3 py-2 text-xs text-muted-foreground md:table-cell">{p.stack.map((s) => s.label).join(", ")}</td>
                 <td className="px-3 py-2"><DifficultyBadge d={p.difficulty} /></td>

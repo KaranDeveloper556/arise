@@ -32,7 +32,7 @@ export default function ProjectsPage() {
     const s = q.trim().toLowerCase();
     return catalog.projects.filter((p) => {
       const pr = progress[p.id];
-      if (s && !(`${p.name} ${p.description} ${p.stack.map((x) => x.label).join(" ")}`.toLowerCase().includes(s) || String(p.level) === s)) return false;
+      if (s && !(`${p.name} ${p.description} ${p.standout ?? ""} ${p.stack.map((x) => x.label).join(" ")}`.toLowerCase().includes(s) || String(p.level) === s)) return false;
       if (difficulty && p.difficulty !== difficulty) return false;
       if (category && !p.categories.includes(category) && !pr?.extraCategories.includes(category)) return false;
       if (status && (pr?.status ?? "not_started") !== status) return false;

@@ -70,7 +70,10 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "normalized-caches",
      "optimistic-updates",
      "offline-first-and-sync-engines-replicache-zero-electricsql",
-     "rxjs"
+     "tanstack-table",
+     "yjs",
+     "rxjs",
+     "angular-signals"
     ]
    },
    {
@@ -213,6 +216,8 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "cors-csp-xss-csrf",
      "cookies-and-samesite",
      "http-caching-headers",
+     "drag-and-drop-api",
+     "geolocation-api",
      "web-push"
     ]
    },
@@ -228,9 +233,25 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "micro-frontends",
      "feature-flags",
      "error-tracking-sentry",
+     "vercel-og",
      "markdown",
-     "rss"
+     "mdx",
+     "rss",
+     "pagefind",
+     "dnd-kit",
+     "tiptap",
+     "pdfjs"
     ]
+   },
+   {
+    "id": "frontend--charts-and-maps",
+    "name": "Charts and maps",
+    "techIds": [
+     "chartjs",
+     "recharts",
+     "leaflet"
+    ],
+    "fromLadder": true
    },
    {
     "id": "frontend--mobile",
@@ -239,7 +260,8 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "react-native",
      "expo",
      "expo-router",
-     "nativewind"
+     "nativewind",
+     "expo-eas"
     ],
     "fromLadder": true
    }
@@ -289,7 +311,8 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "mapstruct",
      "flyway-liquibase",
      "graalvm-native-images",
-     "spring-internals-ioc-container-aop-proxies"
+     "spring-internals-ioc-container-aop-proxies",
+     "resilience4j"
     ]
    },
    {
@@ -387,7 +410,8 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "refresh-token-rotation",
      "sso-and-saml",
      "policy-engines-opa-cedar",
-     "zanzibar-style-rebac"
+     "zanzibar-style-rebac",
+     "otplib"
     ]
    },
    {
@@ -457,8 +481,26 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "s3-presigned-urls",
      "image-processing-sharp",
      "video-transcoding-ffmpeg",
-     "resumable-uploads"
+     "resumable-uploads",
+     "clamav"
     ]
+   },
+   {
+    "id": "backend--email",
+    "name": "Email",
+    "techIds": [
+     "spring-mail",
+     "resend"
+    ],
+    "fromLadder": true
+   },
+   {
+    "id": "backend--integrations",
+    "name": "Integrations",
+    "techIds": [
+     "slack-api"
+    ],
+    "fromLadder": true
    }
   ]
  },
@@ -481,7 +523,8 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "stored-procedures-and-triggers",
      "explain-analyze-and-the-query-planner",
      "mvcc-wal-and-vacuum",
-     "locking-and-isolation-levels"
+     "locking-and-isolation-levels",
+     "postgis"
     ]
    },
    {
@@ -508,7 +551,8 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "cache-aside-vs-write-through",
      "cache-stampede-protection",
      "ttl-strategy",
-     "distributed-locks"
+     "distributed-locks",
+     "resp-protocol"
     ]
    },
    {
@@ -664,7 +708,9 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "lightgbm",
      "feature-engineering",
      "cross-validation",
-     "metrics-precision-recall-f1-auc"
+     "metrics-precision-recall-f1-auc",
+     "implicit-als",
+     "shap"
     ]
    },
    {
@@ -678,7 +724,8 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "transformers-and-attention",
      "fine-tuning",
      "lora-and-qlora",
-     "quantization"
+     "quantization",
+     "unsloth"
     ]
    },
    {
@@ -737,7 +784,8 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "agent-state-machines",
      "guardrails",
      "human-in-the-loop-design",
-     "sandboxed-tool-execution"
+     "sandboxed-tool-execution",
+     "tree-sitter"
     ]
    },
    {
@@ -923,7 +971,8 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "tmux",
      "vim",
      "cgroups-and-namespaces",
-     "performance-tools-top-htop-strace-perf"
+     "performance-tools-top-htop-strace-perf",
+     "ebpf"
     ]
    },
    {
@@ -967,7 +1016,9 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "distroless-images",
      "registries-ghcr-ecr-docker-hub",
      "containerd",
-     "overlayfs"
+     "nixpacks",
+     "overlayfs",
+     "oci-image-spec"
     ]
    },
    {
@@ -1078,7 +1129,8 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "cdns",
      "vpcs-subnets-nat-and-cidr",
      "anycast-and-bgp-basics",
-     "service-mesh-istio-linkerd"
+     "service-mesh-istio-linkerd",
+     "envoy"
     ]
    },
    {
@@ -1147,8 +1199,10 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "multi-cluster-setups",
      "cluster-upgrades",
      "kubernetes",
+     "keda",
      "kubebuilder",
-     "etcd"
+     "etcd",
+     "agones"
     ]
    },
    {
@@ -1199,7 +1253,9 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "reserved-and-spot-instances",
      "right-sizing",
      "unit-economics-per-request-or-user",
-     "aws-cost-explorer-api"
+     "infracost",
+     "aws-cost-explorer-api",
+     "opencost"
     ]
    },
    {

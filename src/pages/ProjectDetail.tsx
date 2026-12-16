@@ -73,6 +73,9 @@ export default function ProjectDetailPage() {
             </div>
             <h1 className="mt-1 text-2xl font-semibold tracking-tight">{p.name}</h1>
             <p className="mt-1 text-sm text-muted-foreground">{p.description}</p>
+            {p.standout && (
+              <p className="mt-2 flex items-start gap-1.5 text-sm"><Sparkles className="mt-0.5 size-3.5 shrink-0 text-primary" /><span><span className="font-medium text-primary">Standout feature:</span> {p.standout}</span></p>
+            )}
             <div className="mt-3 flex flex-wrap items-center gap-2">
               <DifficultyBadge d={p.difficulty} />
               <StatusBadge s={pr.status} />
@@ -123,12 +126,20 @@ export default function ProjectDetailPage() {
                 <CardHeader><CardTitle>Expected outcome</CardTitle></CardHeader>
                 <CardContent className="space-y-3 text-sm">
                   <p>{p.description}.</p>
+                  {p.standout && (
+                    <div className="rounded-md border border-primary/20 bg-primary/5 px-3 py-2.5">
+                      <p className="flex items-center gap-1.5 text-xs font-medium text-primary"><Sparkles className="size-3.5" />Standout feature</p>
+                      <p className="mt-1">{p.standout}</p>
+                      <p className="mt-1 text-xs text-muted-foreground">Build it last, but never skip it: get the core working first, then spend the final 20% of time here.</p>
+                    </div>
+                  )}
                   <div>
                     <p className="mb-1.5 text-xs font-medium text-muted-foreground">Definition of done (from the ladder)</p>
                     <ul className="list-disc space-y-1 pl-5 text-sm text-muted-foreground">
                       <li>Deployed</li>
-                      <li>Has a README</li>
-                      {p.level >= 11 && <li>Has at least a few tests (required from level 11 on)</li>}
+                      <li>Has a README with a demo GIF</li>
+                      {p.level >= 8 && <li>Has tests (required from level 8 on)</li>}
+                      {p.standout && <li>Ships its standout feature</li>}
                       <li>One paragraph on a trade-off you made</li>
                     </ul>
                   </div>
