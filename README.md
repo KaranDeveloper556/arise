@@ -1,6 +1,6 @@
 # ARISE – Personal Engineering Tracker
 
-A frontend-only, single-user engineering command center. It covers the 100-level project ladder, the 7 flagship projects and the God-level technology roadmap. It is built with React 19, TypeScript, Vite, Tailwind CSS v4, shadcn-style components (Radix UI), Lucide, Recharts, Motion and Zustand.
+A frontend-only, single-user engineering command center. It covers the 100-level project ladder, the 7 flagship projects and the God-level technology roadmap. It is built with React 19,TypeScript, Vite, Tailwind CSS v4, shadcn-style components (Radix UI), Lucide, Recharts, Motion and Zustand.
 
 ## Run it
 
