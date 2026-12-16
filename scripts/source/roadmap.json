@@ -1,0 +1,1320 @@
+[
+ {
+  "name": "Frontend",
+  "intro": "A senior frontend engineer masters the web platform itself (browser, HTML, CSS, JavaScript) so every framework becomes easy to pick up.",
+  "subcategories": [
+   {
+    "name": "Languages",
+    "items": [
+     "HTML5",
+     "CSS3",
+     "JavaScript (ES2024+)",
+     "TypeScript",
+     "Advanced TypeScript (generics, conditional and mapped types)",
+     "Type-level programming",
+     "WebAssembly basics"
+    ]
+   },
+   {
+    "name": "Frameworks",
+    "items": [
+     "React",
+     "Next.js (App Router)",
+     "Astro",
+     "Vue and Nuxt",
+     "Svelte and SvelteKit",
+     "SolidJS",
+     "Qwik",
+     "Remix / React Router 7",
+     "Angular",
+     "React internals (Fiber, reconciliation, concurrent rendering)",
+     "React Server Components",
+     "Islands architecture",
+     "Resumability"
+    ]
+   },
+   {
+    "name": "Rendering",
+    "items": [
+     "CSR, SSR and SSG",
+     "ISR",
+     "Streaming SSR",
+     "Partial prerendering",
+     "Edge rendering",
+     "Hydration costs",
+     "Choosing rendering per route",
+     "Cache invalidation across CDN and app"
+    ]
+   },
+   {
+    "name": "State and data",
+    "items": [
+     "useState and useReducer",
+     "Context API",
+     "Redux Toolkit",
+     "Zustand",
+     "Jotai",
+     "XState",
+     "TanStack Query",
+     "SWR",
+     "tRPC client",
+     "Apollo / urql (GraphQL)",
+     "Server state vs client state",
+     "Normalized caches",
+     "Optimistic updates",
+     "Offline-first and sync engines (Replicache, Zero, ElectricSQL)"
+    ]
+   },
+   {
+    "name": "Forms and validation",
+    "items": [
+     "React Hook Form",
+     "Zod",
+     "Valibot",
+     "Conform",
+     "TanStack Form",
+     "Shared schemas between client and server",
+     "Progressive enhancement"
+    ]
+   },
+   {
+    "name": "Styling",
+    "items": [
+     "Flexbox",
+     "CSS Grid",
+     "Tailwind CSS",
+     "CSS Modules",
+     "Sass",
+     "shadcn/ui",
+     "Radix UI",
+     "Material UI",
+     "Chakra UI",
+     "Emotion / styled-components",
+     "Panda CSS",
+     "vanilla-extract",
+     "Container queries",
+     "Cascade layers",
+     ":has() selector",
+     "Design tokens",
+     "Design systems at scale"
+    ]
+   },
+   {
+    "name": "Animation",
+    "items": [
+     "CSS transitions and keyframes",
+     "Framer Motion (Motion)",
+     "GSAP",
+     "Lenis",
+     "Locomotive Scroll",
+     "Barba.js",
+     "Anime.js",
+     "Lottie",
+     "View Transitions API",
+     "60fps and compositor-only animation",
+     "Layout thrashing",
+     "Reduced-motion design"
+    ]
+   },
+   {
+    "name": "3D and graphics",
+    "items": [
+     "Canvas 2D",
+     "SVG",
+     "Three.js",
+     "React Three Fiber",
+     "D3.js",
+     "PixiJS",
+     "WebGL",
+     "WebGPU",
+     "Shaders (GLSL, WGSL)"
+    ]
+   },
+   {
+    "name": "Build tooling",
+    "items": [
+     "npm",
+     "pnpm",
+     "Yarn",
+     "Bun",
+     "Vite",
+     "Webpack",
+     "Turbopack",
+     "Rollup",
+     "esbuild",
+     "SWC",
+     "Babel",
+     "ESLint",
+     "Prettier",
+     "Biome",
+     "Turborepo",
+     "Nx",
+     "Tree shaking and code splitting",
+     "Module federation"
+    ]
+   },
+   {
+    "name": "Performance",
+    "items": [
+     "Lighthouse",
+     "Chrome DevTools",
+     "Core Web Vitals (LCP, INP, CLS)",
+     "Image optimization",
+     "Font loading",
+     "Lazy loading",
+     "Critical rendering path",
+     "RUM vs lab data",
+     "Performance budgets",
+     "Web Workers"
+    ]
+   },
+   {
+    "name": "Accessibility",
+    "items": [
+     "Semantic HTML",
+     "Keyboard navigation",
+     "ARIA",
+     "WCAG 2.2 AA",
+     "axe",
+     "Screen reader testing",
+     "Focus management in SPAs"
+    ]
+   },
+   {
+    "name": "Browser platform",
+    "items": [
+     "DOM and events",
+     "Fetch API",
+     "localStorage and sessionStorage",
+     "IndexedDB",
+     "Service Workers and PWA",
+     "WebSockets",
+     "WebRTC",
+     "Web Components",
+     "Intersection and Resize Observers",
+     "Event loop",
+     "CORS, CSP, XSS, CSRF",
+     "Cookies and SameSite",
+     "HTTP caching headers"
+    ]
+   },
+   {
+    "name": "Other",
+    "items": [
+     "Responsive design",
+     "SEO",
+     "i18n (next-intl, i18next)",
+     "Storybook",
+     "Figma handoff",
+     "Micro-frontends",
+     "Feature flags",
+     "Error tracking (Sentry)"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Backend",
+  "intro": "Backend mastery is about designing APIs and services that stay correct, fast and secure under load, in Java and TypeScript alike.",
+  "subcategories": [
+   {
+    "name": "Java language",
+    "items": [
+     "Java 21+",
+     "OOP and SOLID principles",
+     "Collections and generics",
+     "Streams and lambdas",
+     "Records, sealed classes, pattern matching",
+     "Exceptions",
+     "Optional",
+     "CompletableFuture",
+     "Virtual threads (Project Loom)",
+     "JVM memory model",
+     "Garbage collectors (G1, ZGC)",
+     "JIT and class loading",
+     "Profiling (JFR, async-profiler)"
+    ]
+   },
+   {
+    "name": "Java ecosystem",
+    "items": [
+     "Maven",
+     "Gradle",
+     "Spring Boot",
+     "Spring Web (MVC)",
+     "Spring Data JPA",
+     "Hibernate",
+     "Spring Security",
+     "Spring Cloud",
+     "Spring WebFlux (reactive)",
+     "Spring AI",
+     "Quarkus",
+     "Micronaut",
+     "Lombok",
+     "MapStruct",
+     "Flyway / Liquibase",
+     "GraalVM native images",
+     "Spring internals (IoC container, AOP, proxies)"
+    ]
+   },
+   {
+    "name": "Node and TypeScript",
+    "items": [
+     "Node.js",
+     "Express",
+     "Fastify",
+     "Koa",
+     "Bun",
+     "Deno",
+     "Elysia",
+     "Event loop and libuv",
+     "Streams and backpressure",
+     "Worker threads",
+     "Memory leaks and heap snapshots"
+    ]
+   },
+   {
+    "name": "NestJS",
+    "items": [
+     "Modules, controllers, providers",
+     "DTOs and class-validator",
+     "Pipes and guards",
+     "Interceptors and exception filters",
+     "Custom decorators",
+     "Swagger / OpenAPI",
+     "CQRS module",
+     "Microservices transports",
+     "BullMQ queues",
+     "Dependency injection internals"
+    ]
+   },
+   {
+    "name": "Hono",
+    "items": [
+     "Routing and middleware",
+     "Zod validator",
+     "Hono RPC client",
+     "JSX rendering",
+     "Cloudflare Workers deployment",
+     "Vercel Edge and other runtimes",
+     "Cold starts and edge vs region trade-offs"
+    ]
+   },
+   {
+    "name": "Other languages",
+    "items": [
+     "Python and FastAPI",
+     "Go",
+     "Rust and Axum",
+     "Kotlin and Ktor"
+    ]
+   },
+   {
+    "name": "API styles",
+    "items": [
+     "REST and HTTP status codes",
+     "GraphQL",
+     "gRPC and Protocol Buffers",
+     "tRPC",
+     "WebSockets and Socket.io",
+     "Server-Sent Events",
+     "Webhooks",
+     "OpenAPI-first design",
+     "API versioning",
+     "Pagination patterns",
+     "Idempotency keys",
+     "Backward compatibility"
+    ]
+   },
+   {
+    "name": "Auth and identity",
+    "items": [
+     "Sessions and cookies",
+     "JWT",
+     "Password hashing (bcrypt, argon2)",
+     "OAuth 2.0",
+     "OpenID Connect",
+     "Auth.js",
+     "Clerk",
+     "Better Auth",
+     "Keycloak",
+     "Passkeys (WebAuthn)",
+     "RBAC and ABAC",
+     "Refresh token rotation",
+     "SSO and SAML",
+     "Policy engines (OPA, Cedar)",
+     "Zanzibar-style ReBAC"
+    ]
+   },
+   {
+    "name": "Async and messaging",
+    "items": [
+     "Background jobs and cron",
+     "BullMQ",
+     "RabbitMQ",
+     "Apache Kafka",
+     "Redis Streams",
+     "NATS",
+     "AWS SQS and SNS",
+     "Temporal (workflow engine)",
+     "Event-driven architecture",
+     "Outbox pattern",
+     "Sagas",
+     "Dead-letter queues"
+    ]
+   },
+   {
+    "name": "Payments",
+    "items": [
+     "Razorpay",
+     "Stripe",
+     "Webhook signature checks",
+     "Subscription billing",
+     "Ledger design and reconciliation",
+     "Idempotent payment flows"
+    ]
+   },
+   {
+    "name": "Architecture",
+    "items": [
+     "MVC and layered architecture",
+     "Clean / hexagonal architecture",
+     "Domain-driven design (DDD)",
+     "Modular monolith",
+     "Microservices",
+     "CQRS",
+     "Event sourcing",
+     "Strangler-fig migrations"
+    ]
+   },
+   {
+    "name": "Security",
+    "items": [
+     "OWASP Top 10",
+     "Input validation",
+     "Rate limiting",
+     "CORS and Helmet",
+     "Secret managers",
+     "Dependency scanning",
+     "Threat modeling",
+     "Encryption at rest and in transit",
+     "Supply-chain security"
+    ]
+   },
+   {
+    "name": "Files and media",
+    "items": [
+     "File uploads (Multer)",
+     "S3 presigned URLs",
+     "Image processing (Sharp)",
+     "Video transcoding (FFmpeg)",
+     "Resumable uploads"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Database",
+  "intro": "Master PostgreSQL deeply first; most data problems at senior level are about modeling, indexing and consistency, not about which database is trendy.",
+  "subcategories": [
+   {
+    "name": "Relational",
+    "items": [
+     "SQL (joins, group by, subqueries)",
+     "PostgreSQL",
+     "MySQL",
+     "SQLite",
+     "Window functions and CTEs",
+     "JSONB",
+     "Postgres full-text search",
+     "Stored procedures and triggers",
+     "EXPLAIN ANALYZE and the query planner",
+     "MVCC, WAL and vacuum",
+     "Locking and isolation levels"
+    ]
+   },
+   {
+    "name": "NoSQL",
+    "items": [
+     "MongoDB",
+     "DynamoDB",
+     "Cassandra / ScyllaDB",
+     "Firestore",
+     "Couchbase",
+     "Modeling for access patterns",
+     "Single-table design"
+    ]
+   },
+   {
+    "name": "Cache and key-value",
+    "items": [
+     "Redis",
+     "Valkey",
+     "Memcached",
+     "Dragonfly",
+     "Cache-aside vs write-through",
+     "Cache stampede protection",
+     "TTL strategy",
+     "Distributed locks"
+    ]
+   },
+   {
+    "name": "Search",
+    "items": [
+     "Elasticsearch",
+     "OpenSearch",
+     "Meilisearch",
+     "Typesense",
+     "Algolia",
+     "Inverted indexes and BM25",
+     "Relevance tuning"
+    ]
+   },
+   {
+    "name": "Vector",
+    "items": [
+     "pgvector",
+     "Pinecone",
+     "Qdrant",
+     "Weaviate",
+     "ChromaDB",
+     "Milvus",
+     "ANN indexes (HNSW, IVF)",
+     "Hybrid search"
+    ]
+   },
+   {
+    "name": "Analytics and time-series",
+    "items": [
+     "ClickHouse",
+     "TimescaleDB",
+     "DuckDB",
+     "BigQuery",
+     "Snowflake",
+     "Columnar storage",
+     "OLTP vs OLAP",
+     "Data warehouse vs lakehouse"
+    ]
+   },
+   {
+    "name": "Graph",
+    "items": [
+     "Neo4j and Cypher",
+     "When a graph model beats joins"
+    ]
+   },
+   {
+    "name": "ORMs and query builders",
+    "items": [
+     "Prisma",
+     "Drizzle",
+     "Mongoose",
+     "Spring Data JPA / Hibernate",
+     "TypeORM",
+     "MikroORM",
+     "Kysely",
+     "jOOQ",
+     "MyBatis",
+     "N+1 query problem"
+    ]
+   },
+   {
+    "name": "Managed and serverless",
+    "items": [
+     "Supabase",
+     "Firebase",
+     "MongoDB Atlas",
+     "Neon",
+     "PlanetScale",
+     "Turso",
+     "Appwrite",
+     "AWS RDS / Aurora",
+     "Connection pooling (PgBouncer)"
+    ]
+   },
+   {
+    "name": "Operations",
+    "items": [
+     "Migrations (Flyway, Prisma Migrate, Drizzle Kit)",
+     "Backups and point-in-time recovery",
+     "Read replicas and replication lag",
+     "Indexing strategy",
+     "Slow query logs",
+     "Partitioning",
+     "Sharding",
+     "Zero-downtime schema changes"
+    ]
+   },
+   {
+    "name": "Theory",
+    "items": [
+     "Normalization (1NF to 3NF) and denormalization",
+     "Keys and constraints",
+     "ACID",
+     "Index types (B-tree, hash, GIN, GiST)",
+     "CAP and PACELC",
+     "Consensus (Raft)",
+     "LSM trees vs B-trees",
+     "Change data capture (Debezium)"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "AI",
+  "intro": "For a product-minded software engineer, the highest-value AI skill is shipping reliable LLM features: retrieval, tools, evaluation and cost control, built on solid ML basics.",
+  "subcategories": [
+   {
+    "name": "Math and ML basics",
+    "items": [
+     "Linear algebra",
+     "Probability and statistics",
+     "Gradient descent and loss functions",
+     "Overfitting, bias and variance",
+     "Backpropagation",
+     "Information theory basics"
+    ]
+   },
+   {
+    "name": "Python data stack",
+    "items": [
+     "Python",
+     "NumPy",
+     "Pandas",
+     "Polars",
+     "Jupyter",
+     "Google Colab",
+     "Kaggle",
+     "Matplotlib",
+     "Seaborn"
+    ]
+   },
+   {
+    "name": "Classical ML",
+    "items": [
+     "scikit-learn",
+     "Regression, classification, clustering",
+     "XGBoost",
+     "LightGBM",
+     "Feature engineering",
+     "Cross-validation",
+     "Metrics (precision, recall, F1, AUC)"
+    ]
+   },
+   {
+    "name": "Deep learning",
+    "items": [
+     "Neural network basics",
+     "PyTorch",
+     "TensorFlow and Keras",
+     "CNNs and RNNs",
+     "Transformers and attention",
+     "Fine-tuning",
+     "LoRA and QLoRA",
+     "Quantization"
+    ]
+   },
+   {
+    "name": "LLM APIs and models",
+    "items": [
+     "OpenAI API",
+     "Claude API",
+     "Gemini API",
+     "Groq",
+     "Mistral",
+     "Hugging Face",
+     "Ollama",
+     "vLLM",
+     "Tokenization and context windows",
+     "Sampling (temperature, top-p)",
+     "Structured outputs",
+     "Prompt engineering",
+     "Prompt caching"
+    ]
+   },
+   {
+    "name": "LLM app frameworks",
+    "items": [
+     "Vercel AI SDK",
+     "LangChain",
+     "LangGraph",
+     "LlamaIndex",
+     "Spring AI",
+     "Mastra",
+     "DSPy"
+    ]
+   },
+   {
+    "name": "RAG",
+    "items": [
+     "Embeddings",
+     "Chunking strategies",
+     "Vector databases",
+     "Rerankers",
+     "Hybrid search",
+     "Query rewriting",
+     "Citation grounding",
+     "Retrieval evaluation"
+    ]
+   },
+   {
+    "name": "Agents and tools",
+    "items": [
+     "Function / tool calling",
+     "Model Context Protocol (MCP)",
+     "Multi-step agents",
+     "Agent state machines",
+     "Guardrails",
+     "Human-in-the-loop design",
+     "Sandboxed tool execution"
+    ]
+   },
+   {
+    "name": "Evaluation and safety",
+    "items": [
+     "Eval datasets",
+     "LLM-as-judge",
+     "Promptfoo",
+     "Ragas",
+     "LangSmith",
+     "Braintrust",
+     "Hallucination measurement",
+     "Prompt injection defense",
+     "Red teaming",
+     "PII handling"
+    ]
+   },
+   {
+    "name": "MLOps and LLMOps",
+    "items": [
+     "Streamlit",
+     "Gradio",
+     "MLflow",
+     "Weights & Biases",
+     "BentoML",
+     "Langfuse",
+     "Model serving",
+     "Latency and cost budgets",
+     "Model routing",
+     "Drift monitoring",
+     "GPU basics"
+    ]
+   },
+   {
+    "name": "Other modalities",
+    "items": [
+     "OpenCV",
+     "Whisper (speech to text)",
+     "Text to speech",
+     "Vision models",
+     "Multimodal pipelines"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Testing",
+  "intro": "Senior engineers design code to be testable and choose the cheapest test that gives real confidence, following the test pyramid (or trophy).",
+  "subcategories": [
+   {
+    "name": "Unit testing (JS and TS)",
+    "items": [
+     "Vitest",
+     "Jest",
+     "Testing Library (React)",
+     "MSW (API mocking)",
+     "Testing behavior over implementation"
+    ]
+   },
+   {
+    "name": "Unit testing (Java)",
+    "items": [
+     "JUnit 5",
+     "Mockito",
+     "AssertJ",
+     "Spring Boot Test",
+     "Test slices (WebMvcTest, DataJpaTest)",
+     "Test doubles (stub, mock, fake, spy)"
+    ]
+   },
+   {
+    "name": "Integration testing",
+    "items": [
+     "Supertest",
+     "NestJS testing module",
+     "Testcontainers",
+     "Test data builders",
+     "Hermetic tests",
+     "Flaky test elimination"
+    ]
+   },
+   {
+    "name": "End-to-end testing",
+    "items": [
+     "Playwright",
+     "Cypress",
+     "Selenium",
+     "Detox / Maestro / Appium (mobile)",
+     "Visual regression (Chromatic, Percy)"
+    ]
+   },
+   {
+    "name": "API and contract testing",
+    "items": [
+     "Postman",
+     "Insomnia",
+     "Bruno",
+     "REST Assured",
+     "Pact (contract testing)",
+     "Schemathesis"
+    ]
+   },
+   {
+    "name": "Performance and load testing",
+    "items": [
+     "k6",
+     "JMeter",
+     "Gatling",
+     "Artillery",
+     "Locust",
+     "Latency percentiles (p95, p99)",
+     "Soak and stress testing",
+     "Capacity planning"
+    ]
+   },
+   {
+    "name": "Security testing",
+    "items": [
+     "npm audit and Dependabot",
+     "Snyk",
+     "SonarQube",
+     "Semgrep",
+     "OWASP ZAP",
+     "Trivy",
+     "SAST, DAST and SCA",
+     "Fuzzing"
+    ]
+   },
+   {
+    "name": "Quality practices",
+    "items": [
+     "Code coverage",
+     "Code review",
+     "TDD",
+     "BDD (Cucumber)",
+     "Mutation testing (Stryker, PIT)",
+     "Property-based testing (fast-check, jqwik)",
+     "Test pyramid and testing trophy",
+     "Canary releases and synthetic monitoring",
+     "Chaos engineering"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "DevOps",
+  "intro": "DevOps mastery means any commit can reach production safely in minutes, and when something breaks the team knows within seconds and why.",
+  "subcategories": [
+   {
+    "name": "Linux and shell",
+    "items": [
+     "Ubuntu",
+     "Bash scripting",
+     "SSH",
+     "File permissions and processes",
+     "systemd and cron",
+     "Network commands (curl, dig, ss, netstat)",
+     "tmux",
+     "Vim",
+     "cgroups and namespaces",
+     "Performance tools (top, htop, strace, perf)"
+    ]
+   },
+   {
+    "name": "Version control",
+    "items": [
+     "Git",
+     "GitHub",
+     "GitLab",
+     "Branching and pull requests",
+     "Rebase, cherry-pick, bisect",
+     "Conventional commits",
+     "Semantic versioning",
+     "Trunk-based development",
+     "Monorepo strategy"
+    ]
+   },
+   {
+    "name": "CI/CD",
+    "items": [
+     "GitHub Actions",
+     "GitLab CI",
+     "Jenkins",
+     "CircleCI",
+     "Buildkite",
+     "Dagger",
+     "Pipeline caching",
+     "Reproducible builds"
+    ]
+   },
+   {
+    "name": "Containers",
+    "items": [
+     "Docker",
+     "Dockerfile and multi-stage builds",
+     "Docker Compose",
+     "Podman",
+     "BuildKit",
+     "Distroless images",
+     "Registries (GHCR, ECR, Docker Hub)",
+     "containerd"
+    ]
+   },
+   {
+    "name": "Deployment",
+    "items": [
+     "Vercel",
+     "Netlify",
+     "Render",
+     "Railway",
+     "Fly.io",
+     "Heroku",
+     "Coolify",
+     "Blue-green deployments",
+     "Canary and rolling releases",
+     "Instant rollback",
+     "Feature flags (LaunchDarkly, Unleash, GrowthBook)"
+    ]
+   },
+   {
+    "name": "GitOps",
+    "items": [
+     "Argo CD",
+     "Flux",
+     "Argo Rollouts",
+     "Flagger"
+    ]
+   },
+   {
+    "name": "Observability",
+    "items": [
+     "Structured logging",
+     "Prometheus",
+     "Grafana",
+     "Loki",
+     "OpenTelemetry",
+     "Jaeger / Tempo (tracing)",
+     "ELK stack",
+     "Sentry",
+     "Datadog",
+     "New Relic",
+     "RED and USE methods",
+     "Alerting without alert fatigue"
+    ]
+   },
+   {
+    "name": "Reliability (SRE)",
+    "items": [
+     "Health checks and uptime monitoring",
+     "On-call and runbooks",
+     "Incident response",
+     "Status pages",
+     "SLIs, SLOs and error budgets",
+     "Blameless postmortems",
+     "Toil reduction"
+    ]
+   },
+   {
+    "name": "DevSecOps",
+    "items": [
+     "Secrets out of code",
+     "HashiCorp Vault",
+     "SOPS",
+     "Trivy",
+     "Signed commits",
+     "SBOMs",
+     "Sigstore / cosign",
+     "SLSA",
+     "Policy as code"
+    ]
+   },
+   {
+    "name": "Platform engineering",
+    "items": [
+     "Makefiles and scripts",
+     "Backstage",
+     "Internal developer platforms",
+     "Golden paths",
+     "DORA metrics"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Infrastructure",
+  "intro": "Infrastructure mastery is knowing how traffic flows from a user's browser to your database, and being able to rebuild all of it from code.",
+  "subcategories": [
+   {
+    "name": "Networking",
+    "items": [
+     "IP addresses, ports and DNS",
+     "HTTP and HTTPS",
+     "TLS certificates",
+     "HTTP/2 and HTTP/3 (QUIC)",
+     "TCP vs UDP internals",
+     "Load balancers (L4 vs L7)",
+     "Nginx",
+     "Caddy",
+     "Traefik",
+     "HAProxy",
+     "CDNs",
+     "VPCs, subnets, NAT and CIDR",
+     "Anycast and BGP basics",
+     "Service mesh (Istio, Linkerd)"
+    ]
+   },
+   {
+    "name": "AWS",
+    "items": [
+     "IAM",
+     "EC2",
+     "S3",
+     "RDS / Aurora",
+     "Lambda",
+     "VPC",
+     "ECS / Fargate",
+     "EKS",
+     "CloudFront",
+     "Route 53",
+     "SQS / SNS",
+     "DynamoDB",
+     "CloudWatch",
+     "Well-Architected Framework",
+     "Multi-account setup"
+    ]
+   },
+   {
+    "name": "Other clouds",
+    "items": [
+     "Cloudflare (DNS, Pages, Workers)",
+     "Google Cloud (Cloud Run, GKE)",
+     "Microsoft Azure",
+     "DigitalOcean",
+     "Hetzner",
+     "Multi-cloud vs vendor lock-in"
+    ]
+   },
+   {
+    "name": "Serverless and edge",
+    "items": [
+     "Vercel Functions",
+     "AWS Lambda",
+     "Cloudflare Workers",
+     "Cloudflare D1, R2, KV",
+     "Durable Objects",
+     "Cold starts",
+     "Edge data consistency",
+     "When serverless costs more"
+    ]
+   },
+   {
+    "name": "Kubernetes",
+    "items": [
+     "Pods, Deployments, Services",
+     "kubectl",
+     "kind / minikube",
+     "k9s",
+     "Ingress",
+     "ConfigMaps and Secrets",
+     "Helm",
+     "Kustomize",
+     "HPA autoscaling",
+     "Karpenter",
+     "Network policies",
+     "Operators and CRDs",
+     "Multi-cluster setups",
+     "Cluster upgrades"
+    ]
+   },
+   {
+    "name": "Infrastructure as Code",
+    "items": [
+     "Terraform",
+     "OpenTofu",
+     "Pulumi",
+     "AWS CDK",
+     "CloudFormation",
+     "Ansible",
+     "Crossplane",
+     "Module design and state management",
+     "Drift detection"
+    ]
+   },
+   {
+    "name": "Security and compliance",
+    "items": [
+     "Least privilege IAM",
+     "Security groups",
+     "WAF",
+     "KMS and Secrets Manager",
+     "VPN and zero-trust access (Tailscale)",
+     "DDoS protection",
+     "Audit logging",
+     "SOC 2 and ISO 27001",
+     "GDPR and India DPDP Act"
+    ]
+   },
+   {
+    "name": "Storage",
+    "items": [
+     "Object storage (S3, R2)",
+     "Block vs file storage",
+     "Lifecycle policies",
+     "Data residency"
+    ]
+   },
+   {
+    "name": "Cost (FinOps)",
+    "items": [
+     "Billing alerts",
+     "Reserved and spot instances",
+     "Right-sizing",
+     "Unit economics per request or user"
+    ]
+   },
+   {
+    "name": "Disaster recovery",
+    "items": [
+     "Backup strategy",
+     "Multi-AZ deployments",
+     "RPO and RTO",
+     "Multi-region failover",
+     "Game days"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Systems and production",
+  "intro": "This is what separates senior from intermediate: reasoning about trade-offs in systems that serve real users, fail in real ways and cost real money.",
+  "subcategories": [
+   {
+    "name": "CS foundations",
+    "items": [
+     "Data structures and algorithms",
+     "Big-O analysis",
+     "Operating systems (processes, threads, memory, I/O)",
+     "Computer networks",
+     "Concurrency (locks, race conditions, deadlocks)"
+    ]
+   },
+   {
+    "name": "System design building blocks",
+    "items": [
+     "Load balancing",
+     "Caching layers",
+     "CDNs",
+     "Message queues",
+     "Rate limiters",
+     "API gateways",
+     "Consistent hashing",
+     "Bloom filters",
+     "Unique ID generation (Snowflake, UUIDv7)"
+    ]
+   },
+   {
+    "name": "Scalability",
+    "items": [
+     "Vertical vs horizontal scaling",
+     "Stateless services",
+     "Read replicas",
+     "Sharding",
+     "Back-of-the-envelope estimation (QPS, storage, bandwidth)"
+    ]
+   },
+   {
+    "name": "Distributed systems",
+    "items": [
+     "CAP and PACELC",
+     "Consistency models (strong, eventual, causal)",
+     "Consensus (Raft, Paxos)",
+     "Leader election",
+     "Clocks and ordering",
+     "Idempotency",
+     "Retries with backoff and jitter",
+     "Circuit breakers",
+     "Bulkheads"
+    ]
+   },
+   {
+    "name": "Classic designs to practice",
+    "items": [
+     "URL shortener",
+     "Rate limiter",
+     "Chat app",
+     "News feed",
+     "Notification system",
+     "Payment system",
+     "Ride sharing",
+     "Video streaming",
+     "Search autocomplete",
+     "Distributed cache"
+    ]
+   },
+   {
+    "name": "Production readiness",
+    "items": [
+     "Graceful shutdown",
+     "Health and readiness probes",
+     "Config management",
+     "Timeouts everywhere",
+     "Request IDs in logs",
+     "Safe database migrations"
+    ]
+   },
+   {
+    "name": "Performance engineering",
+    "items": [
+     "CPU and memory profiling",
+     "Flame graphs",
+     "Connection pooling",
+     "Latency percentiles",
+     "Load testing before launch"
+    ]
+   },
+   {
+    "name": "Architecture writing",
+    "items": [
+     "Design docs and RFCs",
+     "Architecture Decision Records (ADRs)",
+     "C4 diagrams",
+     "Trade-off tables"
+    ]
+   },
+   {
+    "name": "Reading list",
+    "items": [
+     "Designing Data-Intensive Applications (Kleppmann)",
+     "System Design Interview, vol. 1 and 2 (Alex Xu)",
+     "Site Reliability Engineering (Google)",
+     "Clean Architecture (Martin)",
+     "Release It! (Nygard)"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Product manager skills",
+  "intro": "An engineer who thinks like a PM decides what is worth building, not only how to build it. These skills turn a senior engineer into a staff engineer or a technical PM.",
+  "subcategories": [
+   {
+    "name": "Discovery",
+    "items": [
+     "User interviews",
+     "Jobs-to-be-done",
+     "Problem statements",
+     "Opportunity solution trees",
+     "Competitor analysis"
+    ]
+   },
+   {
+    "name": "Strategy",
+    "items": [
+     "Product vision and positioning",
+     "Market sizing (TAM, SAM, SOM)",
+     "North star metric",
+     "Roadmaps (now, next, later)"
+    ]
+   },
+   {
+    "name": "Prioritization",
+    "items": [
+     "RICE and ICE scoring",
+     "MoSCoW",
+     "Kano model",
+     "Impact vs effort"
+    ]
+   },
+   {
+    "name": "Specs",
+    "items": [
+     "PRDs",
+     "User stories and acceptance criteria",
+     "MVP scoping"
+    ]
+   },
+   {
+    "name": "Design sense",
+    "items": [
+     "Wireframes and prototypes",
+     "Figma",
+     "UX heuristics",
+     "Usability testing"
+    ]
+   },
+   {
+    "name": "Metrics and analytics",
+    "items": [
+     "Funnels",
+     "Retention cohorts",
+     "Activation and churn",
+     "DAU / MAU",
+     "LTV and CAC",
+     "A/B testing and statistical significance",
+     "PostHog",
+     "Mixpanel",
+     "Amplitude",
+     "Google Analytics",
+     "Metabase"
+    ]
+   },
+   {
+    "name": "Delivery",
+    "items": [
+     "Agile, Scrum, Kanban",
+     "Sprint planning and estimation",
+     "Release planning",
+     "Risk management",
+     "Jira",
+     "Linear",
+     "Notion"
+    ]
+   },
+   {
+    "name": "Go-to-market",
+    "items": [
+     "Launch plans",
+     "Pricing",
+     "User onboarding",
+     "Changelogs",
+     "Customer feedback loops"
+    ]
+   },
+   {
+    "name": "Leadership",
+    "items": [
+     "Stakeholder management",
+     "Mentoring",
+     "Technical writing",
+     "Presenting trade-offs",
+     "Giving feedback"
+    ]
+   },
+   {
+    "name": "Reading list",
+    "items": [
+     "Inspired and Empowered (Cagan)",
+     "The Mom Test (Fitzpatrick)",
+     "Continuous Discovery Habits (Torres)",
+     "The Staff Engineer's Path (Reilly)",
+     "An Elegant Puzzle (Larson)"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Suggested order",
+  "intro": "The fastest route is depth in your anchor stack first, then production skills, then breadth and product thinking. Each phase ends with a shipped project, not a finished course. 1. Phase 1, foundations (first 6 months): DSA in Java, advanced TypeScript, SQL and PostgreSQL, Git, Linux and Bash, HTTP and networking basics. Ship: a full stack app with Spring Boot or NestJS, PostgreSQL, auth and a deployed frontend. 2. Phase 2, production backend (months 6 to 12): Spring Boot and NestJS in depth, Redis, Docker, testing (JUnit, Vitest, Testcontainers, Playwright), GitHub Actions CI/CD. Ship: the same app with tests, a CI pipeline, Docker and monitoring. 3. Phase 3, AI and edge (year 2): LLM APIs, RAG with pgvector, tool calling and MCP, Hono on Cloudflare Workers, Astro islands. Ship: an AI feature with evals and cost tracking. 4. Phase 4, systems and scale (years 2 to 3): system design, Kafka, Kubernetes, Terraform, AWS, observability with OpenTelemetry and Grafana, SLOs. Ship: a microservice or event-driven system with load tests and a design doc. 5. Phase 5, senior and product (year 3 onward): design docs, mentoring, DDD, product discovery, metrics and A/B testing, open-source contributions. Ship: own a feature end to end, from user interviews to launch metrics. At every phase, write one short blog post per project explaining a trade-off you made. That habit builds the writing and judgment that senior and PM roles are hired for.",
+  "subcategories": []
+ }
+]
