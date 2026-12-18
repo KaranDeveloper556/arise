@@ -10174,14 +10174,66 @@ export const TECHNOLOGIES: Technology[] = [
   "source": "ladder"
  },
  {
-  "id": "vercel-og",
-  "name": "@vercel/og",
+  "id": "web-crypto-api",
+  "name": "Web Crypto API",
+  "domainId": "frontend",
+  "subcategoryId": "frontend--browser-platform",
+  "placements": [
+   {
+    "domainId": "frontend",
+    "subcategoryId": "frontend--browser-platform"
+   }
+  ],
+  "source": "ladder"
+ },
+ {
+  "id": "minisearch",
+  "name": "MiniSearch",
   "domainId": "frontend",
   "subcategoryId": "frontend--other",
   "placements": [
    {
     "domainId": "frontend",
     "subcategoryId": "frontend--other"
+   }
+  ],
+  "source": "ladder"
+ },
+ {
+  "id": "sanity-cms",
+  "name": "Sanity CMS",
+  "domainId": "frontend",
+  "subcategoryId": "frontend--other",
+  "placements": [
+   {
+    "domainId": "frontend",
+    "subcategoryId": "frontend--other"
+   }
+  ],
+  "source": "ladder"
+ },
+ {
+  "id": "h2",
+  "name": "H2",
+  "domainId": "database",
+  "subcategoryId": "database--relational",
+  "placements": [
+   {
+    "domainId": "database",
+    "subcategoryId": "database--relational"
+   }
+  ],
+  "source": "ladder"
+ },
+ {
+  "id": "spring-batch",
+  "name": "Spring Batch",
+  "domainId": "backend",
+  "subcategoryId": "backend--java-ecosystem",
+  "placements": [
+   {
+    "domainId": "backend",
+    "subcategoryId": "backend--java-ecosystem"
    }
   ],
   "source": "ladder"
@@ -10213,8 +10265,8 @@ export const TECHNOLOGIES: Technology[] = [
   "source": "ladder"
  },
  {
-  "id": "rss",
-  "name": "RSS",
+  "id": "giscus",
+  "name": "Giscus",
   "domainId": "frontend",
   "subcategoryId": "frontend--other",
   "placements": [
@@ -10234,6 +10286,19 @@ export const TECHNOLOGIES: Technology[] = [
    {
     "domainId": "frontend",
     "subcategoryId": "frontend--other"
+   }
+  ],
+  "source": "ladder"
+ },
+ {
+  "id": "transformersjs",
+  "name": "Transformers.js",
+  "domainId": "ai",
+  "subcategoryId": "ai--llm-app-frameworks",
+  "placements": [
+   {
+    "domainId": "ai",
+    "subcategoryId": "ai--llm-app-frameworks"
    }
   ],
   "source": "ladder"
@@ -10260,6 +10325,32 @@ export const TECHNOLOGIES: Technology[] = [
    {
     "domainId": "backend",
     "subcategoryId": "backend--auth-and-identity"
+   }
+  ],
+  "source": "ladder"
+ },
+ {
+  "id": "yjs",
+  "name": "Yjs",
+  "domainId": "frontend",
+  "subcategoryId": "frontend--state-and-data",
+  "placements": [
+   {
+    "domainId": "frontend",
+    "subcategoryId": "frontend--state-and-data"
+   }
+  ],
+  "source": "ladder"
+ },
+ {
+  "id": "crdts",
+  "name": "CRDTs",
+  "domainId": "systems",
+  "subcategoryId": "systems--distributed-systems",
+  "placements": [
+   {
+    "domainId": "systems",
+    "subcategoryId": "systems--distributed-systems"
    }
   ],
   "source": "ladder"
@@ -10369,6 +10460,19 @@ export const TECHNOLOGIES: Technology[] = [
   "source": "ladder"
  },
  {
+  "id": "ml-kit",
+  "name": "ML Kit",
+  "domainId": "ai",
+  "subcategoryId": "ai--other-modalities",
+  "placements": [
+   {
+    "domainId": "ai",
+    "subcategoryId": "ai--other-modalities"
+   }
+  ],
+  "source": "ladder"
+ },
+ {
   "id": "tanstack-table",
   "name": "TanStack Table",
   "domainId": "frontend",
@@ -10382,6 +10486,19 @@ export const TECHNOLOGIES: Technology[] = [
   "source": "ladder"
  },
  {
+  "id": "epubjs",
+  "name": "EPUB.js",
+  "domainId": "frontend",
+  "subcategoryId": "frontend--other",
+  "placements": [
+   {
+    "domainId": "frontend",
+    "subcategoryId": "frontend--other"
+   }
+  ],
+  "source": "ladder"
+ },
+ {
   "id": "leaflet",
   "name": "Leaflet",
   "domainId": "frontend",
@@ -10390,6 +10507,19 @@ export const TECHNOLOGIES: Technology[] = [
    {
     "domainId": "frontend",
     "subcategoryId": "frontend--charts-and-maps"
+   }
+  ],
+  "source": "ladder"
+ },
+ {
+  "id": "tiptap",
+  "name": "TipTap",
+  "domainId": "frontend",
+  "subcategoryId": "frontend--other",
+  "placements": [
+   {
+    "domainId": "frontend",
+    "subcategoryId": "frontend--other"
    }
   ],
   "source": "ladder"
@@ -10410,45 +10540,6 @@ export const TECHNOLOGIES: Technology[] = [
  {
   "id": "dnd-kit",
   "name": "dnd-kit",
-  "domainId": "frontend",
-  "subcategoryId": "frontend--other",
-  "placements": [
-   {
-    "domainId": "frontend",
-    "subcategoryId": "frontend--other"
-   }
-  ],
-  "source": "ladder"
- },
- {
-  "id": "yjs",
-  "name": "Yjs",
-  "domainId": "frontend",
-  "subcategoryId": "frontend--state-and-data",
-  "placements": [
-   {
-    "domainId": "frontend",
-    "subcategoryId": "frontend--state-and-data"
-   }
-  ],
-  "source": "ladder"
- },
- {
-  "id": "crdts",
-  "name": "CRDTs",
-  "domainId": "systems",
-  "subcategoryId": "systems--distributed-systems",
-  "placements": [
-   {
-    "domainId": "systems",
-    "subcategoryId": "systems--distributed-systems"
-   }
-  ],
-  "source": "ladder"
- },
- {
-  "id": "tiptap",
-  "name": "TipTap",
   "domainId": "frontend",
   "subcategoryId": "frontend--other",
   "placements": [
@@ -10481,6 +10572,19 @@ export const TECHNOLOGIES: Technology[] = [
    {
     "domainId": "backend",
     "subcategoryId": "backend--java-ecosystem"
+   }
+  ],
+  "source": "ladder"
+ },
+ {
+  "id": "apollo-federation",
+  "name": "Apollo Federation",
+  "domainId": "backend",
+  "subcategoryId": "backend--api-styles",
+  "placements": [
+   {
+    "domainId": "backend",
+    "subcategoryId": "backend--api-styles"
    }
   ],
   "source": "ladder"
@@ -10538,6 +10642,19 @@ export const TECHNOLOGIES: Technology[] = [
   "source": "ladder"
  },
  {
+  "id": "drain3",
+  "name": "Drain3",
+  "domainId": "devops",
+  "subcategoryId": "devops--observability",
+  "placements": [
+   {
+    "domainId": "devops",
+    "subcategoryId": "devops--observability"
+   }
+  ],
+  "source": "ladder"
+ },
+ {
   "id": "expo-eas",
   "name": "Expo EAS",
   "domainId": "frontend",
@@ -10546,6 +10663,19 @@ export const TECHNOLOGIES: Technology[] = [
    {
     "domainId": "frontend",
     "subcategoryId": "frontend--mobile"
+   }
+  ],
+  "source": "ladder"
+ },
+ {
+  "id": "speculation-rules-api",
+  "name": "Speculation Rules API",
+  "domainId": "frontend",
+  "subcategoryId": "frontend--performance",
+  "placements": [
+   {
+    "domainId": "frontend",
+    "subcategoryId": "frontend--performance"
    }
   ],
   "source": "ladder"
@@ -10577,6 +10707,32 @@ export const TECHNOLOGIES: Technology[] = [
   "source": "ladder"
  },
  {
+  "id": "timm",
+  "name": "timm",
+  "domainId": "ai",
+  "subcategoryId": "ai--deep-learning",
+  "placements": [
+   {
+    "domainId": "ai",
+    "subcategoryId": "ai--deep-learning"
+   }
+  ],
+  "source": "ladder"
+ },
+ {
+  "id": "pyannote",
+  "name": "pyannote",
+  "domainId": "ai",
+  "subcategoryId": "ai--other-modalities",
+  "placements": [
+   {
+    "domainId": "ai",
+    "subcategoryId": "ai--other-modalities"
+   }
+  ],
+  "source": "ladder"
+ },
+ {
   "id": "tree-sitter",
   "name": "Tree-sitter",
   "domainId": "ai",
@@ -10603,6 +10759,19 @@ export const TECHNOLOGIES: Technology[] = [
   "source": "ladder"
  },
  {
+  "id": "faiss",
+  "name": "Faiss",
+  "domainId": "database",
+  "subcategoryId": "database--vector",
+  "placements": [
+   {
+    "domainId": "database",
+    "subcategoryId": "database--vector"
+   }
+  ],
+  "source": "ladder"
+ },
+ {
   "id": "unsloth",
   "name": "Unsloth",
   "domainId": "ai",
@@ -10611,6 +10780,19 @@ export const TECHNOLOGIES: Technology[] = [
    {
     "domainId": "ai",
     "subcategoryId": "ai--deep-learning"
+   }
+  ],
+  "source": "ladder"
+ },
+ {
+  "id": "apache-flink",
+  "name": "Apache Flink",
+  "domainId": "backend",
+  "subcategoryId": "backend--async-and-messaging",
+  "placements": [
+   {
+    "domainId": "backend",
+    "subcategoryId": "backend--async-and-messaging"
    }
   ],
   "source": "ladder"
@@ -10631,6 +10813,19 @@ export const TECHNOLOGIES: Technology[] = [
  {
   "id": "keda",
   "name": "KEDA",
+  "domainId": "infrastructure",
+  "subcategoryId": "infrastructure--kubernetes",
+  "placements": [
+   {
+    "domainId": "infrastructure",
+    "subcategoryId": "infrastructure--kubernetes"
+   }
+  ],
+  "source": "ladder"
+ },
+ {
+  "id": "velero",
+  "name": "Velero",
   "domainId": "infrastructure",
   "subcategoryId": "infrastructure--kubernetes",
   "placements": [
@@ -10663,6 +10858,19 @@ export const TECHNOLOGIES: Technology[] = [
    {
     "domainId": "database",
     "subcategoryId": "database--cache-and-key-value"
+   }
+  ],
+  "source": "ladder"
+ },
+ {
+  "id": "falco",
+  "name": "Falco",
+  "domainId": "devops",
+  "subcategoryId": "devops--devsecops",
+  "placements": [
+   {
+    "domainId": "devops",
+    "subcategoryId": "devops--devsecops"
    }
   ],
   "source": "ladder"
@@ -10746,6 +10954,19 @@ export const TECHNOLOGIES: Technology[] = [
   "source": "ladder"
  },
  {
+  "id": "criu",
+  "name": "CRIU",
+  "domainId": "devops",
+  "subcategoryId": "devops--containers",
+  "placements": [
+   {
+    "domainId": "devops",
+    "subcategoryId": "devops--containers"
+   }
+  ],
+  "source": "ladder"
+ },
+ {
   "id": "benchmarks",
   "name": "Benchmarks",
   "domainId": "systems",
@@ -10793,6 +11014,19 @@ export const TECHNOLOGIES: Technology[] = [
    {
     "domainId": "infrastructure",
     "subcategoryId": "infrastructure--kubernetes"
+   }
+  ],
+  "source": "ladder"
+ },
+ {
+  "id": "webtransport",
+  "name": "WebTransport",
+  "domainId": "frontend",
+  "subcategoryId": "frontend--browser-platform",
+  "placements": [
+   {
+    "domainId": "frontend",
+    "subcategoryId": "frontend--browser-platform"
    }
   ],
   "source": "ladder"

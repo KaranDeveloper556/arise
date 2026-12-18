@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { Award, CalendarDays, CheckCircle2, Clock, Flame, Zap } from "lucide-react";
 import { useAppStore } from "@/store";
 import { useCatalog } from "@/hooks/useCatalog";
@@ -31,6 +31,7 @@ import { addDays, dayKey, formatDate, minutesToHours, startOfWeek } from "@/util
 export default function AnalyticsPage() {
   const catalog = useCatalog();
   const data = useAppStore();
+  const [search] = useSearchParams();
   const ps = projectStats(catalog, data);
   const ts = techStats(catalog, data);
   const streak = streakInfo(data);
@@ -47,7 +48,7 @@ export default function AnalyticsPage() {
   return (
     <div>
       <PageHeader title="Analytics" description="A deeper look at your engineering journey. Every number is computed from what you've tracked — nothing is simulated." />
-      <Tabs defaultValue="projects">
+      <Tabs defaultValue={search.get("tab") ?? "projects"}>
         <TabsList>
           <TabsTrigger value="projects">Projects</TabsTrigger>
           <TabsTrigger value="technologies">Technologies</TabsTrigger>
@@ -143,13 +144,13 @@ export default function AnalyticsPage() {
 
         <TabsContent value="activity" className="space-y-4">
           <div className="grid grid-cols-2 gap-3 md:grid-cols-5">
-            <StatCard label="Current streak" value={`${streak.current}d`} sub={`longest ${streak.longest}d`} icon={Flame} accent="#f97316" />
+            <StatCard label="Current streak" value={`${streak.current}d`} sub={`longest ${streak.longest}d · ${streak.freezes} freeze${streak.freezes === 1 ? "" : "s"}`} icon={Flame} accent="#f97316" />
             <StatCard label="Active days" value={streak.activeDays} sub={`${last7}/7 this week`} icon={CalendarDays} />
             <StatCard label="Total learning" value={`${minutesToHours(learningMinutes(data))} h`} icon={Clock} />
             <StatCard label="This week" value={`${minutesToHours(weekMin)} h`} />
             <StatCard label="This month" value={`${minutesToHours(monthMin)} h`} icon={Zap} />
           </div>
-          <Card><CardHeader><CardTitle>Daily activity · last 26 weeks</CardTitle><p className="text-xs text-muted-foreground">Tracked actions plus learning time (30 min ≈ 1 action).</p></CardHeader><CardContent><ActivityHeatmap activity={act} /></CardContent></Card>
+          <Card><CardHeader><CardTitle>Daily activity · last 12 months</CardTitle><p className="text-xs text-muted-foreground">Tracked actions plus learning time (30 min ≈ 1 action). Light-cyan days were covered by a streak freeze.</p></CardHeader><CardContent><ActivityHeatmap activity={act} weeks={53} frozen={streak.frozenDays} /></CardContent></Card>
           <div className="grid gap-4 lg:grid-cols-2">
             <Card><CardHeader><CardTitle>Weekly activity</CardTitle></CardHeader><CardContent><WeeklyActivity data={weeklySeries(data, 16)} /></CardContent></Card>
             <Card><CardHeader><CardTitle>Monthly learning hours</CardTitle></CardHeader><CardContent>{monthly.some((m) => m.hours) ? <MonthlyBars data={monthly} dataKey="hours" name="Hours" /> : <ChartEmpty>Log learning sessions to see monthly hours.</ChartEmpty>}</CardContent></Card>

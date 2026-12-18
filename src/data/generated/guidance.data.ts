@@ -2,8 +2,9 @@
 export const SOURCE_GUIDANCE = {
  "ladderRules": [
   "Build roughly in order. Each band assumes the skills of the one before it. Skip a level only when it repeats what you already know.",
-  "Finish, don't collect. A level counts when it is deployed, has a README with a demo GIF, has tests (from level 8 on) and ships its standout feature.",
-  "Build the standout feature last, but never skip it. Get the core working first, then spend the final 20% of time on the feature that makes it memorable.",
+  "Finish, don't collect. A level counts when it is deployed, has a README with a demo GIF and an architecture diagram, has tests (from level 5 on), CI (from level 11 on) and ships its standout feature.",
+  "Hit the number. When a level names a target, measure it and put the result in the README.",
+  "Build the standout feature last, but never skip it. Get the core working first, then spend the final 20 to 30% of time on the feature that makes it memorable.",
   "Reuse earlier levels. Many later projects extend earlier ones; rebuilding an old project with a new stack is a valid level.",
   "Swap tools freely. Keep the concept and swap one tool for a similar one you prefer.",
   "Write one paragraph per project on a trade-off you made. That habit is what interviews for senior and product roles look for.",

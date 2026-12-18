@@ -19,6 +19,8 @@ export const PERSISTED_KEYS: (keyof PersistedData)[] = [
   "goals",
   "challenges",
   "resources",
+  "interviewQuestions",
+  "interviewAttempts",
   "activity",
   "settings",
 ];

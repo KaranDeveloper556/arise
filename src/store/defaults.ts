@@ -61,6 +61,8 @@ export const emptyData = (): PersistedData => ({
   goals: [],
   challenges: [],
   resources: [],
+  interviewQuestions: [],
+  interviewAttempts: [],
   activity: [],
   settings: defaultSettings(),
 });

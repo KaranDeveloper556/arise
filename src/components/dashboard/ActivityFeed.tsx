@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Award, BookOpen, CheckCircle2, Circle, FileCheck2, Flag, GraduationCap, Library, Play, Swords, Target, Cpu, type LucideIcon } from "lucide-react";
+import { Award, BookCheck, BookOpen, CheckCircle2, Circle, FileCheck2, Flag, GraduationCap, Library, MessagesSquare, Play, Swords, Target, Cpu, type LucideIcon } from "lucide-react";
 import type { ActivityEvent, ActivityType } from "@/types/progress";
 import { relativeTime } from "@/utils/dateHelpers";
 
@@ -17,6 +17,8 @@ const ICON: Record<ActivityType, [LucideIcon, string]> = {
   challenge_completed: [Swords, "#f97316"],
   milestone_completed: [Flag, "#818cf8"],
   resource_added: [Library, "#a1a1aa"],
+  resource_read: [BookCheck, "#22c55e"],
+  interview_practiced: [MessagesSquare, "#e879f9"],
 };
 
 export function ActivityFeed({ events, limit = 10 }: { events: ActivityEvent[]; limit?: number }) {

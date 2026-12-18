@@ -1,6 +1,6 @@
 import type { Difficulty, ProjectStatus } from "@/types/project";
 import type { TechStatus } from "@/types/technology";
-import type { GoalPeriod, LearningKind, ResourceCategory } from "@/types/progress";
+import type { GoalPeriod, LearningKind, ResourceCategory, ResourceStatus } from "@/types/progress";
 
 export const DIFFICULTIES: Difficulty[] = ["beginner", "intermediate", "advanced", "expert", "master"];
 export const DIFFICULTY_LABEL: Record<Difficulty, string> = {
@@ -103,6 +103,19 @@ export const RESOURCE_CATEGORY_LABEL: Record<ResourceCategory, string> = {
   repository: "GitHub repository",
   snippet: "Code snippet",
   architecture: "Architecture reference",
+  course: "Course",
+};
+
+export const RESOURCE_STATUS_LABEL: Record<ResourceStatus, string> = {
+  to_read: "To read",
+  reading: "Reading",
+  done: "Done",
+};
+
+export const RESOURCE_STATUS_COLOR: Record<ResourceStatus, string> = {
+  to_read: "#a1a1aa",
+  reading: "#38bdf8",
+  done: "#22c55e",
 };
 
 export const JOURNAL_CATEGORIES = [

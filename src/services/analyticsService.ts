@@ -3,7 +3,7 @@ import type { PersistedData, Goal } from "@/types/progress";
 import type { Difficulty } from "@/types/project";
 import type { TechStatus } from "@/types/technology";
 import { DIFFICULTIES, PROJECT_CATEGORIES } from "@/data/constants";
-import { addDays, computeStreak, dayKey, monthKey, startOfWeek, weekKey } from "@/utils/dateHelpers";
+import { addDays, computeStreakWithFreezes, dayKey, monthKey, startOfWeek, weekKey } from "@/utils/dateHelpers";
 import { currentLevel, flagshipPercent } from "./progressService";
 
 export function techStatusOf(data: PersistedData, id: string): TechStatus {
@@ -117,9 +117,10 @@ export function dailyActivity(data: PersistedData) {
   return map;
 }
 
+/** Current/longest streak (with automatic freezes), banked freezes and number of active days. */
 export function streakInfo(data: PersistedData) {
   const days = new Set([...dailyActivity(data)].filter(([, v]) => v.events + v.minutes > 0).map(([k]) => k));
-  return { ...computeStreak(days), activeDays: days.size };
+  return { ...computeStreakWithFreezes(days), activeDays: days.size };
 }
 
 export function learningMinutes(data: PersistedData, from?: string) {

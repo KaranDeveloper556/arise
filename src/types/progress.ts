@@ -151,7 +151,11 @@ export type ResourceCategory =
   | "video"
   | "repository"
   | "snippet"
-  | "architecture";
+  | "architecture"
+  | "course";
+
+/** Reading status of a saved resource. Missing means "to_read" (older backups). */
+export type ResourceStatus = "to_read" | "reading" | "done";
 
 export interface Resource {
   id: string;
@@ -163,7 +167,28 @@ export interface Resource {
   category: ResourceCategory;
   notes: string;
   snippet: string;
+  status?: ResourceStatus;
+  doneAt?: string;
   createdAt: string;
+}
+
+/** A question you added yourself for interview practice on a project or flagship. */
+export interface InterviewQuestion {
+  id: string;
+  projectId: string;
+  text: string;
+  createdAt: string;
+}
+
+/** One practice answer: self-rated 1 (blanked) to 5 (interview-ready). */
+export interface InterviewAttempt {
+  id: string;
+  projectId: string;
+  questionId: string;
+  question: string;
+  answer: string;
+  score: number;
+  at: string;
 }
 
 export type ActivityType =
@@ -179,7 +204,9 @@ export type ActivityType =
   | "goal_completed"
   | "challenge_completed"
   | "milestone_completed"
-  | "resource_added";
+  | "resource_added"
+  | "resource_read"
+  | "interview_practiced";
 
 export interface ActivityEvent {
   id: string;
@@ -198,6 +225,8 @@ export interface Settings {
   customCategories: string[];
   customProjects: Project[];
   customTechnologies: Technology[];
+  /** Achievement ids already announced; undefined until the first check seeds it. */
+  seenAchievements?: string[];
 }
 
 export interface PersistedData {
@@ -210,6 +239,8 @@ export interface PersistedData {
   goals: Goal[];
   challenges: Challenge[];
   resources: Resource[];
+  interviewQuestions: InterviewQuestion[];
+  interviewAttempts: InterviewAttempt[];
   activity: ActivityEvent[];
   settings: Settings;
 }

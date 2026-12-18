@@ -10,6 +10,7 @@ import { Progress } from "@/components/ui/progress";
 import { DifficultyBadge, StatusBadge } from "@/components/shared/badges";
 import { JourneyGrid } from "@/components/dashboard/JourneyGrid";
 import { ActivityFeed } from "@/components/dashboard/ActivityFeed";
+import { StreakCard } from "@/components/dashboard/StreakCard";
 import { CompletionByDifficulty, CompletionOverTime, DomainRadar, MasteryByDomain, WeeklyActivity } from "@/components/analytics/charts";
 import {
   completionByDifficulty,
@@ -85,7 +86,7 @@ export default function DashboardPage() {
         <StatCard label="In progress" value={ps.inProgress} sub={ps.onHold ? `${ps.onHold} on hold` : "active builds"} icon={CircleDashed} accent="#3b82f6" />
         <StatCard label="Not started" value={ps.notStarted} icon={Circle} />
         <StatCard label="Current level" value={ps.level.allDone ? "100" : String(ps.level.level).padStart(2, "0")} sub={`highest done: ${ps.level.highest || "—"}`} icon={Gauge} accent="var(--primary)" />
-        <StatCard label="Coding streak" value={`${streak.current}d`} sub={`longest ${streak.longest}d`} icon={Flame} accent="#f97316" />
+        <StatCard label="Coding streak" value={`${streak.current}d`} sub={`longest ${streak.longest}d · ${streak.freezes} freeze${streak.freezes === 1 ? "" : "s"}`} icon={Flame} accent="#f97316" />
         <StatCard label="Technologies" value={ts.total} sub="roadmap + ladder stacks" icon={Cpu} />
         <StatCard label="Mastered" value={ts.mastered} sub={`${ts.percentMastered}% of roadmap`} icon={Award} accent="#22c55e" />
         <StatCard label="Currently learning" value={ts.active} sub="learning → comfortable" icon={BookOpenCheck} accent="#38bdf8" />
@@ -93,6 +94,8 @@ export default function DashboardPage() {
         <StatCard label="Overall completion" value={`${ps.percent}%`} sub={`${ps.completed}/${ps.total}`} icon={Trophy} accent="#eab308" />
         <StatCard label="Active goals" value={data.goals.filter((g) => !g.completedAt).length} sub={`${data.goals.filter((g) => g.completedAt).length} completed`} icon={Target} />
       </div>
+
+      <StreakCard data={data} />
 
       <Card>
         <CardHeader className="flex-row items-center justify-between">

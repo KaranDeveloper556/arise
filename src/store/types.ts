@@ -10,7 +10,9 @@ import type {
   PersistedData,
   ProjectNotes,
   ProjectStatusAlias,
+  InterviewAttempt,
   Resource,
+  ResourceStatus,
   Settings,
   Submission,
 } from "./typesImport";
@@ -65,6 +67,10 @@ export interface CollectionActions {
   deleteChallenge: (id: string) => void;
   upsertResource: (r: Resource) => void;
   deleteResource: (id: string) => void;
+  setResourceStatus: (id: string, status: ResourceStatus) => void;
+  addInterviewQuestion: (projectId: string, text: string) => void;
+  deleteInterviewQuestion: (id: string) => void;
+  recordInterviewAttempt: (a: Omit<InterviewAttempt, "id" | "at">, projectName: string) => void;
 }
 
 export interface SettingsActions {

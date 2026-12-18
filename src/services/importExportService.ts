@@ -72,7 +72,9 @@ export const persistedSchema = z.object({
   journal: z.array(z.object({ id: z.string(), date: z.string(), title: z.string(), content: z.string(), projectId: optStr, techId: optStr, category: z.string(), takeaway: z.string(), createdAt: z.string(), updatedAt: z.string() })),
   goals: z.array(z.object({ id: z.string(), title: z.string(), description: z.string(), period: z.enum(["daily", "weekly", "monthly", "long_term"]), kind: z.enum(["manual", "project", "technology", "project_count", "learning_hours"]), targetId: optStr, target: z.number(), current: z.number(), startDate: z.string(), dueDate: optStr, completedAt: optStr, createdAt: z.string() })),
   challenges: z.array(z.object({ id: z.string(), title: z.string(), description: z.string(), difficulty, techId: optStr, projectId: optStr, status: z.enum(["not_started", "in_progress", "completed"]), completedAt: optStr, notes: z.string(), createdAt: z.string() })),
-  resources: z.array(z.object({ id: z.string(), title: z.string(), url: z.string(), description: z.string(), techId: optStr, projectId: optStr, category: z.enum(["documentation", "article", "tutorial", "video", "repository", "snippet", "architecture"]), notes: z.string(), snippet: z.string(), createdAt: z.string() })),
+  resources: z.array(z.object({ id: z.string(), title: z.string(), url: z.string(), description: z.string(), techId: optStr, projectId: optStr, category: z.enum(["documentation", "article", "tutorial", "video", "repository", "snippet", "architecture", "course"]), notes: z.string(), snippet: z.string(), status: z.enum(["to_read", "reading", "done"]).optional(), doneAt: optStr, createdAt: z.string() })),
+  interviewQuestions: z.array(z.object({ id: z.string(), projectId: z.string(), text: z.string(), createdAt: z.string() })).default([]),
+  interviewAttempts: z.array(z.object({ id: z.string(), projectId: z.string(), questionId: z.string(), question: z.string(), answer: z.string(), score: z.number().min(1).max(5), at: z.string() })).default([]),
   activity: z.array(z.object({ id: z.string(), at: z.string(), type: z.string(), label: z.string(), refId: optStr, href: optStr })),
   settings: z.object({
     theme: z.enum(["dark", "light", "system"]),
@@ -81,6 +83,7 @@ export const persistedSchema = z.object({
     showLadderTechs: z.boolean(),
     customCategories: z.array(z.string()),
     customProjects: z.array(z.object({ id: z.string(), level: z.number(), name: z.string(), description: z.string(), bandId: z.string(), difficulty, stack: z.array(stackItem), categories: z.array(z.string()), custom: z.boolean().optional() })),
+    seenAchievements: z.array(z.string()).optional(),
     customTechnologies: z.array(z.object({ id: z.string(), name: z.string(), domainId: z.string(), subcategoryId: z.string(), placements: z.array(z.object({ domainId: z.string(), subcategoryId: z.string() })), source: z.enum(["roadmap", "ladder", "custom"]) })),
   }),
 });
@@ -171,6 +174,7 @@ export function parseBackup(text: string): ParseResult {
       Goals: d.goals.length,
       Challenges: d.challenges.length,
       Resources: d.resources.length,
+      "Interview answers": d.interviewAttempts.length,
     },
   };
 }

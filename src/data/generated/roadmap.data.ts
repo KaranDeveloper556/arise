@@ -70,8 +70,8 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "normalized-caches",
      "optimistic-updates",
      "offline-first-and-sync-engines-replicache-zero-electricsql",
-     "tanstack-table",
      "yjs",
+     "tanstack-table",
      "rxjs",
      "angular-signals"
     ]
@@ -183,7 +183,8 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "critical-rendering-path",
      "rum-vs-lab-data",
      "performance-budgets",
-     "web-workers"
+     "web-workers",
+     "speculation-rules-api"
     ]
    },
    {
@@ -218,7 +219,9 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "http-caching-headers",
      "drag-and-drop-api",
      "geolocation-api",
-     "web-push"
+     "web-crypto-api",
+     "web-push",
+     "webtransport"
     ]
    },
    {
@@ -233,13 +236,15 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "micro-frontends",
      "feature-flags",
      "error-tracking-sentry",
-     "vercel-og",
+     "minisearch",
+     "sanity-cms",
      "markdown",
      "mdx",
-     "rss",
+     "giscus",
      "pagefind",
-     "dnd-kit",
+     "epubjs",
      "tiptap",
+     "dnd-kit",
      "pdfjs"
     ]
    },
@@ -312,6 +317,7 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "flyway-liquibase",
      "graalvm-native-images",
      "spring-internals-ioc-container-aop-proxies",
+     "spring-batch",
      "resilience4j"
     ]
    },
@@ -389,6 +395,7 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "pagination-patterns",
      "idempotency-keys",
      "backward-compatibility",
+     "apollo-federation",
      "dataloader"
     ]
    },
@@ -429,7 +436,8 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "event-driven-architecture",
      "outbox-pattern",
      "sagas",
-     "dead-letter-queues"
+     "dead-letter-queues",
+     "apache-flink"
     ]
    },
    {
@@ -524,6 +532,7 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "explain-analyze-and-the-query-planner",
      "mvcc-wal-and-vacuum",
      "locking-and-isolation-levels",
+     "h2",
      "postgis"
     ]
    },
@@ -579,7 +588,8 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "chromadb",
      "milvus",
      "ann-indexes-hnsw-ivf",
-     "hybrid-search"
+     "hybrid-search",
+     "faiss"
     ]
    },
    {
@@ -725,6 +735,7 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "fine-tuning",
      "lora-and-qlora",
      "quantization",
+     "timm",
      "unsloth"
     ]
    },
@@ -757,7 +768,8 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "llamaindex",
      "spring-ai",
      "mastra",
-     "dspy"
+     "dspy",
+     "transformersjs"
     ]
    },
    {
@@ -829,7 +841,9 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "whisper-speech-to-text",
      "text-to-speech",
      "vision-models",
-     "multimodal-pipelines"
+     "multimodal-pipelines",
+     "ml-kit",
+     "pyannote"
     ]
    }
   ]
@@ -1018,7 +1032,8 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "containerd",
      "nixpacks",
      "overlayfs",
-     "oci-image-spec"
+     "oci-image-spec",
+     "criu"
     ]
    },
    {
@@ -1063,7 +1078,8 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "datadog",
      "new-relic",
      "red-and-use-methods",
-     "alerting-without-alert-fatigue"
+     "alerting-without-alert-fatigue",
+     "drain3"
     ]
    },
    {
@@ -1091,7 +1107,8 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "sboms",
      "sigstore-cosign",
      "slsa",
-     "policy-as-code"
+     "policy-as-code",
+     "falco"
     ]
    },
    {
@@ -1200,6 +1217,7 @@ export const ROADMAP_DOMAINS: RoadmapDomain[] = [
      "cluster-upgrades",
      "kubernetes",
      "keda",
+     "velero",
      "kubebuilder",
      "etcd",
      "agones"

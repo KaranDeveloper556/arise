@@ -1,6 +1,7 @@
 import type { StateCreator } from "zustand";
 import type { AppState, CollectionActions } from "./types";
 import { nowIso } from "@/utils/dateHelpers";
+import { uid } from "@/lib/utils";
 
 function upsert<T extends { id: string }>(list: T[], item: T): [T[], boolean] {
   const i = list.findIndex((x) => x.id === item.id);
@@ -56,4 +57,26 @@ export const createCollectionsSlice: StateCreator<AppState, [], [], CollectionAc
     if (isNew) get().logActivity("resource_added", `Saved resource: ${r.title}`, r.id, "/resources");
   },
   deleteResource: (id) => set((s) => ({ resources: s.resources.filter((x) => x.id !== id) })),
+  setResourceStatus: (id, status) => {
+    const r = get().resources.find((x) => x.id === id);
+    if (!r || (r.status ?? "to_read") === status) return;
+    set((s) => ({ resources: s.resources.map((x) => (x.id === id ? { ...x, status, doneAt: status === "done" ? nowIso() : undefined } : x)) }));
+    if (status === "done") get().logActivity("resource_read", `Finished reading: ${r.title}`, id, "/resources");
+  },
+
+  addInterviewQuestion: (projectId, text) => {
+    const t = text.trim();
+    if (!t) return;
+    set((s) => ({ interviewQuestions: [...s.interviewQuestions, { id: uid("iq"), projectId, text: t, createdAt: nowIso() }] }));
+  },
+  deleteInterviewQuestion: (id) =>
+    set((s) => ({
+      interviewQuestions: s.interviewQuestions.filter((q) => q.id !== id),
+      interviewAttempts: s.interviewAttempts.filter((a) => a.questionId !== `custom:${id}`),
+    })),
+  recordInterviewAttempt: (a, projectName) => {
+    const attempt = { ...a, id: uid("ia"), at: nowIso(), score: Math.max(1, Math.min(5, Math.round(a.score))) };
+    set((s) => ({ interviewAttempts: [attempt, ...s.interviewAttempts] }));
+    get().logActivity("interview_practiced", `Interview practice (${attempt.score}/5): ${projectName}`, attempt.id, "/interview");
+  },
 });

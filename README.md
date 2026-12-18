@@ -27,20 +27,24 @@ Your data stays in each visitor's own browser (`localStorage`). A new domain sta
 
 ## Source data (from your two PDFs)
 
+The project data follows **"100 level project ladder and 7 flagship startup projects (v3)"** (Dec 2026).
+
 | What | Count | Where |
 |---|---|---|
-| Ladder projects (Levels 1–100) with original names, "what you build" and full stacks | 100 | `src/data/generated/projects.data.ts` |
-| Flagship projects (all 7 fields, features, market, "why a company") | 7 | `src/data/generated/flagships.data.ts` |
+| Ladder projects (Levels 1–100) with original names, "what you build", standout feature and full stacks | 100 | `src/data/generated/projects.data.ts` |
+| Flagship projects (all 7 fields, 7 features + 2 v3 signature features, market, production bar, "why a company") | 7 | `src/data/generated/flagships.data.ts` |
 | Roadmap items across 9 domains / 99 subcategories | 784 (776 unique) | `src/data/generated/roadmap.data.ts`, `technologies.data.ts` |
-| Technologies named only in project stacks (e.g. NestJS, Hono, Kubernetes, React Native, Expo) | 24 | marked `source: "ladder"` |
+| Technologies named only in project stacks (e.g. NestJS, Hono, Kubernetes, React Native, Expo) | 77 | marked `source: "ladder"` |
 
 The generated files come from `scripts/`:
 
 - `build_roadmap.py`: reads the roadmap PDF, using font sizes to tell domains, subcategories and items apart.
-- `build_projects.py`: reads the project ladder tables.
+- `build_projects.py`: reads the project ladder tables (written for the older 4-column layout; the v3 tables, with the extra "Standout feature" column, were extracted by text position into `scripts/source/projects_raw.json`).
 - `gen_data.py`: links every stack item to roadmap technologies through an explicit alias table, assigns categories and difficulty, and writes the TypeScript files. To add or remap data, edit the alias table or the source JSON in `scripts/source/` and rerun `python3 scripts/gen_data.py src/data/generated`.
 
 The roadmap's 7 core domains keep their original subcategories. "Systems and production" and "Product manager skills" are also in the PDF, so they were kept rather than dropped.
+
+The v3 ladder rule is built into each project's definition of done and default checklist: deployed, README with a demo GIF and an architecture diagram, tests from level 5, CI from level 11, the target number measured from level 11, and the standout feature shipped.
 
 **Difficulty** follows the ladder's bands: 1–15 Beginner, 16–30 Intermediate, 31–60 Advanced, 61–90 Expert, 91–100 Master.
 **Categories** come from the domains of each project's linked technologies. Full-Stack is added when a project has both frontend and backend. Distributed Systems, Developer Tools, System Design and Mobile are hand-assigned by scope. You can add your own categories per project.

@@ -3,701 +3,701 @@
   {
    "level": 1,
    "name": "Personal portfolio",
-   "build": "A responsive, accessible one-page site about you with a contact form",
-   "standout": "Dark/light theme that follows the OS and remembers your choice, plus a \"view as recruiter\" one-page mode",
-   "stack": "HTML5, CSS3, JavaScript, Flexbox, CSS Grid, Netlify Forms, Git, Netlify"
+   "build": "A responsive, WCAG AA one-page site with a projects filter, contact form with spam protection and a 100 Lighthouse accessibility score",
+   "standout": "Interactive terminal mode: visitors type commands like projects or resume to explore your site",
+   "stack": "HTML5, CSS3, JavaScript, CSS Grid, Netlify Forms, honeypot + reCAPTCHA, GitHub Actions, Netlify"
   },
   {
    "level": 2,
    "name": "Landing page clone",
-   "build": "A pixel-accurate copy of a real product landing page scoring 95+ on Lighthouse",
-   "standout": "Scroll-triggered reveal animations that switch off under prefers-reduced-motion",
-   "stack": "HTML5, Tailwind CSS, JavaScript, Vite, Intersection Observer, Lighthouse, GitHub, Vercel"
+   "build": "A pixel-accurate clone of a real landing page with a pricing toggle, FAQ accordion and 95+ on all four Lighthouse scores",
+   "standout": "Pixel-diff check in CI that compares your build to the original screenshot and fails above 2% difference",
+   "stack": "HTML5, Tailwind CSS, JavaScript, Vite, Intersection Observer, Playwright screenshots, pixelmatch, Vercel"
   },
   {
    "level": 3,
    "name": "To-do app",
-   "build": "Add, edit, filter, drag to reorder and persist tasks",
-   "standout": "Natural-language dates: type \"call mom tomorrow 6pm\" and it sets the due time",
-   "stack": "HTML5, CSS3, JavaScript, DOM events, Drag and Drop API, localStorage, Vite, Netlify"
+   "build": "Tasks with subtasks, priorities, due dates, drag to reorder, keyboard shortcuts and JSON backup/restore",
+   "standout": "Natural-language input (\"pay rent every month on the 1st\") that creates recurring tasks",
+   "stack": "HTML5, CSS3, JavaScript, Drag and Drop API, IndexedDB, chrono-node, Vite, Vitest"
   },
   {
    "level": 4,
    "name": "Weather app",
-   "build": "City search with hourly and 7-day forecast and geolocation",
-   "standout": "Background and animated icon that change with live conditions and local time of day",
-   "stack": "JavaScript, Fetch API, Geolocation API, Tailwind CSS, Vite, Chart.js, GitHub, Vercel"
+   "build": "City search with autocomplete, hourly and 7-day forecast, unit switch, saved cities and offline last-known data",
+   "standout": "\"Best time to go out\" planner that scores each hour by rain, heat and air quality",
+   "stack": "JavaScript, Fetch API, Geolocation API, Open-Meteo + AQI API, Tailwind CSS, Chart.js, Vite, Vitest"
   },
   {
    "level": 5,
    "name": "Quiz app",
-   "build": "Timed quiz with categories, difficulty, scores and a results review",
-   "standout": "Adaptive difficulty: questions get harder after each streak of correct answers",
-   "stack": "React, TypeScript, useReducer, CSS Modules, Vite, Vitest, Testing Library, Vercel"
+   "build": "Timed quizzes by category, a quiz creator for teachers, leaderboard and a results review",
+   "standout": "Spaced repetition: missed questions come back on a schedule until you master them",
+   "stack": "React, TypeScript, useReducer, React Router, CSS Modules, Vite, Vitest, Testing Library"
   },
   {
    "level": 6,
    "name": "Expense tracker",
-   "build": "Track spending with categories, budgets, charts and CSV import/export",
-   "standout": "Budget alerts plus a month-end spending forecast from your current pace",
-   "stack": "React, TypeScript, Zustand, React Hook Form, Zod, Recharts, Tailwind CSS, Vercel"
+   "build": "Budgets, recurring expenses, multi-currency, split-with-friends and CSV/bank-statement import",
+   "standout": "Auto-categorizes imported transactions using rules it learns from your corrections",
+   "stack": "React, TypeScript, Zustand, React Hook Form, Zod, Recharts, Dexie, Vitest"
   },
   {
    "level": 7,
    "name": "Offline notes app",
-   "build": "Markdown notes with tags and full-text search that work without internet",
-   "standout": "Installable PWA with background sync and a conflict banner when two tabs edit one note",
-   "stack": "React, TypeScript, IndexedDB (Dexie), Service Workers (Workbox), Tailwind CSS, Vite, Vitest, Netlify"
+   "build": "Markdown notes with folders, tags, backlinks, full-text search and export, all offline",
+   "standout": "Graph view of linked notes plus end-to-end encrypted export with a passphrase",
+   "stack": "React, TypeScript, IndexedDB (Dexie), Workbox, Web Crypto API, MiniSearch, D3.js, Vitest"
   },
   {
    "level": 8,
    "name": "GitHub profile finder",
-   "build": "Search users, show repos, languages and contribution stats with caching",
-   "standout": "Side-by-side \"compare two developers\" view with a language breakdown chart",
-   "stack": "React, TypeScript, TanStack Query, GitHub GraphQL API, shadcn/ui, Recharts, Vitest, Vercel"
+   "build": "Search users, repos, languages and contribution stats with caching and rate-limit handling",
+   "standout": "Auto-generated \"developer report card\" image you can share, scored on activity and code variety",
+   "stack": "React, TypeScript, TanStack Query, GitHub GraphQL API, shadcn/ui, Recharts, html-to-image, Vitest"
   },
   {
    "level": 9,
    "name": "Animated agency website",
-   "build": "Scroll-driven animated marketing site with a case-study CMS feed",
-   "standout": "Page transitions between case studies using the View Transitions API, at 60 fps on mobile",
-   "stack": "Astro, TypeScript, GSAP ScrollTrigger, Lenis, Tailwind CSS, View Transitions API, Lighthouse, Netlify"
+   "build": "Scroll-driven marketing site with a headless CMS, case studies and a contact pipeline, 60 fps on mid-range phones",
+   "standout": "WebGL hero scene that reacts to the cursor and scroll, with a static fallback for low-power devices",
+   "stack": "Astro, TypeScript, GSAP ScrollTrigger, Three.js, Lenis, Sanity CMS, Lighthouse CI, Netlify"
   },
   {
    "level": 10,
    "name": "Movie search app",
-   "build": "Search, details pages, watchlists and trailers with SSR and ISR",
-   "standout": "\"Where to watch\" by country, plus dynamic Open Graph share images per movie",
-   "stack": "Next.js, TypeScript, TanStack Query, Tailwind CSS, shadcn/ui, @vercel/og, Playwright, Vercel"
+   "build": "Search, details, watchlists with login, reviews and trailers, with SSR, ISR and SEO",
+   "standout": "\"Movie night\" mode: two friends swipe on films and the app shows the matches",
+   "stack": "Next.js, TypeScript, Auth.js, TanStack Query, Prisma, PostgreSQL, Playwright, Vercel"
   },
   {
    "level": 11,
    "name": "Books REST API",
-   "build": "CRUD API with validation, cursor pagination, filtering and API keys",
-   "standout": "Auto-generated OpenAPI docs with a \"try it\" playground and per-key rate limits",
-   "stack": "Node.js, Express, TypeScript, PostgreSQL, Prisma, Zod, Swagger UI, Jest, Render"
+   "build": "CRUD API with auth, roles, cursor pagination, full-text search, API keys and p95 under 100 ms",
+   "standout": "Versioned API (v1 and v2 side by side) with a deprecation header and auto-generated SDK",
+   "stack": "Node.js, Express, TypeScript, PostgreSQL, Prisma, Zod, OpenAPI Generator, Jest, GitHub Actions"
   },
   {
    "level": 12,
    "name": "URL shortener",
-   "build": "Short links with custom aliases, expiry, QR codes and click analytics",
-   "standout": "Per-link analytics by country, device and referrer, with a QR code you can download",
-   "stack": "Node.js, Express, MongoDB, Mongoose, Redis, Jest, Docker, Railway"
+   "build": "Short links with custom aliases, expiry, QR codes, teams and click analytics at 1,000 redirects per second",
+   "standout": "Smart links that redirect by device, country or A/B split, with analytics per variant",
+   "stack": "Node.js, Fastify, MongoDB, Redis, BullMQ, Jest, k6, Docker"
   },
   {
    "level": 13,
    "name": "Java bank account CLI",
-   "build": "Accounts, transfers, interest and statements in the terminal, saved to file",
-   "standout": "Undo for the last transaction and monthly statements exported to PDF",
-   "stack": "Java 21, OOP, Collections, Streams, Records, sealed interfaces, JUnit 5, Maven, GitHub Actions"
+   "build": "Accounts, transfers, interest, loans and statements, with data saved to an embedded database",
+   "standout": "Concurrent transfers that stay correct under 100 threads, proven by a stress test",
+   "stack": "Java 21, Records, sealed interfaces, virtual threads, H2, JUnit 5, jqwik, Maven"
   },
   {
    "level": 14,
    "name": "Student management API",
-   "build": "Spring REST API with documented endpoints, validation and grade reports",
-   "standout": "Bulk CSV upload of students with a per-row error report",
-   "stack": "Spring Boot, Spring Web, Spring Data JPA, Hibernate, MySQL, Swagger, JUnit 5, Testcontainers"
+   "build": "Spring REST API with students, courses, grades, attendance and role-based access",
+   "standout": "GPA and attendance report PDFs generated in bulk by a background job",
+   "stack": "Spring Boot, Spring Security, Spring Data JPA, MySQL, Flyway, Spring Batch, JUnit 5, Testcontainers"
   },
   {
    "level": 15,
    "name": "Developer blog",
-   "build": "Markdown/MDX blog with RSS, SEO, dark mode and tags",
-   "standout": "Live code playgrounds inside posts plus a reading-time and table-of-contents sidebar",
-   "stack": "Astro, TypeScript, MDX, Tailwind CSS, RSS, Pagefind search, Lighthouse, Netlify"
+   "build": "MDX blog with RSS, SEO, comments, newsletter signup and full-text search",
+   "standout": "Built-in \"related posts\" using embeddings computed at build time",
+   "stack": "Astro, TypeScript, MDX, Tailwind CSS, Giscus, Pagefind, Transformers.js, Lighthouse CI"
   },
   {
    "level": 16,
    "name": "Auth system from scratch",
-   "build": "Signup, login, refresh-token rotation, email verification and password reset",
-   "standout": "Active-sessions page with \"log out other devices\" and TOTP two-factor auth",
-   "stack": "NestJS, PostgreSQL, Prisma, JWT, Argon2, otplib, Jest, Docker"
+   "build": "Signup, login, refresh-token rotation with reuse detection, email verification, reset, TOTP and brute-force lockout",
+   "standout": "Suspicious-login detection (new device or country) that emails a \"was this you?\" link",
+   "stack": "NestJS, PostgreSQL, Prisma, JWT, Argon2, otplib, Redis, Jest"
   },
   {
    "level": 17,
    "name": "Full stack notes app",
-   "build": "Notes with tags, search and sharing on an end-to-end typed API",
-   "standout": "Share a note by public link with view or edit permission",
-   "stack": "Next.js, Hono RPC, Drizzle, Turso (SQLite), Zod, Tailwind CSS, Vitest, Vercel"
+   "build": "Notes with tags, search, sharing, folders and real-time sync across tabs on an end-to-end typed API",
+   "standout": "Offline edits merge automatically when you reconnect, using a simple CRDT",
+   "stack": "Next.js, Hono RPC, Drizzle, Turso, Yjs, Zod, Vitest, Vercel"
   },
   {
    "level": 18,
    "name": "Job board",
-   "build": "Post, search and apply to jobs with recruiter and candidate roles",
-   "standout": "Saved-search email alerts when a new job matches your filters",
-   "stack": "Next.js, Spring Boot, Spring Security, JWT, PostgreSQL, Spring Data JPA, Spring Mail, Docker"
+   "build": "Recruiter, candidate and admin roles, job search, applications with resume upload and a hiring pipeline",
+   "standout": "Kanban hiring pipeline per job with email updates to candidates at each stage",
+   "stack": "Next.js, Spring Boot, Spring Security, PostgreSQL, Spring Data JPA, Elasticsearch, Spring Mail, Docker"
   },
   {
    "level": 19,
    "name": "Product catalog",
-   "build": "Products, faceted filters, cart and image uploads with thumbnails",
-   "standout": "Compare up to 4 products side by side, with a shareable comparison URL",
-   "stack": "React, Redux Toolkit (RTK Query), Express, MongoDB, AWS S3, Sharp, Jest, Render"
+   "build": "Products with variants, faceted filters, cart, wishlist and image uploads with thumbnails, for 10,000 products",
+   "standout": "Price-history chart per product with \"alert me when it drops\" emails",
+   "stack": "React, Redux Toolkit (RTK Query), Express, MongoDB, AWS S3, Sharp, node-cron, Jest"
   },
   {
    "level": 20,
    "name": "Recipe finder",
-   "build": "Instant typo-tolerant recipe search with filters and ingredients",
-   "standout": "\"What's in my fridge\": list ingredients you have and get recipes ranked by fewest missing",
-   "stack": "Astro, React islands, Hono, Meilisearch, PostgreSQL, Drizzle, Tailwind CSS, Cloudflare Pages"
+   "build": "Typo-tolerant search, filters, user-submitted recipes, ratings and a weekly meal planner",
+   "standout": "Meal planner that builds a combined shopping list and scales servings",
+   "stack": "Astro, React islands, Hono, Meilisearch, PostgreSQL, Drizzle, Tailwind CSS, Playwright"
   },
   {
    "level": 21,
    "name": "Habit tracker PWA",
-   "build": "Daily streaks that sync across devices and work offline",
-   "standout": "GitHub-style yearly heatmap plus push reminders at the time you usually check in",
-   "stack": "React, TypeScript, Service Workers, IndexedDB, Supabase, Web Push, Vitest, Netlify"
+   "build": "Streaks with sync, offline mode, friends and shared challenges",
+   "standout": "Habit insights: finds which habits you keep together and your best days, with streak freeze tokens",
+   "stack": "React, TypeScript, Service Workers, IndexedDB, Supabase (Realtime), Web Push, Vitest, Playwright"
   },
   {
    "level": 22,
    "name": "Real-time chat",
-   "build": "Rooms, DMs, typing indicators, read receipts and message history",
-   "standout": "Online presence and file/image sharing with link previews",
-   "stack": "React, Node.js, Socket.io (Redis adapter), Redis, MongoDB, JWT, Docker Compose, Railway"
+   "build": "Rooms, DMs, threads, reactions, read receipts, search and history for 1,000 concurrent users",
+   "standout": "End-to-end encrypted DMs using the Web Crypto API",
+   "stack": "React, Node.js, Socket.io (Redis adapter), Redis, MongoDB, Web Crypto API, Artillery, Docker Compose"
   },
   {
    "level": 23,
    "name": "Live polling app",
-   "build": "Votes update for everyone instantly, with one vote per person",
-   "standout": "Presenter mode with a live animated bar race and a QR code to join",
-   "stack": "SvelteKit, Hono, Server-Sent Events, PostgreSQL, Drizzle, Redis, Vitest, Fly.io"
+   "build": "Polls, quizzes and word clouds that update instantly for 5,000 live voters, one vote each",
+   "standout": "Live word cloud from open answers, with profanity filtering",
+   "stack": "SvelteKit, Hono, Server-Sent Events, PostgreSQL, Drizzle, Redis, k6, Fly.io"
   },
   {
    "level": 24,
    "name": "File sharing app",
-   "build": "Resumable uploads, expiring share links and a virus-scan queue",
-   "standout": "Password-protected links that self-destruct after N downloads",
-   "stack": "Next.js, NestJS, S3 multipart presigned URLs, PostgreSQL, Prisma, BullMQ, ClamAV, Docker"
+   "build": "Resumable uploads up to 5 GB, folders, expiring links, virus scanning and storage quotas",
+   "standout": "Client-side encryption: the server never sees the file, the key lives only in the link",
+   "stack": "Next.js, NestJS, S3 multipart presigned URLs, PostgreSQL, Prisma, BullMQ, ClamAV, Web Crypto API"
   },
   {
    "level": 25,
    "name": "Mobile notes app",
-   "build": "Cross-platform notes with sign-in, offline edits and sync",
-   "standout": "Home-screen quick capture plus biometric lock for private notes",
-   "stack": "React Native, Expo, Expo Router, NativeWind, Supabase, expo-local-authentication, Zustand, Jest"
+   "build": "Notes with sign-in, offline edits, sync, images and sharing on iOS and Android",
+   "standout": "Scan a paper page with the camera and turn it into editable text (on-device OCR)",
+   "stack": "React Native, Expo, Expo Router, NativeWind, Supabase, ML Kit text recognition, Zustand, Jest"
   },
   {
    "level": 26,
    "name": "Admin dashboard",
-   "build": "Users, orders and charts with server-side tables and exports",
-   "standout": "Saved views and a global command palette (Ctrl+K) to jump anywhere",
+   "build": "Users, orders, charts, server-side tables on 1 million rows, exports and role-based views",
+   "standout": "Natural-language filters (\"orders over 5,000 from Pune last week\") turned into safe queries",
    "stack": "React, TypeScript, TanStack Query, TanStack Table, shadcn/ui, D3.js, Express, PostgreSQL"
   },
   {
    "level": 27,
    "name": "Event booking app",
-   "build": "Pick seats on a seat map, hold them for 10 minutes and pay online",
-   "standout": "Seat holds that release automatically, plus a QR ticket checked in by phone camera",
-   "stack": "Next.js, NestJS, PostgreSQL, Prisma, Redis TTL, Razorpay, Webhooks, Zod"
+   "build": "Seat maps, 10-minute holds, payments, refunds, organiser dashboard and QR check-in",
+   "standout": "Dynamic pricing that raises seat prices as the event fills, with a fairness cap",
+   "stack": "Next.js, NestJS, PostgreSQL, Prisma, Redis TTL, Razorpay, Webhooks, Playwright"
   },
   {
    "level": 28,
    "name": "E-library with roles",
-   "build": "Admin, librarian and member roles with borrowing, holds and fines",
-   "standout": "Reservation waitlist that notifies the next member when a book is returned",
-   "stack": "Angular, Spring Boot, Spring Security (RBAC), PostgreSQL, Flyway, JUnit 5, Mockito, Docker"
+   "build": "Admin, librarian and member roles, borrowing, holds, fines and e-book reading in the browser",
+   "standout": "Reading progress synced across devices and \"members who read this also read\"",
+   "stack": "Angular, Spring Boot, Spring Security (RBAC), PostgreSQL, Flyway, EPUB.js, JUnit 5, Mockito"
   },
   {
    "level": 29,
    "name": "Weather dashboard with cache",
-   "build": "Multi-city dashboard served from the edge with stale-while-revalidate",
-   "standout": "Severe-weather alerts and a map layer showing rain radar",
-   "stack": "Nuxt (Vue), Hono, Redis, TypeScript, Leaflet, Vitest, Cloudflare Workers, Lighthouse"
+   "build": "Multi-city dashboard from the edge with stale-while-revalidate, under 200 ms worldwide",
+   "standout": "Personal weather alerts by rule (\"rain over 10 mm in Hyderabad tomorrow\") via push",
+   "stack": "Nuxt (Vue), Hono, Redis, Leaflet, Web Push, Vitest, Cloudflare Workers, Cron Triggers"
   },
   {
    "level": 30,
    "name": "Portfolio CMS",
-   "build": "Edit your portfolio from an admin panel with drafts and publish",
-   "standout": "Live preview while editing plus a visitor analytics panel",
-   "stack": "Astro, Clerk, Supabase, Drizzle, Tailwind CSS, shadcn/ui, Playwright, Vercel"
+   "build": "Admin panel with drafts, scheduled publish, image library, roles for co-editors and version history",
+   "standout": "Block editor with live preview and one-click rollback to any version",
+   "stack": "Astro, Clerk, Supabase, Drizzle, TipTap, shadcn/ui, Playwright, Vercel"
   },
   {
    "level": 31,
    "name": "SaaS starter kit",
-   "build": "Auth, teams, invites, billing, usage limits and a dashboard to reuse later",
-   "standout": "Usage-based billing meter with plan limits enforced in middleware",
-   "stack": "Next.js, Better Auth, Drizzle, Neon (PostgreSQL), Razorpay subscriptions, Resend, shadcn/ui, Playwright"
+   "build": "Auth, orgs, invites, SSO, usage-based billing, plan limits, admin impersonation and webhooks for customers",
+   "standout": "Customer-facing webhooks with signed payloads, retries and a delivery log",
+   "stack": "Next.js, Better Auth, Drizzle, Neon, Razorpay subscriptions, Svix-style webhooks, Resend, Playwright"
   },
   {
    "level": 32,
    "name": "Multi-tenant project manager",
-   "build": "Workspaces with isolated data per team and custom roles",
-   "standout": "Audit log of every change, filterable by user and exportable",
-   "stack": "NestJS, PostgreSQL row-level security, Prisma, React, TanStack Query, CASL (RBAC), Jest, Docker"
+   "build": "Workspaces, custom roles, tasks, sprints, time tracking and per-tenant data isolation tested in CI",
+   "standout": "Audit log plus tenant data export and delete on request (GDPR/DPDP style)",
+   "stack": "NestJS, PostgreSQL row-level security, Prisma, React, CASL, BullMQ, Jest, Docker"
   },
   {
    "level": 33,
    "name": "Kanban board",
-   "build": "Drag-and-drop board with optimistic updates and real-time sync",
-   "standout": "Multiplayer cursors plus undo/redo history across sessions",
-   "stack": "React, dnd-kit, TanStack Query, Zustand, Hono, WebSockets, PostgreSQL, Playwright"
+   "build": "Boards, swimlanes, WIP limits, real-time multiplayer and optimistic updates for 50 users per board",
+   "standout": "Cycle-time and burndown analytics computed from the card movement history",
+   "stack": "React, dnd-kit, TanStack Query, Hono, WebSockets, PostgreSQL, Recharts, Playwright"
   },
   {
    "level": 34,
    "name": "Social media app",
-   "build": "Posts, follows, ranked feed, likes, comments and search",
-   "standout": "Fan-out-on-write feed with a \"trending this hour\" tab",
-   "stack": "Next.js, NestJS, PostgreSQL, Redis cache, AWS S3, BullMQ, Elasticsearch, Docker Compose"
+   "build": "Posts with media, follows, ranked feed, comments, search and moderation for 100,000 users",
+   "standout": "Hybrid feed: fan-out on write for most users, fan-out on read for celebrity accounts",
+   "stack": "Next.js, NestJS, PostgreSQL, Redis, AWS S3, BullMQ, Elasticsearch, k6"
   },
   {
    "level": 35,
    "name": "URL shortener at scale",
-   "build": "Short links handling 10,000 redirects per second with analytics",
-   "standout": "Real-time analytics dashboard fed by a ClickHouse stream, p99 redirect under 10 ms",
-   "stack": "Go, Redis, PostgreSQL, Rate limiting, ClickHouse, k6, Docker, Prometheus"
+   "build": "Short links at 50,000 redirects per second, p99 under 10 ms, with real-time analytics",
+   "standout": "Bot and click-fraud filtering so analytics count only real visitors",
+   "stack": "Go, Redis Cluster, PostgreSQL, ClickHouse, Kafka, k6, Docker, Prometheus"
   },
   {
    "level": 36,
    "name": "Video streaming site",
-   "build": "Upload, transcode to multi-bitrate HLS and stream with adaptive quality",
-   "standout": "Auto-generated thumbnail sprites for scrub previews plus resume-where-you-left-off",
-   "stack": "Next.js, Express, FFmpeg, BullMQ, AWS S3, CloudFront signed URLs, MongoDB, Docker"
+   "build": "Upload, multi-bitrate HLS, adaptive streaming, subtitles, channels and watch history",
+   "standout": "Auto-generated subtitles and chapters from the audio track",
+   "stack": "Next.js, Express, FFmpeg, Whisper, BullMQ, AWS S3, CloudFront signed URLs, MongoDB"
   },
   {
    "level": 37,
    "name": "Live collaborative editor",
-   "build": "Google Docs-style multi-cursor editing that works offline",
-   "standout": "Version history with a timeline slider to replay the document's edits",
-   "stack": "React, TypeScript, Yjs (CRDT), TipTap, Hono, Durable Objects, Cloudflare Workers, Playwright"
+   "build": "Multi-cursor rich-text editing, comments, mentions and offline mode for 20 editors per document",
+   "standout": "Suggestion mode (track changes) with accept/reject per change",
+   "stack": "React, TypeScript, Yjs, TipTap, Hono, Durable Objects, Cloudflare Workers, Playwright"
   },
   {
    "level": 38,
    "name": "Food delivery app",
-   "build": "Customer app, restaurant panel, live rider tracking and payments",
-   "standout": "Live ETA that recalculates from the rider's GPS and traffic, on a moving map",
-   "stack": "React Native, Expo, NestJS, PostgreSQL + PostGIS, Redis geo queries, Socket.io, Razorpay, Docker"
+   "build": "Customer, restaurant and rider apps, live tracking, payments and order dispatch",
+   "standout": "Auto-dispatch that assigns the best rider by distance, load and food-ready time",
+   "stack": "React Native, Expo, NestJS, PostgreSQL + PostGIS, Redis geo, Socket.io, Razorpay, Docker"
   },
   {
    "level": 39,
    "name": "Microservice ordering system",
-   "build": "Orders, inventory and payments as services with retries and fallbacks",
-   "standout": "Distributed trace of one order across all services, viewable in Jaeger",
+   "build": "Orders, inventory, payments and shipping as services with retries, circuit breakers and idempotency",
+   "standout": "Traffic replay tool that re-runs a day of real orders against a new version",
    "stack": "Spring Boot, Spring Cloud Gateway, Kafka, PostgreSQL, Resilience4j, Testcontainers, OpenTelemetry, Grafana"
   },
   {
    "level": 40,
    "name": "GraphQL movie API",
-   "build": "Typed GraphQL API with subscriptions and no N+1 queries",
-   "standout": "Persisted queries and per-field cost limits to stop abusive queries",
-   "stack": "NestJS, GraphQL, Apollo Client, React, PostgreSQL, Prisma, DataLoader, Jest"
+   "build": "Typed GraphQL API with subscriptions, auth, no N+1 and federation across two subgraphs",
+   "standout": "Query cost limits, persisted queries and per-client rate limits",
+   "stack": "NestJS, Apollo Federation, Apollo Client, React, PostgreSQL, Prisma, DataLoader, Jest"
   },
   {
    "level": 41,
    "name": "gRPC services demo",
-   "build": "Two services in two languages over gRPC with streaming",
-   "standout": "Bidirectional streaming live price ticker plus a gRPC-Web browser client",
-   "stack": "Go, Node.js, gRPC, Protocol Buffers, Buf, Envoy, Docker Compose, k6"
+   "build": "Three services in three languages over gRPC with streaming, deadlines and retries",
+   "standout": "gRPC-Web dashboard plus a breaking-change check on .proto files in CI",
+   "stack": "Go, Node.js, Python, gRPC, Protocol Buffers, Buf, Envoy, k6"
   },
   {
    "level": 42,
    "name": "Full e-commerce store",
-   "build": "Search, cart, coupons, checkout, order tracking and emails",
-   "standout": "Abandoned-cart recovery emails and stock reserved during checkout",
+   "build": "Search, variants, cart, coupons, checkout, returns, order tracking and a seller panel",
+   "standout": "Stock reserved during checkout plus abandoned-cart recovery with a personal discount",
    "stack": "Next.js, Spring Boot, PostgreSQL, Elasticsearch, Redis, Razorpay, Testcontainers, Docker"
   },
   {
    "level": 43,
    "name": "Notification service",
-   "build": "Email, SMS, push and in-app notifications from one API",
-   "standout": "User preferences, quiet hours and digest batching (\"5 new likes\" in one message)",
-   "stack": "NestJS, BullMQ, Redis, Kafka, PostgreSQL, WebSockets, Web Push, Jest"
+   "build": "Email, SMS, push, WhatsApp and in-app from one API at 1 million notifications per hour",
+   "standout": "Send-time optimization: delivers at the hour each user usually opens messages",
+   "stack": "NestJS, BullMQ, Redis, Kafka, PostgreSQL, WebSockets, Web Push, k6"
   },
   {
    "level": 44,
    "name": "Website analytics tool",
-   "build": "Privacy-friendly Google Analytics alternative with a one-line script",
-   "standout": "Live visitors map plus funnels and goals without cookies",
-   "stack": "Astro, React islands, Hono, ClickHouse, D3.js, Cloudflare Workers, Tailwind CSS, Vitest"
+   "build": "Privacy-friendly analytics with a one-line script, goals, funnels and 10 million events a day",
+   "standout": "Session-free retention cohorts and live visitors map, all without cookies",
+   "stack": "Astro, React islands, Hono, ClickHouse, D3.js, Cloudflare Workers, Queues, Vitest"
   },
   {
    "level": 45,
    "name": "Feature flag service",
-   "build": "Flags, percentage rollouts, user targeting and a TypeScript SDK",
-   "standout": "Kill switch that flips in under 1 second via streamed updates, plus a flag audit trail",
-   "stack": "Hono, Redis pub/sub, PostgreSQL, Drizzle, Server-Sent Events, TypeScript SDK, npm publish, Vitest"
+   "build": "Flags, percentage rollouts, targeting rules, environments and SDKs for two languages",
+   "standout": "Experiment mode: flags double as A/B tests with significance calculated for you",
+   "stack": "Hono, Redis pub/sub, PostgreSQL, Drizzle, Server-Sent Events, TypeScript + Go SDKs, npm publish, Vitest"
   },
   {
    "level": 46,
    "name": "Fully tested REST API",
-   "build": "An API with unit, integration, contract and mutation tests at 90% coverage",
-   "standout": "Mutation-testing score shown as a badge, with the build failing if it drops",
-   "stack": "NestJS, PostgreSQL, Jest, Supertest, Testcontainers, Pact, Stryker, GitHub Actions"
+   "build": "Unit, integration, contract, property-based and mutation tests at 90% coverage and 80% mutation score",
+   "standout": "Flaky-test detector that reruns failures, quarantines flaky tests and opens an issue",
+   "stack": "NestJS, PostgreSQL, Jest, Supertest, Testcontainers, Pact, Stryker, fast-check"
   },
   {
    "level": 47,
    "name": "Monorepo CI/CD pipeline",
-   "build": "Web, API and shared packages in one repo, deployed on every merge",
-   "standout": "Preview environment per pull request, torn down automatically on merge",
+   "build": "Web, API, mobile and shared packages in one repo, built only when affected, deployed on every merge",
+   "standout": "Preview environment per pull request with a seeded database and a comment linking to it",
    "stack": "Turborepo, pnpm, Next.js, NestJS, GitHub Actions, Docker, GHCR, Changesets"
   },
   {
    "level": 48,
    "name": "Observable Spring app",
-   "build": "Metrics, logs and traces for a Spring service with SLOs",
-   "standout": "SLO dashboard with error-budget burn alerts sent to Slack",
-   "stack": "Spring Boot, PostgreSQL, OpenTelemetry, Prometheus, Grafana, Loki, Tempo, Alertmanager"
+   "build": "Metrics, logs, traces and continuous profiling with SLOs for three user journeys",
+   "standout": "Error-budget burn alerts that also freeze deploys automatically while the budget is spent",
+   "stack": "Spring Boot, PostgreSQL, OpenTelemetry, Prometheus, Grafana, Loki, Tempo, Pyroscope"
   },
   {
    "level": 49,
    "name": "Ticket booking under load",
-   "build": "No double-booking at 10,000 requests per second",
-   "standout": "Virtual waiting room that queues users fairly during a flash sale",
-   "stack": "Spring Boot, PostgreSQL locking, Redis distributed lock, Kafka, k6, Gatling, Docker, Grafana"
+   "build": "No double-booking at 25,000 requests per second, with p99 under 200 ms",
+   "standout": "Fair virtual waiting room with bot detection, so scalpers cannot jump the queue",
+   "stack": "Spring Boot, PostgreSQL locking, Redis, Kafka, k6, Gatling, Docker, Grafana"
   },
   {
    "level": 50,
    "name": "E2E test suite",
-   "build": "Full browser, visual and accessibility test suite for your level 42 store",
-   "standout": "Tests run in parallel shards in under 5 minutes, with video replays of failures",
-   "stack": "Playwright, MSW, axe-core, Vitest, Chromatic, Docker, GitHub Actions, Allure reports"
+   "build": "Browser, visual, accessibility and API tests for the level 42 store, under 5 minutes in parallel shards",
+   "standout": "Self-healing selectors that suggest a fix when a test breaks from a UI change",
+   "stack": "Playwright, MSW, axe-core, Chromatic, Docker, GitHub Actions, Allure reports, Claude API"
   },
   {
    "level": 51,
    "name": "Mini Heroku (self-hosted PaaS)",
-   "build": "Push a repo, get a running app with a URL, logs and env vars",
-   "standout": "Buildpack auto-detection (Node, Python, Go) plus one-click rollback",
-   "stack": "Node.js, Fastify, Docker, Traefik, PostgreSQL, Nixpacks, Ubuntu, Let's Encrypt (TLS)"
+   "build": "Push a repo, get an app with a URL, logs, env vars, managed Postgres add-on and custom domains",
+   "standout": "Scale to zero: idle apps sleep and wake on the first request in under 2 seconds",
+   "stack": "Node.js, Fastify, Docker, Traefik, PostgreSQL, Nixpacks, Let's Encrypt, Prometheus"
   },
   {
    "level": 52,
    "name": "Blue-green deploys on a VPS",
-   "build": "Zero-downtime releases with health checks and instant rollback",
-   "standout": "Automatic rollback when error rate spikes in the first 5 minutes after a release",
+   "build": "Zero-downtime releases with health checks, database migrations and instant rollback",
+   "standout": "Expand-and-contract migrations so schema changes never break the old version",
    "stack": "Nginx, Docker, GitHub Actions, Ansible, Node.js, PostgreSQL, Prometheus, Uptime Kuma"
   },
   {
    "level": 53,
    "name": "Rate limiter as a service",
-   "build": "Token bucket and sliding window limits served from the edge",
-   "standout": "Live dashboard of who is being throttled, with per-customer rule overrides",
+   "build": "Token bucket, sliding window and concurrency limits from the edge at 100,000 checks per second",
+   "standout": "Adaptive limits that tighten automatically when the backend's error rate rises",
    "stack": "Hono, Cloudflare Workers, Durable Objects, Redis, k6, Vitest, Grafana, TypeScript"
   },
   {
    "level": 54,
    "name": "OAuth2 / OIDC auth server",
-   "build": "Your own Auth0 with passkeys, consent screens and social login",
-   "standout": "Passwordless passkey login plus a device-code flow for TVs and CLIs",
-   "stack": "Spring Boot, Spring Authorization Server, OAuth 2.0, OpenID Connect, WebAuthn, PostgreSQL, Redis, OWASP ZAP"
+   "build": "Your own Auth0 with passkeys, consent, social login, device flow and an admin console",
+   "standout": "Risk-based step-up auth: asks for a passkey only when the login looks unusual",
+   "stack": "Spring Boot, Spring Authorization Server, OAuth 2.0, OIDC, WebAuthn, PostgreSQL, Redis, OWASP ZAP"
   },
   {
    "level": 55,
    "name": "Payment webhook processor",
-   "build": "Idempotent, never-lose-a-payment pipeline with reconciliation",
-   "standout": "Daily auto-reconciliation that flags any payment missing between gateway and DB",
+   "build": "Idempotent payment pipeline with outbox, retries, refunds, payouts and daily reconciliation",
+   "standout": "Ledger-backed reconciliation report that matches every rupee between gateway, bank and DB",
    "stack": "NestJS, Razorpay, Outbox pattern, PostgreSQL, Kafka, Idempotency keys, Testcontainers, Docker"
   },
   {
    "level": 56,
    "name": "Log aggregation platform",
-   "build": "Collect, parse and search logs from many services with alerts",
-   "standout": "Pattern detection that groups millions of log lines into a few templates",
-   "stack": "Go, Kafka, ClickHouse, OpenTelemetry Collector, Grafana, Docker Compose, k6, Bash"
+   "build": "Collect, parse, search and alert on logs from 20 services at 50,000 lines per second",
+   "standout": "Pattern clustering plus \"new error type\" alerts the first time a log template appears",
+   "stack": "Go, Kafka, ClickHouse, OpenTelemetry Collector, Grafana, Docker Compose, k6, Drain3"
   },
   {
    "level": 57,
    "name": "Mobile app with full CI",
-   "build": "Tested, crash-monitored app with OTA updates and store builds",
-   "standout": "Staged OTA rollout to 10% of users with automatic halt on crash spike",
-   "stack": "React Native, Expo EAS, Maestro, Jest, GitHub Actions, Sentry, Supabase, Zustand"
+   "build": "Tested, crash-monitored app with OTA updates, store builds and E2E tests on real devices",
+   "standout": "Staged OTA rollout with automatic halt and rollback on a crash-rate spike",
+   "stack": "React Native, Expo EAS, Maestro, Jest, GitHub Actions, Sentry, Supabase, Firebase Test Lab"
   },
   {
    "level": 58,
    "name": "Accessible design system",
-   "build": "Themeable component library published to npm with docs",
-   "standout": "Automated WCAG checks on every component plus a live theme builder",
-   "stack": "React, TypeScript, Radix UI, Tailwind CSS, Storybook, axe, Chromatic, npm publish"
+   "build": "30 themeable components on npm with docs, tokens and versioning",
+   "standout": "Design tokens synced from Figma to code automatically, with visual regression checks",
+   "stack": "React, TypeScript, Radix UI, Tailwind CSS, Storybook, Style Dictionary, axe, Chromatic"
   },
   {
    "level": 59,
    "name": "Speed-optimized storefront",
-   "build": "100 Lighthouse score with real-user metrics and a performance budget",
-   "standout": "CI fails any pull request that breaks the performance budget",
-   "stack": "Astro, React islands, Hono, Turso, Cloudflare CDN, Lighthouse CI, Core Web Vitals RUM, Playwright"
+   "build": "100 Lighthouse score, real-user metrics and a performance budget on a slow 3G phone",
+   "standout": "Speculative prefetch that loads the page a user is most likely to open next",
+   "stack": "Astro, React islands, Hono, Turso, Cloudflare CDN, Speculation Rules API, Lighthouse CI, Playwright"
   },
   {
    "level": 60,
    "name": "Chaos-tested microservices",
-   "build": "Services that survive killed pods, latency and network faults",
-   "standout": "Scheduled weekly chaos game day with an auto-generated resilience report",
-   "stack": "Spring Boot, Kafka, Kubernetes (kind), Helm, LitmusChaos, Prometheus, Grafana, Testcontainers"
+   "build": "Services that survive killed pods, latency, packet loss and a lost database replica",
+   "standout": "Weekly automated game day that scores resilience and tracks the score over time",
+   "stack": "Spring Boot, Kafka, Kubernetes (kind), Helm, LitmusChaos, Toxiproxy, Prometheus, Grafana"
   },
   {
    "level": 61,
    "name": "Streaming AI chatbot",
-   "build": "ChatGPT-style chat with history, file upload and streaming",
-   "standout": "Branching conversations: edit any message and switch between answer branches",
-   "stack": "Next.js, Vercel AI SDK, Claude API, Hono, PostgreSQL, Drizzle, Tailwind CSS, Vercel"
+   "build": "Chat with history, branching, file and image upload, tools (web search, calculator) and per-user token budgets",
+   "standout": "Long-term memory the user can view and edit, used across conversations",
+   "stack": "Next.js, Vercel AI SDK, Claude API, Hono, PostgreSQL, pgvector, Drizzle, Langfuse"
   },
   {
    "level": 62,
    "name": "Chat with your PDFs (RAG)",
-   "build": "Upload documents and ask questions with page-level citations",
-   "standout": "Click a citation to jump to the highlighted passage in the PDF viewer",
-   "stack": "FastAPI, LlamaIndex, pgvector, PostgreSQL, Embeddings, Next.js, PDF.js, Ragas"
+   "build": "Multi-document RAG with tables and scanned pages, page-level citations and a Ragas score above 0.8",
+   "standout": "Answers that say \"not in your documents\" instead of guessing, tested on trick questions",
+   "stack": "FastAPI, LlamaIndex, pgvector, Unstructured, PDF.js, Next.js, Ragas, Docker"
   },
   {
    "level": 63,
    "name": "AI resume analyzer",
-   "build": "Score a resume against a job, suggest fixes and rewrite bullet points",
-   "standout": "Side-by-side diff of the original and AI-improved resume, exported as PDF",
-   "stack": "NestJS, Claude API structured outputs, Zod, PostgreSQL, Prisma, React, BullMQ, Playwright"
+   "build": "Score a resume against a job, rewrite bullets, generate a cover letter and track versions",
+   "standout": "Mock interview questions generated from gaps between the resume and the job",
+   "stack": "NestJS, Claude API structured outputs, Zod, PostgreSQL, Prisma, React, BullMQ, Promptfoo"
   },
   {
    "level": 64,
    "name": "Plant disease classifier",
-   "build": "Upload a leaf photo, get a diagnosis with confidence and treatment",
-   "standout": "Grad-CAM heatmap showing which part of the leaf drove the prediction",
-   "stack": "PyTorch, OpenCV, Hugging Face, FastAPI, Gradio, ONNX, Docker, Weights & Biases"
+   "build": "Classify 30+ diseases at 90%+ accuracy, served on web and offline on mobile",
+   "standout": "Grad-CAM heatmap plus \"not a leaf\" rejection for unrelated photos",
+   "stack": "PyTorch, timm, OpenCV, FastAPI, ONNX, TFLite, Docker, Weights & Biases"
   },
   {
    "level": 65,
    "name": "Voice notes summarizer",
-   "build": "Record audio, get a transcript, summary and to-dos synced to your calendar",
-   "standout": "Speaker labels and \"ask your notes\" search across every recording",
-   "stack": "React Native, Expo, Whisper, Hono, Claude API, Supabase pgvector, Cloudflare R2, Zod"
+   "build": "Record, transcribe with speaker labels, summarize, extract to-dos and sync to calendar, in Hindi and English",
+   "standout": "\"Ask your notes\" across every recording, with the answer playing the exact audio clip",
+   "stack": "React Native, Expo, Whisper, pyannote, Hono, Claude API, Supabase pgvector, Cloudflare R2"
   },
   {
    "level": 66,
    "name": "AI code review bot",
-   "build": "Reviews every pull request on GitHub with inline comments",
-   "standout": "Suggested-fix comments that apply with one click, and a learn-from-dismissals filter",
-   "stack": "Hono, GitHub App, Claude API, Tool calling, Tree-sitter, PostgreSQL, Vitest, Fly.io"
+   "build": "GitHub App that reviews PRs with inline comments, repo-wide context and per-repo rules",
+   "standout": "Learns from dismissed comments and tracks its own precision on a dashboard",
+   "stack": "Hono, GitHub App, Claude API, Tool calling, Tree-sitter, pgvector, PostgreSQL, Fly.io"
   },
   {
    "level": 67,
    "name": "Semantic docs search",
-   "build": "Hybrid keyword and meaning search over company docs with access control",
-   "standout": "Answers only from documents the user is allowed to see, with a \"why this result\" panel",
-   "stack": "Spring Boot, Spring AI, Qdrant, Elasticsearch, Cohere Rerank, PostgreSQL, Angular, Docker"
+   "build": "Hybrid search over 100,000 docs with access control, reranking and answers with sources",
+   "standout": "Connectors that keep the index fresh from Google Drive, Notion and GitHub",
+   "stack": "Spring Boot, Spring AI, Qdrant, Elasticsearch, Cohere Rerank, PostgreSQL, Angular, Kafka"
   },
   {
    "level": 68,
    "name": "Recommendation engine",
-   "build": "\"You may also like\" and personalized home feed for the level 42 store",
-   "standout": "A/B test harness comparing models on click-through, with live results",
-   "stack": "Python, Pandas, implicit (ALS), LightGBM, FastAPI, Redis, MLflow, Docker"
+   "build": "Personalized home feed and \"you may also like\" for the level 42 store, served in under 50 ms",
+   "standout": "Real-time session recommendations that change as the user browses, with A/B results",
+   "stack": "Python, implicit (ALS), LightGBM, Faiss, FastAPI, Redis feature store, Kafka, MLflow"
   },
   {
    "level": 69,
    "name": "MCP-powered agent",
-   "build": "Agent that uses your own tools through MCP with human approval steps",
-   "standout": "Approval prompt before any risky tool call, plus a replayable trace of each run",
-   "stack": "TypeScript, Model Context Protocol, Claude API, LangGraph, Hono, PostgreSQL, Langfuse, Vitest"
+   "build": "Multi-step agent using your own MCP servers, with approvals, memory and a task success eval",
+   "standout": "Sandboxed code execution tool plus a replayable trace of every run",
+   "stack": "TypeScript, Model Context Protocol, Claude API, LangGraph, Hono, E2B-style sandbox, Langfuse, Vitest"
   },
   {
    "level": 70,
    "name": "AI product listing writer",
-   "build": "Photo in; title, description, tags and background-removed image out",
-   "standout": "Generates listings in 5 Indian languages with marketplace-specific SEO",
+   "build": "Photo in; title, description, tags, attributes and clean images out, for 1,000 products in one batch",
+   "standout": "AI lifestyle background generation plus marketplace-specific listings in 5 Indian languages",
    "stack": "Next.js, Gemini API (vision), Sharp, rembg, AWS S3, NestJS, BullMQ, Promptfoo"
   },
   {
    "level": 71,
    "name": "Fine-tuned support model",
-   "build": "Small open model tuned on support tickets, served behind an API",
-   "standout": "Beats the base model on a held-out eval set, shown in a before/after report",
+   "build": "Small open model fine-tuned on tickets, evaluated against the base and a large API model",
+   "standout": "Cost-per-answer report showing it matches the large model's quality at a fraction of the cost",
    "stack": "Hugging Face, PyTorch, QLoRA, Unsloth, vLLM, FastAPI, Weights & Biases, Docker"
   },
   {
    "level": 72,
    "name": "LLM evaluation platform",
-   "build": "Run prompt versions against test sets, compare and track over time",
-   "standout": "Regression alerts in CI when a new prompt scores worse than the current one",
+   "build": "Datasets, prompt versions, model comparison, human review and CI gates",
+   "standout": "Auto-generated adversarial test cases that grow the eval set from production failures",
    "stack": "Next.js, NestJS, PostgreSQL, LLM-as-judge, Promptfoo, D3.js, BullMQ, GitHub Actions"
   },
   {
    "level": 73,
    "name": "Real-time fraud detection",
-   "build": "Flag suspicious transactions in under 50 ms with explanations",
-   "standout": "SHAP explanation for every flagged transaction shown to the reviewer",
-   "stack": "Kafka, Python, XGBoost, SHAP, Spring Boot, Redis feature store, ClickHouse, MLflow"
+   "build": "Score transactions in under 20 ms with features from the last 5 minutes of activity",
+   "standout": "Reviewer feedback loop that retrains weekly, with SHAP explanations per decision",
+   "stack": "Kafka, Flink, Python, XGBoost, SHAP, Redis feature store, ClickHouse, MLflow"
   },
   {
    "level": 74,
    "name": "AI meeting assistant",
-   "build": "Live transcript, summary, action items and searchable meeting memory",
-   "standout": "Ask \"what did we decide about pricing last month?\" across all meetings",
+   "build": "Live transcript, summary, action items, meeting memory and integrations with Slack and Jira",
+   "standout": "Live in-meeting assistant that answers \"what did we decide last time?\" while the call runs",
    "stack": "WebRTC, Whisper, Claude API, Node.js, Socket.io, MongoDB, Qdrant, Nuxt (Vue)"
   },
   {
    "level": 75,
    "name": "Prompt injection firewall",
-   "build": "Proxy that blocks malicious prompts and data leaks around the LLM",
-   "standout": "Red-team leaderboard: attack your own firewall and see block rate per technique",
-   "stack": "Hono, Cloudflare Workers, Claude API classifier, Redis, Promptfoo, garak, Vitest, Grafana"
+   "build": "Proxy that blocks injections, jailbreaks and PII leaks with under 30 ms overhead",
+   "standout": "Indirect injection detection inside retrieved documents and tool outputs, not just user input",
+   "stack": "Hono, Cloudflare Workers, Claude API classifier, ONNX small model, Redis, garak, Promptfoo, Grafana"
   },
   {
    "level": 76,
    "name": "Full stack on Kubernetes",
-   "build": "Your level 34 app on a cluster with autoscaling and TLS",
-   "standout": "Horizontal autoscaling on queue depth, demonstrated live with a k6 spike",
-   "stack": "Next.js, NestJS, PostgreSQL (CloudNativePG), Kubernetes, Helm, KEDA, cert-manager, k9s"
+   "build": "Your level 34 app on a cluster with autoscaling, TLS, network policies, backups and a database operator",
+   "standout": "Autoscaling on queue depth plus a scheduled backup restore test that proves backups work",
+   "stack": "Next.js, NestJS, CloudNativePG, Kubernetes, Helm, KEDA, cert-manager, Velero"
   },
   {
    "level": 77,
    "name": "AWS 3-tier app as code",
-   "build": "Network, compute, database and CDN from Terraform in two environments",
-   "standout": "One command spins up a full staging copy and destroys it, with cost shown before apply",
-   "stack": "Terraform, AWS VPC, ECS Fargate, RDS, ALB, CloudFront, Infracost, GitHub Actions"
+   "build": "Network, compute, database and CDN in three environments from reusable Terraform modules",
+   "standout": "Policy checks that block insecure or over-budget changes before apply",
+   "stack": "Terraform, AWS VPC, ECS Fargate, RDS, ALB, CloudFront, Infracost, Checkov"
   },
   {
    "level": 78,
    "name": "GitOps platform",
-   "build": "Git push changes the cluster, with canary releases and auto-promotion",
-   "standout": "Canary that promotes or rolls back automatically based on Prometheus metrics",
-   "stack": "Argo CD, Argo Rollouts, Helm, Kustomize, Kubernetes, GitHub Actions, Prometheus, Spring Boot"
+   "build": "Git-driven deploys for 5 services across two clusters with canaries and auto-promotion",
+   "standout": "Progressive delivery that also checks business metrics (orders per minute), not just errors",
+   "stack": "Argo CD, Argo Rollouts, Helm, Kustomize, Kubernetes, Prometheus, GitHub Actions, Spring Boot"
   },
   {
    "level": 79,
    "name": "Microservices observability",
-   "build": "One dashboard tracing a request across 5 services, with alerts",
-   "standout": "Click from a slow trace to the exact log lines and metrics for that request",
+   "build": "Traces, logs, metrics and profiles for 8 services with SLOs and on-call alerts",
+   "standout": "Service map that colors each dependency by its live error rate and latency",
    "stack": "OpenTelemetry, Prometheus, Grafana, Loki, Tempo, Pyroscope, Kubernetes, NestJS"
   },
   {
    "level": 80,
    "name": "Event-driven orders with sagas",
-   "build": "Distributed transactions that never half-finish, with compensation",
-   "standout": "Visual saga timeline showing each step and compensations for any order",
+   "build": "Distributed transactions across 5 services with compensation and exactly-once processing",
+   "standout": "Saga timeline plus a \"stuck sagas\" panel that lets an operator retry or compensate",
    "stack": "Spring Boot, Kafka, Temporal, Outbox pattern, Debezium, PostgreSQL, Testcontainers, Kubernetes"
   },
   {
    "level": 81,
    "name": "Distributed cache",
-   "build": "Your own Redis-compatible cache across nodes with replication",
-   "standout": "Speaks the Redis protocol, so redis-cli and existing clients work against it",
-   "stack": "Go, RESP protocol, Consistent hashing, Raft, gRPC, k6, Prometheus, Property-based testing"
+   "build": "Redis-compatible cache across 5 nodes with replication, eviction and leader election",
+   "standout": "Live node join and leave with automatic rebalancing and no lost keys",
+   "stack": "Go, RESP protocol, Consistent hashing, Raft, gRPC, k6, Prometheus, Jepsen-style tests"
   },
   {
    "level": 82,
    "name": "Multi-tenant SaaS on EKS",
-   "build": "Tenants, SSO, per-tenant quotas and autoscaling on AWS",
-   "standout": "Per-tenant cost report and a \"dedicated cluster\" tier for enterprise tenants",
+   "build": "Tenants, SSO, quotas, autoscaling and noisy-neighbor protection on AWS",
+   "standout": "Tenant tiering: shared pool, dedicated namespace or dedicated cluster from one config change",
    "stack": "NestJS, PostgreSQL RLS, Keycloak, Helm, AWS EKS, Karpenter, Terraform, Grafana"
   },
   {
    "level": 83,
    "name": "Serverless image pipeline",
-   "build": "Resize, convert and optimize millions of images cheaply",
-   "standout": "On-the-fly AVIF/WebP transforms by URL parameters, cached at the CDN",
-   "stack": "AWS Lambda, S3, SQS, Sharp, DynamoDB, CloudFront, AWS CDK, k6"
+   "build": "Resize, convert and optimize 10 million images a month for under a set budget",
+   "standout": "Smart crop that keeps faces and products in frame, cached at the CDN",
+   "stack": "AWS Lambda, S3, SQS, Sharp, Rekognition, DynamoDB, CloudFront, AWS CDK"
   },
   {
    "level": 84,
    "name": "Global edge API",
-   "build": "Low-latency API in every region with consistent writes",
-   "standout": "Live latency map showing p95 from 10 world regions",
+   "build": "Low-latency API in every region with strongly consistent writes and read replicas",
+   "standout": "Live latency map from 10 regions, and automatic routing around a slow region",
    "stack": "Hono, Cloudflare Workers, Durable Objects, D1, KV, Turso replicas, Terraform, k6"
   },
   {
    "level": 85,
    "name": "Internal developer platform",
-   "build": "Self-service \"create a new service\" portal with golden paths",
-   "standout": "New service with repo, CI, database and dashboard in under 5 minutes from one form",
+   "build": "Self-service portal for services, databases and environments, with golden paths and scorecards",
+   "standout": "Service scorecards that grade every service on tests, docs, alerts and ownership",
    "stack": "Backstage, Kubernetes, Argo CD, Terraform, Crossplane, GitHub Actions, Vault, Grafana"
   },
   {
    "level": 86,
    "name": "Zero-downtime migration tool",
-   "build": "Move a live database to a new schema or host without stopping traffic",
-   "standout": "Dual-write verifier that compares rows on both sides and reports drift",
-   "stack": "Java, PostgreSQL logical replication, Flyway, Debezium, Kafka, Testcontainers, Grafana, Bash"
+   "build": "Move a live database to a new schema or host under steady load with no lost writes",
+   "standout": "Dual-write verifier with automatic cut-over and one-command rollback",
+   "stack": "Java, PostgreSQL logical replication, Flyway, Debezium, Kafka, Testcontainers, Grafana, k6"
   },
   {
    "level": 87,
    "name": "Search at scale",
-   "build": "Search 50 million documents in under 100 ms with autocomplete",
-   "standout": "Learning-to-rank that improves results from click logs",
+   "build": "Search 100 million documents in under 100 ms with autocomplete, facets and typo tolerance",
+   "standout": "Learning-to-rank from click logs, with offline NDCG checks before each release",
    "stack": "Spring Boot, OpenSearch, Kafka, Redis, Kubernetes, Helm, Gatling, Grafana"
   },
   {
    "level": 88,
    "name": "Secure supply-chain pipeline",
-   "build": "Signed, scanned, policy-checked releases from commit to cluster",
-   "standout": "The cluster refuses any image that is unsigned or has a critical CVE",
-   "stack": "GitHub Actions, Docker, Trivy, SBOMs (Syft), Sigstore cosign, SLSA, Kyverno, Kubernetes"
+   "build": "Signed, scanned, policy-checked releases from commit to cluster at SLSA level 3",
+   "standout": "Runtime threat detection that alerts when a container does something its image never should",
+   "stack": "GitHub Actions, Trivy, Syft, Sigstore cosign, SLSA, Kyverno, Falco, Kubernetes"
   },
   {
    "level": 89,
    "name": "Multi-region active-active app",
-   "build": "Survives a full AWS region going down with no data loss",
-   "standout": "Scripted region-failure game day with recovery time measured and published",
+   "build": "Survives a region going down with RPO near zero and RTO under 1 minute",
+   "standout": "Scripted game day that kills a region and publishes the measured recovery time",
    "stack": "Go, AWS Route 53, Aurora Global Database, DynamoDB global tables, Kubernetes, Terraform, Grafana, AWS FIS"
   },
   {
    "level": 90,
    "name": "FinOps cost dashboard",
-   "build": "Shows cloud cost per feature, team and user with forecasts",
-   "standout": "Anomaly alerts in Slack plus right-sizing suggestions with savings estimates",
+   "build": "Cloud cost per feature, team, tenant and user, with forecasts and budgets",
+   "standout": "Auto-generated savings pull requests (right-size or schedule-off) ready to merge",
    "stack": "FastAPI, AWS Cost Explorer API, OpenCost, ClickHouse, Next.js, D3.js, Terraform, Slack API"
   },
   {
    "level": 91,
    "name": "Your own database",
-   "build": "A persistent key-value store with an LSM tree, transactions and a SQL subset",
-   "standout": "Crash-safe: survives kill -9 mid-write, proven by a fuzzing crash harness",
-   "stack": "Rust, LSM tree, Write-ahead log, Compaction, Bloom filters, MVCC, Property-based testing, Fuzzing"
+   "build": "LSM-tree storage with MVCC transactions, a SQL subset with a query planner and a Postgres wire protocol",
+   "standout": "Any Postgres client (psql, DBeaver) can connect and run queries against it",
+   "stack": "Rust, LSM tree, WAL, Compaction, Bloom filters, MVCC, pgwire, Fuzzing"
   },
   {
    "level": 92,
    "name": "Your own message queue",
-   "build": "A mini Kafka with topics, partitions, consumer groups and replication",
-   "standout": "Exactly-once delivery mode with a benchmark against real Kafka",
-   "stack": "Go, TCP, Write-ahead log, gRPC, Raft, k6, Prometheus, Docker"
+   "build": "A mini Kafka with partitions, consumer groups, replication and log compaction",
+   "standout": "Speaks a subset of the Kafka protocol, so real Kafka clients can produce and consume",
+   "stack": "Go, TCP, WAL, Raft, Kafka wire protocol, k6, Prometheus, Docker"
   },
   {
    "level": 93,
    "name": "Your own container runtime",
-   "build": "A mini Docker that pulls OCI images and runs isolated processes",
-   "standout": "Runs real images from Docker Hub with CPU and memory limits enforced",
-   "stack": "Go, Linux namespaces, cgroups v2, OverlayFS, OCI image spec, seccomp, Ubuntu, Benchmarks"
+   "build": "A mini Docker that pulls OCI images, runs isolated processes, handles networking and volumes",
+   "standout": "Rootless mode plus checkpoint and restore of a running container",
+   "stack": "Go, Linux namespaces, cgroups v2, OverlayFS, OCI spec, seccomp, CRIU, Benchmarks"
   },
   {
    "level": 94,
    "name": "Kubernetes operator",
-   "build": "An operator that runs, scales, backs up and restores databases",
-   "standout": "Point-in-time restore from a single YAML change",
-   "stack": "Go, Kubebuilder, CRDs, Kubernetes, Helm, envtest, Prometheus, Argo CD"
+   "build": "An operator that runs, scales, upgrades, backs up and restores databases with failover",
+   "standout": "Zero-downtime major version upgrade driven by one YAML change",
+   "stack": "Go, Kubebuilder, CRDs, Kubernetes, Helm, envtest, Prometheus, Chaos Mesh"
   },
   {
    "level": 95,
    "name": "Mini cloud orchestrator",
-   "build": "Schedule containers across machines with health checks and failover",
-   "standout": "Bin-packing scheduler with a live web view of containers moving between nodes",
-   "stack": "Go, gRPC, etcd, Raft, Docker, Nginx load balancing, Terraform provider, Grafana"
+   "build": "Schedule containers across machines with health checks, failover, rolling updates and service discovery",
+   "standout": "Pluggable scheduler (bin-packing, spread, GPU-aware) with a live visual of placements",
+   "stack": "Go, gRPC, etcd, Raft, Docker, Nginx, Terraform provider, Grafana"
   },
   {
    "level": 96,
    "name": "Multiplayer game backend",
-   "build": "Real-time 3D game with matchmaking, rankings and anti-cheat",
-   "standout": "Server-authoritative netcode with client prediction and lag compensation",
-   "stack": "Rust (Axum), WebSockets, Redis, Kubernetes (Agones), Three.js, React Three Fiber, Prometheus, k6"
+   "build": "Real-time 3D game with matchmaking by skill, rankings, anti-cheat and 1,000 players per region",
+   "standout": "Server-authoritative netcode with rollback, plus match replays from recorded inputs",
+   "stack": "Rust (Axum), WebSockets, WebTransport, Redis, Agones, Three.js, React Three Fiber, k6"
   },
   {
    "level": 97,
    "name": "Double-entry ledger platform",
-   "build": "A bank-grade ledger with multi-currency, holds and reconciliation",
-   "standout": "Immutable, hash-chained journal that proves no entry was ever edited",
+   "build": "Bank-grade ledger with multi-currency, holds, reversals, 10,000 transactions per second and reconciliation",
+   "standout": "Hash-chained journal with a public audit endpoint that proves no entry was edited",
    "stack": "Java 21, Spring Boot, PostgreSQL, Kafka, Temporal, Pact, Gatling, Kubernetes"
   },
   {
    "level": 98,
    "name": "LLM inference gateway",
-   "build": "One API over many models with routing, caching, limits and fallbacks",
-   "standout": "Semantic cache plus cost-aware routing that picks the cheapest model passing your quality bar",
+   "build": "One API over many hosted and self-hosted models with routing, caching, limits, fallbacks and per-team budgets",
+   "standout": "Quality-aware router that learns which model to use per task from eval scores",
    "stack": "Rust (Axum), Redis, Qdrant, vLLM, Ollama, OpenTelemetry, Kubernetes, Grafana"
   },
   {
    "level": 99,
    "name": "Distributed tracing system",
-   "build": "Your own Jaeger, from collector to UI, with tail-based sampling",
-   "standout": "Critical-path view that highlights which span made a request slow",
+   "build": "Your own Jaeger with OTLP ingest, tail-based sampling, storage and UI at 100,000 spans per second",
+   "standout": "Automatic root-cause hints comparing slow traces to normal ones",
    "stack": "Go, OpenTelemetry protocol, Kafka, ClickHouse, React, D3.js, Kubernetes, Helm"
   },
   {
    "level": 100,
    "name": "Open-source developer tool",
-   "build": "A tool other developers adopt, with docs, releases and a plugin API",
-   "standout": "Plugin system so the community can extend it, with a target of 100 GitHub stars",
+   "build": "A tool other developers adopt, with docs, releases, a plugin API and outside contributors",
+   "standout": "Plugin marketplace plus a target of 500 GitHub stars and 5 outside contributors",
    "stack": "TypeScript, Bun, Hono, Astro (docs site), Vitest, GitHub Actions, npm publish, PostHog"
   }
  ],
@@ -706,35 +706,35 @@
    0,
    [
     "Frontend",
-    "Angular, TypeScript, Angular Material, RxJS, Signals, D3.js, PWA"
+    "Angular, TypeScript, Angular Material, RxJS, Signals, D3.js, PWA with offline entry"
    ]
   ],
   [
    0,
    [
     "Backend",
-    "Java 21, Spring Boot, Spring Security, Spring Data JPA, Virtual threads, Temporal, Kafka, Account Aggregator APIs"
+    "Java 21, Spring Boot, Spring Security, Spring Data JPA, Virtual threads, Temporal, Kafka, Account Aggregator APIs, e-invoice (IRP) integration"
    ]
   ],
   [
    0,
    [
     "Database",
-    "PostgreSQL, TimescaleDB, Redis, pgvector, Flyway"
+    "PostgreSQL, TimescaleDB, Redis, pgvector, Flyway, per-tenant encryption keys"
    ]
   ],
   [
    0,
    [
     "AI",
-    "Spring AI, Claude API, invoice OCR with vision models, XGBoost cash-flow forecasting, RAG over GST rules, anomaly detection on spending"
+    "Spring AI, Claude API, invoice OCR with vision models, XGBoost cash-flow forecasting, RAG over GST rules, anomaly detection, agent that drafts GST replies to notices"
    ]
   ],
   [
    0,
    [
     "Testing",
-    "JUnit 5, Mockito, Testcontainers, Pact, Gatling, Playwright, golden-file tests for GST returns"
+    "JUnit 5, Mockito, Testcontainers, Pact, Gatling, Playwright, golden-file tests for GST returns, eval set of 1,000 real bills"
    ]
   ],
   [
@@ -748,7 +748,7 @@
    0,
    [
     "Infrastructure",
-    "AWS EKS, RDS, S3, Terraform, Vault, CloudFront, multi-AZ, encrypted backups with point-in-time restore"
+    "AWS EKS, RDS, S3, Terraform, Vault, KMS, CloudFront, multi-AZ, point-in-time restore, data residency in India"
    ]
   ],
   [
@@ -762,28 +762,28 @@
    0,
    [
     "Backend",
-    "Node.js, Fastify, TypeScript, BullMQ, gRPC ingest service, Webhooks (GitHub, Slack, PagerDuty-style)"
+    "Node.js, Fastify, TypeScript, BullMQ, gRPC ingest service, Webhooks (GitHub, Slack, PagerDuty-style), on-prem collector agent"
    ]
   ],
   [
    0,
    [
     "Database",
-    "ClickHouse, PostgreSQL, Drizzle, Redis, Qdrant"
+    "ClickHouse, PostgreSQL, Drizzle, Redis, Qdrant, Neo4j service dependency graph"
    ]
   ],
   [
    0,
    [
     "AI",
-    "LangGraph agents, Claude API, MCP servers for Grafana, Kubernetes and GitHub, RAG over past postmortems, Langfuse"
+    "LangGraph agents, Claude API, MCP servers for Grafana, Kubernetes and GitHub, RAG over postmortems, Langfuse, causal ranking over the dependency graph"
    ]
   ],
   [
    0,
    [
     "Testing",
-    "Vitest, Playwright, k6, Promptfoo evals on replayed incidents, chaos-injected test environments"
+    "Vitest, Playwright, k6, Promptfoo evals on 200 replayed incidents, chaos-injected test environments"
    ]
   ],
   [
@@ -797,7 +797,7 @@
    0,
    [
     "Infrastructure",
-    "Google Cloud GKE, Pulumi, Cloud Run, Cloudflare, Karpenter-style autoscaling"
+    "Google Cloud GKE, Pulumi, Cloud Run, Cloudflare, autoscaling, SOC 2-ready audit logging"
    ]
   ],
   [
@@ -811,7 +811,7 @@
    0,
    [
     "Backend",
-    "Node.js, Express, Socket.io, Redis pub/sub, BullMQ, FFmpeg recording pipeline"
+    "Node.js, Express, Socket.io, Redis pub/sub, BullMQ, FFmpeg recording pipeline, multi-SFU cascading"
    ]
   ],
   [
@@ -825,14 +825,14 @@
    0,
    [
     "AI",
-    "Whisper transcription, Gemini API, RAG over lecture transcripts, auto quiz generation, doubt-solving with image input, handwriting OCR"
+    "Whisper transcription, Gemini API, RAG over lecture transcripts, auto quiz generation, doubt solving with image input, handwriting OCR, knowledge tracing model per student"
    ]
   ],
   [
    0,
    [
     "Testing",
-    "Jest, Cypress, Artillery load tests for 10,000 live students, Promptfoo"
+    "Jest, Cypress, Artillery load tests for 25,000 live students, Promptfoo, answer-accuracy eval per subject"
    ]
   ],
   [
@@ -846,7 +846,7 @@
    0,
    [
     "Infrastructure",
-    "AWS ECS Fargate, CloudFront, S3, MediaLive-style HLS, Terraform, Route 53"
+    "AWS ECS Fargate, CloudFront, S3, HLS, Terraform, Route 53, edge SFU nodes in 3 Indian cities"
    ]
   ],
   [
@@ -860,7 +860,7 @@
    0,
    [
     "Backend",
-    "NestJS, TypeScript, CQRS module, BullMQ, WebSockets, Razorpay subscriptions, Keycloak SSO"
+    "NestJS, TypeScript, CQRS module, BullMQ, WebSockets, Razorpay subscriptions, Keycloak SSO, ATS integrations"
    ]
   ],
   [
@@ -874,14 +874,14 @@
    0,
    [
     "AI",
-    "OpenAI and Claude APIs, Whisper, text-to-speech voice interviewer, resume parsing with structured outputs, bias checks, skill-graph matching"
+    "OpenAI and Claude APIs, Whisper, low-latency speech-to-speech interviewer, structured resume parsing, bias checks, skill-graph matching, deepfake and proxy detection"
    ]
   ],
   [
    0,
    [
     "Testing",
-    "Jest, Supertest, Pact, Playwright, Maestro (mobile), Promptfoo, fairness test sets"
+    "Jest, Supertest, Pact, Playwright, Maestro, Promptfoo, fairness test sets, latency tests for voice turns under 800 ms"
    ]
   ],
   [
@@ -909,7 +909,7 @@
    0,
    [
     "Backend",
-    "Hono, TypeScript, Hono RPC, Cloudflare Workers, Durable Objects (carts and inventory), Queues, Razorpay"
+    "Hono, TypeScript, Hono RPC, Cloudflare Workers, Durable Objects (carts and inventory), Queues, Razorpay, shipping aggregator APIs"
    ]
   ],
   [
@@ -923,14 +923,14 @@
    0,
    [
     "AI",
-    "Vercel AI SDK, Claude API, vision models for product photos, Qdrant for semantic search, AI shopping assistant with tool calling"
+    "Vercel AI SDK, Claude API, vision models for product photos, Qdrant semantic search, shopping assistant with tool calling, demand forecasting"
    ]
   ],
   [
    0,
    [
     "Testing",
-    "Vitest, Playwright, k6, Lighthouse CI, Promptfoo"
+    "Vitest, Playwright, k6 flash-sale tests, Lighthouse CI, Promptfoo"
    ]
   ],
   [
@@ -958,28 +958,28 @@
    0,
    [
     "Backend",
-    "Go (API gateway and core services), Python FastAPI (ML services), gRPC between them, NATS, IVR/SMS fallback"
+    "Go (API gateway and core services), Python FastAPI (ML services), gRPC, NATS, IVR/SMS fallback"
    ]
   ],
   [
    0,
    [
     "Database",
-    "PostgreSQL + PostGIS, TimescaleDB (prices and weather), Redis, MinIO / S3 for images"
+    "PostgreSQL + PostGIS, TimescaleDB, Redis, MinIO / S3"
    ]
   ],
   [
    0,
    [
     "AI",
-    "PyTorch crop disease model fine-tuned with LoRA and exported to TFLite, Whisper for Hindi and regional speech, LightGBM price forecasting, satellite NDVI crop-health maps, MLflow"
+    "PyTorch crop disease model (LoRA, TFLite), Whisper for regional speech, LightGBM price forecasting, satellite NDVI maps, yield prediction, MLflow"
    ]
   ],
   [
    0,
    [
     "Testing",
-    "Go testing, property-based tests, Maestro, Locust, model evaluation sets per region"
+    "Go testing, property-based tests, Maestro, Locust, model evaluation sets per region and crop"
    ]
   ],
   [
@@ -1014,21 +1014,21 @@
    0,
    [
     "Database",
-    "ClickHouse, PostgreSQL, Redis, DuckDB for on-device analysis"
+    "ClickHouse, PostgreSQL, Redis, DuckDB"
    ]
   ],
   [
    0,
    [
     "AI",
-    "Anomaly detection models (Python, scikit-learn), LLM-based attack explanation, prompt injection classifier, model serving with ONNX"
+    "Anomaly detection (Python, scikit-learn), LLM-based attack explanation, prompt injection classifier, ONNX serving, graph model linking related attackers"
    ]
   ],
   [
    0,
    [
     "Testing",
-    "cargo test, fuzzing, property-based tests, k6 at 100,000 requests per second, OWASP ZAP attack replays"
+    "cargo test, fuzzing, property-based tests, k6 at 250,000 rps, OWASP ZAP attack replays, false-positive budget tests"
    ]
   ],
   [
@@ -1053,7 +1053,7 @@
    "Java 21 + Spring Boot",
    "Angular",
    "Indian SMB accounting and GST",
-   "99.9% uptime, audit trail on every entry"
+   "99.95% uptime, audit trail on every entry, data encrypted per business"
   ],
   [
    "2",
@@ -1061,7 +1061,7 @@
    "Node.js + Fastify",
    "Next.js",
    "Developer tools and observability",
-   "Root cause in under 2 minutes from alert"
+   "Correct root cause in top 3 for 80% of replayed incidents, under 90 seconds"
   ],
   [
    "3",
@@ -1069,7 +1069,7 @@
    "Node.js + Express + Socket.io",
    "Nuxt (Vue)",
    "EdTech and coaching institutes",
-   "10,000 students in one live class"
+   "25,000 students in one live class, under 500 ms video latency"
   ],
   [
    "4",
@@ -1077,7 +1077,7 @@
    "NestJS",
    "React Router 7 + Expo app",
    "HR tech and campus hiring",
-   "5,000 interviews a day, bias audit per role"
+   "10,000 interviews a day, published bias audit per role"
   ],
   [
    "5",
@@ -1085,7 +1085,7 @@
    "Hono on Cloudflare",
    "Astro + SvelteKit",
    "D2C brands and small sellers",
-   "p95 page load under 1 second worldwide"
+   "p95 page load under 800 ms worldwide, zero oversold orders"
   ],
   [
    "6",
@@ -1093,7 +1093,7 @@
    "Go + Python FastAPI",
    "React Native + SvelteKit",
    "Agritech",
-   "Works offline and on 2G, 10+ languages"
+   "Works offline and on 2G, 12 languages, 90%+ diagnosis accuracy"
   ],
   [
    "7",
@@ -1101,7 +1101,7 @@
    "Rust (Axum)",
    "SolidJS",
    "Cybersecurity",
-   "Under 1 ms added latency at 100,000 rps"
+   "Under 0.5 ms added latency at 250,000 rps, under 0.1% false blocks"
   ]
  ]
 }

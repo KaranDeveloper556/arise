@@ -130,15 +130,17 @@ export default function ProjectDetailPage() {
                     <div className="rounded-md border border-primary/20 bg-primary/5 px-3 py-2.5">
                       <p className="flex items-center gap-1.5 text-xs font-medium text-primary"><Sparkles className="size-3.5" />Standout feature</p>
                       <p className="mt-1">{p.standout}</p>
-                      <p className="mt-1 text-xs text-muted-foreground">Build it last, but never skip it: get the core working first, then spend the final 20% of time here.</p>
+                      <p className="mt-1 text-xs text-muted-foreground">Build it last, but never skip it: get the core working first, then spend the final 20 to 30% of time here.</p>
                     </div>
                   )}
                   <div>
                     <p className="mb-1.5 text-xs font-medium text-muted-foreground">Definition of done (from the ladder)</p>
                     <ul className="list-disc space-y-1 pl-5 text-sm text-muted-foreground">
                       <li>Deployed</li>
-                      <li>Has a README with a demo GIF</li>
-                      {p.level >= 8 && <li>Has tests (required from level 8 on)</li>}
+                      <li>Has a README with a demo GIF and an architecture diagram</li>
+                      {p.level >= 5 && <li>Has tests (required from level 5 on)</li>}
+                      {p.level >= 11 && <li>Has CI (required from level 11 on)</li>}
+                      {p.level >= 11 && <li>Hits its target number, measured and recorded in the README</li>}
                       {p.standout && <li>Ships its standout feature</li>}
                       <li>One paragraph on a trade-off you made</li>
                     </ul>
