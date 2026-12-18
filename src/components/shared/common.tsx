@@ -5,10 +5,10 @@ import { Input } from "@/components/ui/input";
 
 export function PageHeader({ title, description, actions, eyebrow }: { title: string; description?: React.ReactNode; actions?: React.ReactNode; eyebrow?: React.ReactNode }) {
   return (
-    <div className="mb-6 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+    <div className="mb-5 flex flex-col gap-3 sm:mb-6 sm:flex-row sm:items-end sm:justify-between sm:gap-4">
       <div className="min-w-0">
-        {eyebrow && <div className="mb-1.5 text-xs font-medium text-muted-foreground">{eyebrow}</div>}
-        <h1 className="text-xl font-semibold tracking-tight sm:text-2xl">{title}</h1>
+        {eyebrow && <div className="mb-1.5 text-[11px] font-semibold uppercase tracking-[0.1em] text-primary/80">{eyebrow}</div>}
+        <h1 className="text-[22px] font-semibold tracking-tight sm:text-[28px]">{title}</h1>
         {description && <p className="mt-1 max-w-3xl text-sm text-muted-foreground">{description}</p>}
       </div>
       {actions && <div className="flex shrink-0 flex-wrap items-center gap-2">{actions}</div>}
@@ -18,20 +18,24 @@ export function PageHeader({ title, description, actions, eyebrow }: { title: st
 
 export function StatCard({ label, value, sub, icon: Icon, accent }: { label: string; value: React.ReactNode; sub?: React.ReactNode; icon?: LucideIcon; accent?: string }) {
   return (
-    <div className="rounded-xl border border-border bg-card p-4">
-      <div className="flex items-center justify-between text-xs text-muted-foreground">
-        <span>{label}</span>
-        {Icon && <Icon className="size-4" style={{ color: accent }} />}
+    <div className="surface surface-interactive relative overflow-hidden rounded-xl border border-border bg-card p-3.5 sm:p-4">
+      <div className="flex items-start justify-between gap-2 text-xs text-muted-foreground">
+        <span className="leading-snug">{label}</span>
+        {Icon && (
+          <span className="grid size-7 shrink-0 place-items-center rounded-md" style={{ background: `color-mix(in oklab, ${accent ?? "var(--muted-foreground)"} 14%, transparent)` }}>
+            <Icon className="size-3.5" style={{ color: accent }} />
+          </span>
+        )}
       </div>
-      <div className="mt-2 text-2xl font-semibold tracking-tight tabular">{value}</div>
-      {sub && <div className="mt-0.5 text-xs text-muted-foreground">{sub}</div>}
+      <div className="mt-1.5 text-xl font-semibold tracking-tight tabular sm:mt-2 sm:text-2xl">{value}</div>
+      {sub && <div className="mt-0.5 text-[11px] leading-snug text-muted-foreground sm:text-xs">{sub}</div>}
     </div>
   );
 }
 
 export function EmptyState({ icon: Icon, title, description, action, className }: { icon: LucideIcon; title: string; description?: string; action?: React.ReactNode; className?: string }) {
   return (
-    <div className={cn("flex flex-col items-center justify-center rounded-xl border border-dashed border-border px-6 py-12 text-center", className)}>
+    <div className={cn("flex flex-col items-center justify-center rounded-xl border border-dashed border-border bg-card/40 px-6 py-10 text-center sm:py-12", className)}>
       <div className="mb-3 grid size-10 place-items-center rounded-lg bg-muted">
         <Icon className="size-5 text-muted-foreground" />
       </div>

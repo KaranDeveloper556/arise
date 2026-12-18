@@ -59,7 +59,7 @@ export default function TechnologiesPage() {
         title="Technologies"
         description={`The complete roadmap: ${SOURCE_GUIDANCE.roadmapItemCount} items across ${catalog.domains.length} domains, plus technologies named only in the project ladder. Tick a technology when you've mastered it — it gets crossed out.`}
       />
-      <div className="mb-6 grid grid-cols-2 gap-3 md:grid-cols-5">
+      <div className="mb-6 grid grid-cols-2 gap-2.5 sm:grid-cols-3 sm:gap-3 lg:grid-cols-5">
         <StatCard label="Tracked technologies" value={stats.total} sub={`${catalog.technologies.filter((t) => t.source === "ladder").length} from ladder · ${catalog.technologies.filter((t) => t.source === "custom").length} custom`} icon={Cpu} />
         {(["mastered", "comfortable", "practicing", "learning"] as const).map((s) => (
           <button key={s} onClick={() => set("status", status === s ? undefined : s)} className="text-left">

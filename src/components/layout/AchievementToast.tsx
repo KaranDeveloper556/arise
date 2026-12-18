@@ -35,7 +35,7 @@ export function AchievementToast() {
           initial={{ opacity: 0, y: 24, scale: 0.96 }}
           animate={{ opacity: 1, y: 0, scale: 1 }}
           exit={{ opacity: 0, y: 24 }}
-          className="fixed bottom-4 right-4 z-50 w-[min(92vw,22rem)] rounded-xl border bg-card p-4 shadow-2xl"
+          className="fixed bottom-[calc(5rem+env(safe-area-inset-bottom))] right-4 z-50 w-[min(92vw,22rem)] md:bottom-4 rounded-xl border bg-card p-4 shadow-2xl"
           style={{ borderColor: `${TIER_COLOR[first.tier]}80` }}
           role="status"
         >

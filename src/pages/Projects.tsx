@@ -60,8 +60,8 @@ export default function ProjectsPage() {
           </div>
         }
       />
-      <div className="mb-6 grid gap-2 rounded-xl border border-border bg-card p-3 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-8">
-        <SearchInput value={q} onChange={(v) => set("q", v)} placeholder="Search name, stack, level…" className="sm:col-span-2" />
+      <div className="surface mb-6 grid grid-cols-2 gap-2 rounded-xl border border-border bg-card p-3 lg:grid-cols-4 xl:grid-cols-8">
+        <SearchInput value={q} onChange={(v) => set("q", v)} placeholder="Search name, stack, level…" className="col-span-2" />
         <Select value={band} onChange={(e) => set("band", e.target.value)} aria-label="Band">
           <option value="">All bands</option>
           {BANDS.map((b) => <option key={b.id} value={b.id}>L{b.from}–{b.to} {b.name}</option>)}

@@ -59,21 +59,22 @@ export default function DashboardPage() {
 
   return (
     <div className="space-y-6">
-      <motion.div initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.25 }} className="relative overflow-hidden rounded-2xl border border-border bg-card p-6">
+      <motion.div initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.25 }} className="surface relative overflow-hidden rounded-2xl border border-border bg-card p-5 sm:p-6">
         <div className="bg-grid pointer-events-none absolute inset-0 opacity-70 [mask-image:radial-gradient(ellipse_at_top_right,black,transparent_65%)]" />
-        <div className="pointer-events-none absolute -right-20 -top-28 size-80 rounded-full bg-indigo-500/15 blur-3xl" />
+        <div className="pointer-events-none absolute -right-20 -top-28 size-80 rounded-full bg-indigo-500/20 blur-3xl" />
+        <div className="pointer-events-none absolute -bottom-32 left-1/3 size-72 rounded-full bg-fuchsia-500/[0.07] blur-3xl" />
         <div className="relative flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div>
             <p className="text-xs text-muted-foreground">{greeting()} · {formatDate(new Date().toISOString(), { weekday: "long", day: "numeric", month: "long" })}</p>
-            <h1 className="mt-1 text-2xl font-semibold tracking-tight sm:text-3xl">
-              {ps.level.allDone ? "All 100 levels complete." : <>You're on <span className="text-primary">Level {String(ps.level.level).padStart(2, "0")}</span></>}
+            <h1 className="mt-1 text-2xl font-semibold tracking-tight sm:text-3xl lg:text-4xl">
+              {ps.level.allDone ? "All 100 levels complete." : <>You're on <span className="bg-gradient-to-r from-indigo-600 via-primary to-fuchsia-600 bg-clip-text dark:from-indigo-300 dark:to-fuchsia-300 text-transparent">Level {String(ps.level.level).padStart(2, "0")}</span></>}
             </h1>
             <p className="mt-1 text-sm text-muted-foreground">
               {ps.ladderCompleted} of {ps.standard} levels and {ps.flagshipsCompleted} of {ps.flagships} flagships shipped · {ts.mastered} technologies mastered
             </p>
           </div>
           {next && (
-            <Link to={`/projects/${next.id}`} className="group flex min-w-0 items-center gap-4 rounded-xl border border-border bg-background/60 p-4 backdrop-blur hover:border-primary/50 lg:max-w-md">
+            <Link to={`/projects/${next.id}`} className="group flex min-w-0 items-center gap-4 rounded-xl border border-border bg-background/60 p-4 backdrop-blur transition-colors hover:border-primary/50 lg:max-w-md">
               <div className="min-w-0">
                 <p className="text-[11px] uppercase tracking-wider text-muted-foreground">Next recommended · {nextBand?.name}</p>
                 <p className="mt-0.5 truncate font-medium"><LevelTag level={next.level} /> {next.name}</p>
@@ -85,7 +86,7 @@ export default function DashboardPage() {
         </div>
       </motion.div>
 
-      <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+      <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 sm:gap-3 xl:grid-cols-6">
         <StatCard label="Total projects" value={ps.total} sub={`${ps.standard} standard · ${ps.flagships} flagship`} icon={FolderKanban} />
         <StatCard label="Completed" value={ps.completed} sub={`${ps.percent}% overall`} icon={CheckCircle2} accent="#22c55e" />
         <StatCard label="In progress" value={ps.inProgress} sub={ps.onHold ? `${ps.onHold} on hold` : "active builds"} icon={CircleDashed} accent="#3b82f6" />
@@ -102,18 +103,18 @@ export default function DashboardPage() {
 
       <StreakCard data={data} />
 
-      <Link to="/achievements" className="flex flex-wrap items-center gap-4 rounded-xl border border-border bg-card px-4 py-3 hover:bg-card-hover">
+      <Link to="/achievements" className="surface surface-interactive flex flex-wrap items-center gap-x-4 gap-y-2 rounded-xl border border-border bg-card px-4 py-3">
         <div className="flex items-center gap-2 text-sm"><Trophy className="size-4 text-yellow-500" /><span className="font-medium">Achievements</span><span className="tabular text-muted-foreground">{earned.length}/{achievements.length}</span></div>
-        <div className="flex min-w-0 flex-1 gap-1.5 overflow-hidden">
+        <div className="order-last flex w-full min-w-0 gap-1.5 overflow-hidden sm:order-none sm:w-auto sm:flex-1">
           {earned.length ? earned.slice(0, 8).map((x) => <span key={x.id} title={x.title}><AchievementBadge a={x} size="sm" /></span>) : <span className="text-xs text-muted-foreground">No badges yet. Ship a level or keep a 3-day streak to earn your first.</span>}
         </div>
-        {nextBadge && <span className="text-xs text-muted-foreground">Next: <span className="text-foreground">{nextBadge.title}</span> · {nextBadge.current}/{nextBadge.target}</span>}
+        {nextBadge && <span className="ml-auto text-xs text-muted-foreground sm:ml-0">Next: <span className="text-foreground">{nextBadge.title}</span> · {nextBadge.current}/{nextBadge.target}</span>}
       </Link>
 
       <Card>
-        <CardHeader className="flex-row items-center justify-between">
+        <CardHeader className="flex-row items-center justify-between gap-4">
           <div><CardTitle>Engineering journey</CardTitle><p className="text-xs text-muted-foreground">Level 01 → Level 100</p></div>
-          <div className="w-40"><Progress value={ps.ladderCompleted} color="#22c55e" /><p className="mt-1 text-right text-[11px] text-muted-foreground tabular">{ps.ladderCompleted}%</p></div>
+          <div className="w-28 shrink-0 sm:w-40"><Progress value={ps.ladderCompleted} color="#22c55e" /><p className="mt-1 text-right text-[11px] text-muted-foreground tabular">{ps.ladderCompleted}%</p></div>
         </CardHeader>
         <CardContent><JourneyGrid projects={catalog.projects} progress={data.projectProgress} current={ps.level.level} /></CardContent>
       </Card>
