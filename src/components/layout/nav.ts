@@ -8,10 +8,12 @@ import {
   GraduationCap,
   LayoutDashboard,
   Library,
+  MessagesSquare,
   Rocket,
   Settings,
   Swords,
   Target,
+  Trophy,
   type LucideIcon,
 } from "lucide-react";
 
@@ -25,6 +27,8 @@ export const NAV: { to: string; label: string; icon: LucideIcon; group: string }
   { to: "/journal", label: "Engineering Journal", icon: BookOpen, group: "Track" },
   { to: "/goals", label: "Goals & Milestones", icon: Target, group: "Track" },
   { to: "/challenges", label: "Challenges", icon: Swords, group: "Track" },
+  { to: "/interview", label: "Interview Prep", icon: MessagesSquare, group: "Track" },
+  { to: "/achievements", label: "Achievements", icon: Trophy, group: "Track" },
   { to: "/analytics", label: "Analytics", icon: BarChart3, group: "Insight" },
   { to: "/resources", label: "Resources", icon: Library, group: "Insight" },
   { to: "/settings", label: "Settings", icon: Settings, group: "System" },

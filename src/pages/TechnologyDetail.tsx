@@ -1,7 +1,7 @@
 import type * as React from "react";
 import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import { Award, BookOpen, ChevronLeft, ExternalLink, GitBranch, FolderGit2, Plus, X } from "lucide-react";
+import { Award, BookOpen, ChevronLeft, GitBranch, FolderGit2, Plus, X } from "lucide-react";
 import { useCatalog, useImplementations, useTechUsage } from "@/hooks/useCatalog";
 import { useAppStore } from "@/store";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -14,9 +14,10 @@ import { ChecklistEditor } from "@/components/tracking/ChecklistEditor";
 import { NoteField } from "@/components/projects/NotesEditor";
 import { TechStatusSelect } from "@/components/technologies/TechRow";
 import { MasteryAssessment } from "@/components/technologies/MasteryAssessment";
-import { TECH_STATUSES, TECH_STATUS_COLOR, TECH_STATUS_LABEL, RESOURCE_CATEGORY_LABEL } from "@/data/constants";
+import { TECH_STATUSES, TECH_STATUS_COLOR, TECH_STATUS_LABEL } from "@/data/constants";
 import { formatDate, minutesToHours } from "@/utils/dateHelpers";
 import { cn } from "@/lib/utils";
+import { LinkedResources } from "@/components/shared/LinkedResources";
 
 export default function TechnologyDetailPage() {
   const { technologyId = "" } = useParams();
@@ -27,7 +28,6 @@ export default function TechnologyDetailPage() {
   const tp = useAppStore((s) => s.techProgress[technologyId]);
   const projectProgress = useAppStore((s) => s.projectProgress);
   const flagshipProgress = useAppStore((s) => s.flagshipProgress);
-  const resources = useAppStore((s) => s.resources).filter((r) => r.techId === technologyId);
   const learning = useAppStore((s) => s.learning).filter((l) => l.techId === technologyId);
   const journal = useAppStore((s) => s.journal).filter((j) => j.techId === technologyId);
   const a = useAppStore.getState();
@@ -168,21 +168,7 @@ export default function TechnologyDetailPage() {
             </CardContent>
           </Card>
 
-          <Card>
-            <CardHeader><CardTitle className="flex items-center justify-between">Learning resources<Link to={`/resources?new=1&tech=${t.id}`} className="text-xs font-normal text-primary">+ Add</Link></CardTitle></CardHeader>
-            <CardContent>
-              {resources.length === 0 ? <p className="text-xs text-muted-foreground">No resources saved for {t.name}.</p> : (
-                <ul className="space-y-2">
-                  {resources.map((r) => (
-                    <li key={r.id} className="text-sm">
-                      {r.url ? <a href={r.url} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 hover:text-primary">{r.title}<ExternalLink className="size-3" /></a> : r.title}
-                      <div className="text-[11px] text-muted-foreground">{RESOURCE_CATEGORY_LABEL[r.category]}</div>
-                    </li>
-                  ))}
-                </ul>
-              )}
-            </CardContent>
-          </Card>
+          <LinkedResources techId={t.id} />
 
           <Card>
             <CardHeader><CardTitle className="flex items-center justify-between">Learning log<Link to={`/learning?new=1&tech=${t.id}`} className="text-xs font-normal text-primary">+ Log</Link></CardTitle></CardHeader>

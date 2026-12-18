@@ -1,3 +1,4 @@
+import { useEffect, useRef } from "react";
 import { addDays, dayKey, formatDate, startOfWeek } from "@/utils/dateHelpers";
 
 const SHADES = ["var(--muted)", "#1e3a8a", "#1d4ed8", "#3b82f6", "#93c5fd"];
@@ -14,6 +15,12 @@ export function ActivityHeatmap({
   weeks?: number;
   frozen?: Set<string>;
 }) {
+  const scroller = useRef<HTMLDivElement>(null);
+  // open on the most recent weeks when the grid is wider than its card
+  useEffect(() => {
+    const el = scroller.current;
+    if (el) el.scrollLeft = el.scrollWidth;
+  }, [weeks]);
   const start = startOfWeek(addDays(new Date(), -7 * (weeks - 1)));
   const today = dayKey(new Date());
   const score = (v?: { events: number; minutes: number }) => (v ? v.events + Math.round(v.minutes / 30) : 0);
@@ -29,8 +36,8 @@ export function ActivityHeatmap({
 
   return (
     <div>
-      <div className="flex gap-1.5 overflow-x-auto pb-1">
-        <div className="flex shrink-0 flex-col gap-[3px] pt-4 text-[9px] leading-3 text-muted-foreground">
+      <div ref={scroller} className="flex gap-1.5 overflow-x-auto pb-1">
+        <div className="sticky left-0 z-10 flex shrink-0 flex-col gap-[3px] bg-card pr-1 pt-4 text-[9px] leading-3 text-muted-foreground">
           {WEEKDAYS.map((d, i) => <span key={i} className="h-3">{d}</span>)}
         </div>
         <div>

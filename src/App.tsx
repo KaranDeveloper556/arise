@@ -15,6 +15,8 @@ import ChallengesPage from "@/pages/Challenges";
 import AnalyticsPage from "@/pages/Analytics";
 import ResourcesPage from "@/pages/Resources";
 import SettingsPage from "@/pages/Settings";
+import AchievementsPage from "@/pages/Achievements";
+import InterviewPrepPage from "@/pages/InterviewPrep";
 import { EmptyState } from "@/components/shared/common";
 import { Compass } from "lucide-react";
 
@@ -39,6 +41,8 @@ const routes = [
       { path: "journal", element: <JournalPage /> },
       { path: "goals", element: <GoalsPage /> },
       { path: "challenges", element: <ChallengesPage /> },
+      { path: "interview", element: <InterviewPrepPage /> },
+      { path: "achievements", element: <AchievementsPage /> },
       { path: "analytics", element: <AnalyticsPage /> },
       { path: "resources", element: <ResourcesPage /> },
       { path: "settings", element: <SettingsPage /> },

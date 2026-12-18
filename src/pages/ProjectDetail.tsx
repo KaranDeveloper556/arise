@@ -23,6 +23,9 @@ import { PROJECT_CATEGORIES } from "@/data/constants";
 import { Badge } from "@/components/ui/badge";
 import { Select } from "@/components/ui/input";
 import { defaultProjectProgress } from "@/store/defaults";
+import { LinkedResources } from "@/components/shared/LinkedResources";
+import { InterviewPrepPanel } from "@/components/projects/InterviewPrepPanel";
+import { questionsForProject } from "@/services/interviewService";
 
 export default function ProjectDetailPage() {
   const { projectId = "" } = useParams();
@@ -30,6 +33,7 @@ export default function ProjectDetailPage() {
   const navigate = useNavigate();
   const p = catalog.projectById.get(projectId);
   const progress = useAppStore((s) => s.projectProgress[projectId]);
+  const customQuestions = useAppStore((s) => s.interviewQuestions);
   const settings = useAppStore((s) => s.settings);
   const a = useAppStore.getState();
   const [search] = useSearchParams();
@@ -117,6 +121,7 @@ export default function ProjectDetailPage() {
           <TabsTrigger value="tech">Technologies · {techIds.length}</TabsTrigger>
           <TabsTrigger value="notes">Notes</TabsTrigger>
           <TabsTrigger value="submission">Submission</TabsTrigger>
+          <TabsTrigger value="interview">Interview prep</TabsTrigger>
         </TabsList>
 
         <TabsContent value="overview">
@@ -188,6 +193,7 @@ export default function ProjectDetailPage() {
                   <div className="flex justify-between"><span>Last updated</span><span className="text-foreground">{progress ? formatDate(progress.updatedAt) : "—"}</span></div>
                 </CardContent>
               </Card>
+              <LinkedResources projectId={p.id} stackTechIds={techIds} title="Reading list" />
               <Card>
                 <CardHeader><CardTitle>Ladder guidance</CardTitle></CardHeader>
                 <CardContent className="space-y-2 text-xs text-muted-foreground">
@@ -231,6 +237,10 @@ export default function ProjectDetailPage() {
             <NoteField label="Things I want to improve" value={pr.notes.improvements} onSave={(v) => a.updateProjectNotes(p.id, { improvements: v })} />
             <NoteField label="Lessons for future projects" value={pr.notes.lessons} onSave={(v) => a.updateProjectNotes(p.id, { lessons: v })} />
           </div>
+        </TabsContent>
+
+        <TabsContent value="interview">
+          <InterviewPrepPanel projectId={p.id} questions={questionsForProject(p, customQuestions)} started={pr.status !== "not_started"} />
         </TabsContent>
 
         <TabsContent value="submission">

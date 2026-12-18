@@ -8,6 +8,7 @@ import { useCatalog } from "@/hooks/useCatalog";
 import { projectStats, streakInfo, goalProgress } from "@/services/analyticsService";
 import { Progress } from "@/components/ui/progress";
 import { CommandSearch } from "./CommandSearch";
+import { AchievementToast } from "./AchievementToast";
 
 function useThemeSync() {
   const theme = useAppStore((s) => s.settings.theme);
@@ -137,6 +138,7 @@ export function AppLayout() {
           <Outlet />
         </div>
       </main>
+      <AchievementToast />
     </div>
   );
 }

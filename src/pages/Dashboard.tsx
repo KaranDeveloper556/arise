@@ -11,6 +11,8 @@ import { DifficultyBadge, StatusBadge } from "@/components/shared/badges";
 import { JourneyGrid } from "@/components/dashboard/JourneyGrid";
 import { ActivityFeed } from "@/components/dashboard/ActivityFeed";
 import { StreakCard } from "@/components/dashboard/StreakCard";
+import { AchievementBadge } from "@/pages/Achievements";
+import { evaluateAchievements } from "@/services/achievementService";
 import { CompletionByDifficulty, CompletionOverTime, DomainRadar, MasteryByDomain, WeeklyActivity } from "@/components/analytics/charts";
 import {
   completionByDifficulty,
@@ -50,6 +52,9 @@ export default function DashboardPage() {
   const flagsInProgress = catalog.flagships.filter((f) => data.flagshipProgress[f.id]?.status === "in_progress");
   const upcoming = upcomingProjects(catalog.projects, data.projectProgress, 5).filter((p) => p.id !== next?.id).slice(0, 4);
   const flags = flagshipOverview(catalog, data);
+  const achievements = evaluateAchievements(catalog, data);
+  const earned = achievements.filter((x) => x.unlocked).sort((x, y) => (y.unlockedAt ?? "").localeCompare(x.unlockedAt ?? ""));
+  const nextBadge = achievements.filter((x) => !x.unlocked).sort((x, y) => y.current / y.target - x.current / x.target)[0];
   const goals = data.goals.filter((g) => !g.completedAt && (g.period === "weekly" || g.period === "monthly" || g.period === "daily")).slice(0, 5);
 
   return (
@@ -96,6 +101,14 @@ export default function DashboardPage() {
       </div>
 
       <StreakCard data={data} />
+
+      <Link to="/achievements" className="flex flex-wrap items-center gap-4 rounded-xl border border-border bg-card px-4 py-3 hover:bg-card-hover">
+        <div className="flex items-center gap-2 text-sm"><Trophy className="size-4 text-yellow-500" /><span className="font-medium">Achievements</span><span className="tabular text-muted-foreground">{earned.length}/{achievements.length}</span></div>
+        <div className="flex min-w-0 flex-1 gap-1.5 overflow-hidden">
+          {earned.length ? earned.slice(0, 8).map((x) => <span key={x.id} title={x.title}><AchievementBadge a={x} size="sm" /></span>) : <span className="text-xs text-muted-foreground">No badges yet. Ship a level or keep a 3-day streak to earn your first.</span>}
+        </div>
+        {nextBadge && <span className="text-xs text-muted-foreground">Next: <span className="text-foreground">{nextBadge.title}</span> · {nextBadge.current}/{nextBadge.target}</span>}
+      </Link>
 
       <Card>
         <CardHeader className="flex-row items-center justify-between">

@@ -49,6 +49,13 @@ The v3 ladder rule is built into each project's definition of done and default c
 **Difficulty** follows the ladder's bands: 1–15 Beginner, 16–30 Intermediate, 31–60 Advanced, 61–90 Expert, 91–100 Master.
 **Categories** come from the domains of each project's linked technologies. Full-Stack is added when a project has both frontend and backend. Distributed Systems, Developer Tools, System Design and Mobile are hand-assigned by scope. You can add your own categories per project.
 
+## Habit and practice features
+
+- **Build streak with freezes** (Dashboard, Analytics → Activity): any tracked action, learning session, journal entry, finished resource or interview answer counts for the day. Every 7 active days earns a streak freeze (up to 2 banked); a missed day spends one automatically. Freezes are derived from your activity, not stored, so they can't drift. The 12-month heatmap marks frozen days.
+- **Achievements** (`/achievements`): 40 badges across projects, flagships, technologies, habits, learning, interview prep and reflection, each computed from real data with progress toward the target. A popup announces new ones; on first run, badges you already earned are recorded silently.
+- **Interview prep** (`/interview`, plus an *Interview prep* tab on every level and flagship): questions are generated from the project's scope, standout feature, stack, target number and (for flagships) production bar and v3 features. You can add your own. Rate each answer 1–5; sessions pick unanswered and low-scored questions first, and the hints include your own notes and submission text.
+- **Linked resources**: every resource has a status (To read → Reading → Done) and can link to a technology or a project. Project and flagship pages show a reading list that includes resources saved for any technology in their stack.
+
 ## Key rules implemented
 
 - A project becomes **Completed** only through an explicit submission: a required repository URL plus a confirmation dialog. Finishing the checklist only *suggests* submitting.

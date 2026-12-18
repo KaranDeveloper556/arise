@@ -21,12 +21,16 @@ import { TechChip } from "@/components/technologies/TechChip";
 import { checklistPercent, defaultFlagshipMilestones, defaultFlagshipTasks, flagshipPercent, milestonesOf, tasksOf } from "@/services/progressService";
 import { formatDate } from "@/utils/dateHelpers";
 import { cn } from "@/lib/utils";
+import { LinkedResources } from "@/components/shared/LinkedResources";
+import { InterviewPrepPanel } from "@/components/projects/InterviewPrepPanel";
+import { questionsForFlagship } from "@/services/interviewService";
 
 export default function AdvancedProjectDetailPage() {
   const { projectId = "" } = useParams();
   const catalog = useCatalog();
   const f = catalog.flagshipById.get(projectId);
   const progress = useAppStore((s) => s.flagshipProgress[projectId]);
+  const customQuestions = useAppStore((s) => s.interviewQuestions);
   const a = useAppStore.getState();
   const [search] = useSearchParams();
   const [tab, setTab] = useState(search.get("tab") ?? "overview");
@@ -83,6 +87,7 @@ export default function AdvancedProjectDetailPage() {
           <TabsTrigger value="checklist">Checklist · {checklistPercent(tasks)}%</TabsTrigger>
           <TabsTrigger value="notes">Notes & challenges</TabsTrigger>
           <TabsTrigger value="submission">Submission & review</TabsTrigger>
+          <TabsTrigger value="interview">Interview prep</TabsTrigger>
         </TabsList>
 
         <TabsContent value="overview">
@@ -115,6 +120,7 @@ export default function AdvancedProjectDetailPage() {
                   <div className="flex justify-between gap-4"><span className="text-muted-foreground">Technologies</span><span className="tabular">{techIds.length} linked</span></div>
                 </CardContent>
               </Card>
+              <LinkedResources projectId={f.id} stackTechIds={techIds} title="Reading list" />
             </div>
           </div>
         </TabsContent>
@@ -212,6 +218,10 @@ export default function AdvancedProjectDetailPage() {
             <NoteField rows={8} label="Engineering requirements & scope notes" value={pr.notes.requirements} onSave={(v) => a.updateFlagshipNotes(f.id, { requirements: v })} />
             <NoteField rows={8} label="Technical challenges" value={pr.notes.challenges} onSave={(v) => a.updateFlagshipNotes(f.id, { challenges: v })} />
           </div>
+        </TabsContent>
+
+        <TabsContent value="interview">
+          <InterviewPrepPanel projectId={f.id} questions={questionsForFlagship(f, customQuestions)} started={pr.status !== "not_started"} />
         </TabsContent>
 
         <TabsContent value="submission" className="space-y-4">
